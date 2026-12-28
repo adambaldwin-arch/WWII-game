@@ -14,6 +14,13 @@
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:Lingenfeld_train_statin_under_air_attack,_circa_in_1944_(193761081).jpg"
  },
+ "card-afrika-korps-axis.jpg": {
+  "card": "Afrika Korps",
+  "line": "Bundesarchiv, Bild 101I-783-0109-11 / Dörner / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0 DE",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-783-0109-11,_Nordafrika,_Panzer_III_in_Fahrt.jpg"
+ },
  "card-army-expansion-axis.jpg": {
   "card": "Army Expansion",
   "line": "U.S. National Archives, NARA 559369 (public domain)",
@@ -41,6 +48,20 @@
   "licence": "Public domain",
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:Trinity_Test_Fireball_16ms.jpg"
+ },
+ "card-b-dienst-axis.jpg": {
+  "card": "B-Dienst",
+  "line": "Wolfmann / CC BY-SA 4.0",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Marinemuseet_(Royal_Norwegian_Navy_Museum)_Horten_Norway._German_Enigma_cipher_device_4_rotor_code_machine_used_by_the_military_of_Nazi_Germany_during_WW2_etc_4-Rotor-Chiffriermaschine_(2021)_IMG_0880.jpg"
+ },
+ "card-blitzkrieg-axis.jpg": {
+  "card": "Blitzkrieg",
+  "line": "Bundesarchiv, Bild 101I-218-0504-36 / Dieck / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0 DE",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-218-0504-36,_Russland-S%C3%BCd,_Panzer_III,_Sch%C3%BCtzenpanzer,_24.Pz.Div..jpg"
  },
  "card-captured-french-plans-axis.jpg": {
   "card": "Captured French plans",
@@ -119,6 +140,13 @@
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:The_British_Army_on_Malta_1942_GM935.jpg"
  },
+ "card-hungary-joins-axis.jpg": {
+  "card": "Hungary joins",
+  "line": "Hungarian Post, 1941 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Stamp_of_Hungary_-_1941_-_Colnect_190649_-_Tanks.jpeg"
+ },
  "card-kaiser-wilhelm-institute-axis.jpg": {
   "card": "Kaiser Wilhelm Institute",
   "line": "Bodo Kubrak (CC0)",
@@ -132,6 +160,13 @@
   "licence": "No known copyright restrictions",
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:Radar_Station,_Walcheren_(11120254213).jpg"
+ },
+ "card-me-262-axis.jpg": {
+  "card": "Me 262",
+  "line": "U.S. Air Force (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Messerschmitt_Me_262_Schwalbe(cropped).jpg"
  },
  "card-nordlicht-axis.jpg": {
   "card": "Nordlicht",
@@ -210,6 +245,13 @@
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:The_German_Navy_in_the_Second_World_War_HU104918.jpg"
  },
+ "card-the-blitz-axis.jpg": {
+  "card": "The Blitz",
+  "line": "New York Times Paris Bureau Collection / U.S. National Archives (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:London_Blitz_791940.jpg"
+ },
  "card-tiger-axis.jpg": {
   "card": "Tiger",
   "line": "Bundesarchiv, Bild 101I-554-0872-35 / Pirath, Helmuth / CC-BY-SA 3.0",
@@ -244,6 +286,13 @@
   "licence": "Public domain",
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:Bumper8_launch-GPN-2000-000613.jpg"
+ },
+ "card-volkssturm-axis.jpg": {
+  "card": "Volkssturm",
+  "line": "Z. Szumowski (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Pozna%C5%84,_Volkssturm_1944.jpg"
  },
  "card-zitadelle-axis.jpg": {
   "card": "Zitadelle",

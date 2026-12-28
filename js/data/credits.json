@@ -56,6 +56,13 @@
   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "page": "https://commons.wikimedia.org/wiki/File:Marinemuseet_(Royal_Norwegian_Navy_Museum)_Horten_Norway._German_Enigma_cipher_device_4_rotor_code_machine_used_by_the_military_of_Nazi_Germany_during_WW2_etc_4-Rotor-Chiffriermaschine_(2021)_IMG_0880.jpg"
  },
+ "card-barbarossa-axis.jpg": {
+  "card": "Barbarossa",
+  "line": "Johannes Hähle (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:German_troops_crossing_the_Soviet_border.jpg"
+ },
  "card-blitzkrieg-axis.jpg": {
   "card": "Blitzkrieg",
   "line": "Bundesarchiv, Bild 101I-218-0504-36 / Dieck / CC-BY-SA 3.0",
@@ -126,6 +133,13 @@
   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-121-0011A-23,_Polen,_Siegesparade,_Guderian,_Kriwoschein.jpg"
  },
+ "card-german-soviet-trade-agreement-axis.jpg": {
+  "card": "German-Soviet Trade Agreement",
+  "line": "Bundesarchiv, Bild 137-065360 / Sigl / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0 DE",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_137-065360,_Bessarabien,_Abtransport_von_Umsiedlern.jpg"
+ },
  "card-gothic-line-axis.jpg": {
   "card": "Gothic Line",
   "line": "U.S. Army Signal Corps, SC 195655 (public domain)",
@@ -160,6 +174,13 @@
   "licence": "No known copyright restrictions",
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:Radar_Station,_Walcheren_(11120254213).jpg"
+ },
+ "card-local-offensive-axis.jpg": {
+  "card": "Local Offensive",
+  "line": "U.S. National Archives, NARA 540155 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:German_troops_in_Russia,_1941_-_NARA_-_540155.jpg"
  },
  "card-me-262-axis.jpg": {
   "card": "Me 262",
@@ -224,6 +245,20 @@
   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-729-0001-16,_Italien,_%C3%9Cberf%C3%BChrung_von_Kunstsch%C3%A4tzen.jpg"
  },
+ "card-romania-joins-axis.jpg": {
+  "card": "Romania joins",
+  "line": "Bundesarchiv, Bild 101I-243-2261-14 / Waidelich / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0 DE",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-243-2261-14,_Rum%C3%A4nien,_Sch%C3%BCtzenpanzer,_rum%C3%A4nische_Offiziere.jpg"
+ },
+ "card-romanian-oil-grab-axis.jpg": {
+  "card": "Romanian oil grab",
+  "line": "U.S. Air Force photo, via the Library of Congress (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:B-24D%27s_fly_over_Polesti_during_World_War_II.jpg"
+ },
  "card-speer-self-responsibility-of-industry-axis.jpg": {
   "card": "Speer: self-responsibility of industry",
   "line": "Fred Poinsett, US Army Signal Corps (public domain)",
@@ -237,6 +272,13 @@
   "licence": "CC0",
   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
   "page": "https://commons.wikimedia.org/wiki/File:Bro%C5%84_oddzia%C5%82u_Puszczyka.jpg"
+ },
+ "card-strike-west-first-axis.jpg": {
+  "card": "Strike West first",
+  "line": "Bundesarchiv, Bild 101I-127-0353-06 / Huschke / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0 DE",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-127-0353-06,_Belgien,_Radfahrtruppen_und_Tross_auf_Vormarsch.jpg"
  },
  "card-sub-bases-axis.jpg": {
   "card": "Sub bases",
@@ -293,6 +335,13 @@
   "licence": "Public domain",
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:Pozna%C5%84,_Volkssturm_1944.jpg"
+ },
+ "card-weserubung-axis.jpg": {
+  "card": "Weserübung",
+  "line": "From T. K. Derry, The Campaign in Norway (HMSO, 1952) (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Narvik.jpg"
  },
  "card-zitadelle-axis.jpg": {
   "card": "Zitadelle",

@@ -1,5 +1,12 @@
 {
  "_about": "Photo credits: one entry per picture file in assets/cards/ whose Wikimedia Commons page has been read (see the photo credits list). On the public site only these pictures are shown.",
+ "card-achse-axis.jpg": {
+  "card": "Achse",
+  "line": "Unknown photographer (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:German_tanks_in_Rhodes.jpg"
+ },
  "card-activation-of-ob-sud-axis.jpg": {
   "card": "Activation of OB Süd",
   "line": "Kunstmann / Narodowe Archiwum Cyfrowe, 2-2082 (public domain)",
@@ -119,6 +126,13 @@
   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
   "page": "https://commons.wikimedia.org/wiki/File:Stra%C3%9Fburg-_Festung_und_Schornsteine_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._017371.jpg"
  },
+ "card-fruhlingserwachen-axis.jpg": {
+  "card": "Frühlingserwachen",
+  "line": "Unknown photographer (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:German_troops_at_the_beginning_of_Operation_Spring_Awakening.jpg"
+ },
  "card-german-nuclear-programme-axis.jpg": {
   "card": "German nuclear programme",
   "line": "Sgt Malcolm (Mickey) Thurgood, U.S. Army (public domain)",
@@ -181,6 +195,13 @@
   "licence": "Public domain",
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:German_troops_in_Russia,_1941_-_NARA_-_540155.jpg"
+ },
+ "card-m3-allies.jpg": {
+  "card": "M3",
+  "line": "Unknown photographer (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Grant_M3A3_u_Kurska_%C4%8Dervenec_1943.jpg"
  },
  "card-me-262-axis.jpg": {
   "card": "Me 262",

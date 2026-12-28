@@ -7,6 +7,13 @@
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:Narada_u_marsza%C5%82ka_Alberta_Kesselringa_na_froncie_w%C5%82oskim_(2-2082).jpg"
  },
+ "card-activation-of-ob-west-axis.jpg": {
+  "card": "Activation of OB West",
+  "line": "U.S. Army Air Forces photo 342-FH-3A20469-60115AC / U.S. National Archives 193761081 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Lingenfeld_train_statin_under_air_attack,_circa_in_1944_(193761081).jpg"
+ },
  "card-army-expansion-axis.jpg": {
   "card": "Army Expansion",
   "line": "U.S. National Archives, NARA 559369 (public domain)",
@@ -84,12 +91,26 @@
   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
   "page": "https://commons.wikimedia.org/wiki/File:Stra%C3%9Fburg-_Festung_und_Schornsteine_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._017371.jpg"
  },
+ "card-german-nuclear-programme-axis.jpg": {
+  "card": "German nuclear programme",
+  "line": "Sgt Malcolm (Mickey) Thurgood, U.S. Army (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:German_Experimental_Pile_-_Haigerloch_-_April_1945.jpg"
+ },
  "card-german-soviet-pact-axis.jpg": {
   "card": "German-Soviet Pact",
   "line": "Bundesarchiv, Bild 101I-121-0011A-23 / CC-BY-SA 3.0",
   "licence": "CC BY-SA 3.0 DE",
   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-121-0011A-23,_Polen,_Siegesparade,_Guderian,_Kriwoschein.jpg"
+ },
+ "card-gothic-line-axis.jpg": {
+  "card": "Gothic Line",
+  "line": "U.S. Army Signal Corps, SC 195655 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:SC_195655_-_Troops_of_338th_Inf.,_85th_Div.,_marching_toward_newly-won_position_in_Gothic_Line._19_September,_1944._(52609202898).jpg"
  },
  "card-herkules-axis.jpg": {
   "card": "Herkules",
@@ -118,6 +139,20 @@
   "licence": "CC BY-SA 3.0",
   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
   "page": "https://commons.wikimedia.org/wiki/File:RIAN_archive_637341_Wood_procurement_in_Leningrad,_October_1941.jpg"
+ },
+ "card-nordwind-axis.jpg": {
+  "card": "Nordwind",
+  "line": "Robert Lammens (CC0)",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Hoeve_Mottet_in_Marenne_na_doorgang_van_116_Panzer_Divisie_1945_Ardennenoffensief.jpg"
+ },
+ "card-panther-axis.jpg": {
+  "card": "Panther",
+  "line": "U.S. Army Signal Corps, SC 329852 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:SC_329852_-_A_German_Mark_V_Panther_tank_has_been_knocked_out_by_the_U.S._Army_Air_Corps._It_stands_alone_in_this_field_near_Ploy,_France._14_October,_1944._(52594167116).jpg"
  },
  "card-panzer-iv-axis.jpg": {
   "card": "Panzer IV",
@@ -181,6 +216,13 @@
   "licence": "CC BY-SA 3.0 DE",
   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-554-0872-35,_Tunesien,_Panzer_VI_(Tiger_I).jpg"
+ },
+ "card-type-ix-u-boat-axis.jpg": {
+  "card": "Type IX U-boat",
+  "line": "U.S. Naval History and Heritage Command, NH 71374 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:German_type_IX_submarine_docking_at_Troms%C3%B8,_Norway,_during_World_War_II_(NH_71374).jpg"
  },
  "card-type-xxi-axis.jpg": {
   "card": "Type XXI",

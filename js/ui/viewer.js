@@ -466,7 +466,7 @@ const headlineRules = () => {
 // Weiss is played, so from then on "Soviet occupation of eastern Poland" can only be played for its resources.
 const overWhy = (g, c) => g.overReason(c) || (c && c.name === "Soviet occupation of eastern Poland" && g.flags.soviet_E2 ? "the USSR has already occupied eastern Poland" : "");
 const RULES_VERSION = 41;
-const BUILD = "28 Dec 19:40";          // changed by hand each time the page is updated                                // the version a new game gets
+const BUILD = "28 Dec 20:25";          // changed by hand each time the page is updated                                // the version a new game gets
 function begin(seed) {
   headlineRules();
   RULES.reserve_clear_from = S.rcFrom; RULES.auto_region_from = S.arFrom; RULES.market_phase_from = S.mpFrom; RULES.over_removed_from = S.orFrom; RULES.over_all_from = S.oaFrom; RULES.successors_from = S.suFrom; RULES.move_phase_from = S.mvFrom; RULES.q2_from = RULES.invest_med_from = S.b3From; RULES.b4_from = RULES.sealion_window_from = S.b4From;
@@ -1210,11 +1210,12 @@ function showBrief() {
 // PHOTO CREDITS (Adam, 28 Dec 2026: "Some photos just need acknowledgements"): every photograph on show, who to credit, its
 // licence and its page on Wikimedia Commons, from js/data/credits.json. Reached from the main screen.
 function showCredits() {
-  const list = photoCredits().slice().sort((x, y) => x.card.localeCompare(y.card));
+  // (two picture files with the same card name and the same credit, e.g. the two halves of one photograph, are listed once)
+  const list = [...new Map(photoCredits().map((c) => [c.card + "|" + c.line, c])).values()].sort((x, y) => x.card.localeCompare(y.card));
   const item = (c) => `<li><a href="${esc(c.page)}" target="_blank" rel="noopener">${esc(c.card)}</a><span class="who">${esc(c.line)}` +
     (c.licence_url ? ` · <a href="${esc(c.licence_url)}" target="_blank" rel="noopener">${esc(c.licence)}</a>` : c.licence && !c.line.toLowerCase().includes(c.licence.toLowerCase()) ? ` · ${esc(c.licence)}` : "") + `</span></li>`;
   $("infoBody").innerHTML = `<p class="news-k">Acknowledgements</p><h2>Photo credits</h2>
-    <p class="brief-how">${list.length} photographs, all from Wikimedia Commons. Each has been cropped and resized for its card, and some are shown in black and white.
+    <p class="brief-how">Photographs on ${list.length} cards so far, all from Wikimedia Commons. Each has been cropped and resized for its card, and some are shown in black and white.
     Where a picture is under a Creative Commons licence, the version on the card is offered under the same licence. Tap a card's name for the picture's own page.</p>
     <ul class="obj credits">${list.map(item).join("")}</ul>`;
   $("dlgInfo").classList.add("brief");

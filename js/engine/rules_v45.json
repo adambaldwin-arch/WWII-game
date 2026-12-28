@@ -1,0 +1,290 @@
+{
+ "backstop_deadline": true,
+ "atl_us_yearly": true,
+ "soviet_build": true,
+ "build_units": {
+  "A": 3,
+  "L": 2
+ },
+ "cape_route": true,
+ "us_cap": 1,
+ "buy_any": true,
+ "capital_rule": true,
+ "per_power_actions": true,
+ "smart_invest": true,
+ "buy_to_top": true,
+ "lifespans": true,
+ "cubes": {
+  "A": [
+   26,
+   12
+  ],
+  "L": [
+   34,
+   16
+  ]
+ },
+ "us_war_at": 15,
+ "buy_action": true,
+ "westwall": true,
+ "phoney_war": true,
+ "rearm": [
+  0,
+  2,
+  1
+ ],
+ "axis_start": [
+  5,
+  6,
+  1
+ ],
+ "capital_bonus_regions": [
+  "W1",
+  "E9",
+  "G1"
+ ],
+ "cost_override": {
+  "Fall Gelb": [
+   4,
+   1,
+   0
+  ],
+  "Manhattan Project": [
+   1,
+   2,
+   3
+  ]
+ },
+ "gelb_row": true,
+ "wair_start": -1,
+ "gelb_all_bonus": true,
+ "move_range": 3,
+ "manstein_from": 3,
+ "maginot": true,
+ "objv2": true,
+ "no_sudden": true,
+ "ll_mode": "routes",
+ "nuc_vp": 1,
+ "thresholds": {
+  "1": 7,
+  "2": 7,
+  "3": 5
+ },
+ "vp_start": 1,
+ "secret_vp": {
+  "L": {
+   "bomber": 1,
+   "holdmed": 1,
+   "deep": 1,
+   "motherland": 1,
+   "second": 2,
+   "race": 2
+  },
+  "A": {
+   "lenin": 2,
+   "lebens": 2,
+   "oil": 2,
+   "fortress": 4,
+   "wonder": 4,
+   "balkans": 4
+  }
+ },
+ "upgrade_replace": true,
+ "retire_n": 3,
+ "hand_plus": true,
+ "allied_win_at": 2,
+ "cards_only": true,
+ "carry": 3,
+ "buildup": true,
+ "hand_bonus": {
+  "A": 1,
+  "L": 1
+ },
+ "discount": "minus1",
+ "buy_cap": 2,
+ "scout": true,
+ "barb_row": true,
+ "auto_unlock": true,
+ "stocks": "one",
+ "ab_allied": true,
+ "ab_lvl": 2,
+ "marita_italy": true,
+ "bomb_discard": [
+  3,
+  2
+ ],
+ "bot2": true,
+ "pact_any": true,
+ "landing_lvl": 1,
+ "allied_row": [
+  "Overlord",
+  "Bagration",
+  "Fall Blau I",
+  "Zitadelle",
+  "Husky",
+  "Wacht am Rhein"
+ ],
+ "west_chain": true,
+ "unlock_top": true,
+ "allied_early": 8,
+ "era1_scale": "minus1",
+ "air_die": [
+  0,
+  0,
+  0,
+  1,
+  1,
+  2
+ ],
+ "breakthrough": true,
+ "stack": [
+  6,
+  8
+ ],
+ "parallel_war": 2,
+ "libya_start": 1,
+ "egypt_start": 1,
+ "research_save": true,
+ "manh_row": true,
+ "mg_unlock": true,
+ "mg_jump": true,
+ "mg_gamble": true,
+ "dragoon_port": true,
+ "dragoon_torch": true,
+ "herk_lvl1": true,
+ "herk_reach": true,
+ "ww_drain": [
+  3,
+  5
+ ],
+ "prio_override": {
+  "Herkules": 4,
+  "Crossbow": 3,
+  "Operation Most III": 3,
+  "Peenemünde conference": 3,
+  "Republic of Salò": 3,
+  "Plot exposed": 3,
+  "Nordwind": 3,
+  "July plot": 3,
+  "Hungary defects": 3,
+  "Warsaw Uprising": 3,
+  "Type XXI": 3,
+  "Me 262": 3,
+  "V-2": 3,
+  "Alsos": 3,
+  "Activation of OB Süd": 3
+ },
+ "cairo_fixed": 1,
+ "mg_limit": true,
+ "allies_in_italy_stat": true,
+ "war_row": true,
+ "war_noair": true,
+ "war_gamble": true,
+ "war_ops": 2,
+ "war_fuel": true,
+ "husky_row": true,
+ "rome_e2": 1,
+ "anzio_unlock": 1,
+ "anzio_land": 1,
+ "anzio_chain": 1,
+ "row_unlocks": [
+  "Shingle (Anzio)",
+  "Buffalo / Diadem"
+ ],
+ "fix16": [
+  "me262"
+ ],
+ "cut_cards": [
+  "Elektroboot research",
+  "Schnorchel",
+  "Jet engines",
+  "Gloster Meteor",
+  "V-3 London Gun",
+  "Tripartite Pact",
+  "Wasserkante",
+  "Störfang",
+  "Dutch merchant fleet"
+ ],
+ "fbii_unlock": 1,
+ "alsos_free": 1,
+ "halt_order": 1,
+ "stand_fast": 2,
+ "carry_half": 1,
+ "no_danzig_g1": 1,
+ "danzig_b2": 2,
+ "pact_setup": 1,
+ "rearm_unit": 1,
+ "packs": 1,
+ "strips": 1,
+ "strip_noviol": 1,
+ "strip_back": 1,
+ "swe44": 1,
+ "strip_inc": "trade",
+ "neutral_cards": 1,
+ "tk_symbolic": 1,
+ "transit_m": 1,
+ "prep": 1,
+ "ll_amts": [
+  1,
+  2,
+  2
+ ],
+ "atomic": 1,
+ "us_income_stage": {
+  "2": [
+   1,
+   2,
+   1
+  ],
+  "3": [
+   2,
+   2,
+   2
+  ]
+ },
+ "us_units_stage": {
+  "2": [
+   1,
+   0
+  ],
+  "3": [
+   1,
+   1
+  ]
+ },
+ "time_track": {
+  "per_power": [
+   12,
+   2
+  ],
+  "cost": {
+   "bigop": 4,
+   "op2": 3,
+   "op1": 2,
+   "event": 1,
+   "resources": 1,
+   "reserve": 1,
+   "friction": 1,
+   "scout": 1,
+   "build": 2,
+   "move": 2,
+   "upgrade": 2,
+   "invest": 2,
+   "attack": 2
+  },
+  "axis_bonus": 1,
+  "card_over": {
+   "Fall Weiss": 3,
+   "Strike West first": 3,
+   "Romanian oil grab": 3,
+   "Danzig ultimatum": 3,
+   "Fall Gelb": 3,
+   "Barbarossa": 3
+  }
+ },
+ "life_fix": 1,
+ "no_escalation": 1,
+ "no_bomb_cut": 1,
+ "barb_each": 1,
+ "no_atl_cash": 1
+}

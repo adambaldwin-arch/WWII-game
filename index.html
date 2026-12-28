@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>WWII Europe: 1939-1945</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Stardos+Stencil:wght@400;700&display=swap">
+<link rel="stylesheet" href="css/viewer.css">
+<link rel="stylesheet" href="css/cards.css">
+</head>
+<body>
+<!--
+  WATCH MODE: the computer plays both sides and you step through the game on the map.
+  The page is three areas: the top strip (season and VP marker), the map, and the side panel.
+  All the behaviour is in js/ui/viewer.js (the screen) and js/ui/mapview.js (the map).
+  The rules engine in js/engine/ knows nothing about the screen.
+-->
+<!-- THE MAIN SCREEN (28 Dec 2026): the list of saved games and New game. It lies over the game, which stays laid out
+     underneath (hidden) so the map keeps its size. Drawn by renderHome() in js/ui/viewer.js. -->
+<main class="home" id="home" hidden aria-label="Main screen: your games"></main>
+
+<div class="app off" id="app">
+
+  <header class="top">
+    <div class="when" data-x="seasons" role="button" tabindex="0" aria-label="The season: tap for what it means">
+      <h1 id="seasonName">Summer 1939</h1>
+      <p id="eraLine">Era 1</p>
+    </div>
+    <ol class="seasons" id="seasonStrip" data-x="seasons" aria-label="The 24 seasons of the game: tap for what they mean"></ol>
+    <div class="vp" data-x="vp" role="button" tabindex="0" aria-label="The score: tap for what it means">
+      <p class="vp-cap"><span id="vpStatus">VP marker</span> <b id="vpText">Allied 1</b></p>
+      <div class="vp-row"><span class="vp-end">Allies</span><ol id="vpTrack" aria-hidden="true"></ol><span class="vp-end">Axis</span></div>
+    </div>
+    <button class="btn quiet" id="btnNew" type="button">New game</button>
+  </header>
+
+  <!-- MAP / TABLE switch. "Map": the map with a slim rail beside it (resources, time, the question and the action
+       buttons). "Table": the panel covers the map, with the tabs Action, Tracks, Cards and Log at full size. -->
+  <div class="seg viewseg" id="viewSeg" role="group" aria-label="Show the map, or give the cards the whole screen">
+    <button type="button" data-view="map" class="on">Map</button><button type="button" data-view="cards">Table</button>
+  </div>
+
+  <main class="map" id="map">
+    <div class="stage" id="stage">
+      <div class="map-svg" id="mapSvg"></div>
+      <div class="chips" id="chips"></div>
+    </div>
+    <p class="map-msg" id="mapMsg">Loading the map…</p>
+    <!-- THE BATTLE DISPLAY: forces, dice and result of the battle being shown on the map -->
+    <section class="battle" id="battle" hidden aria-live="polite"></section>
+    <div class="map-tools" id="mapTools">
+      <button class="tool" id="zoomIn" type="button" aria-label="Zoom in">+</button>
+      <button class="tool" id="zoomOut" type="button" aria-label="Zoom out">−</button>
+      <button class="tool wide" id="zoomFit" type="button">Fit</button>
+      <button class="tool wide" id="btnKey" type="button">Key</button>
+      <button class="tool wide" id="btnRoutes" type="button" aria-pressed="false" aria-label="Show sea routes and info boxes">Sea</button>
+      <button class="tool wide" id="btnTerrain" type="button" aria-pressed="false" aria-label="Show terrain and dice">Terrain</button>
+      <button class="tool wide" id="btnFlags" type="button" aria-pressed="false" aria-label="Show flags in place of region names">Flags</button>
+      <button class="tool wide" id="btnUnits" type="button" aria-pressed="true" aria-label="Show unit counters">Units</button>
+      <button class="tool wide both" id="btnReview" type="button" aria-label="Look through every card, one at a time">All cards</button>
+      <button class="tool wide both" id="btnReload" type="button" aria-label="Load the newest version of the page">Reload</button>
+    </div>
+    <aside class="sheet" id="sheet" hidden></aside>
+  </main>
+
+  <aside class="panel">
+    <nav class="tabs" id="tabs">
+      <button type="button" data-tab="action" class="on">Action</button>
+      <button type="button" data-tab="board">Tracks</button>
+      <button type="button" data-tab="cards">Cards</button>
+      <button type="button" data-tab="log">Log</button>
+    </nav>
+    <!-- MY RESOURCES AND TIME: what one side has to spend right now, always on show whichever tab is open -->
+    <div class="resbar" id="resBar" role="button" tabindex="0"></div>
+    <div class="tabbody" id="tabbody"></div>
+    <!-- PLAYING A SIDE: this bar takes the place of the watch buttons below -->
+    <footer class="controls playbar" id="playBar" hidden>
+      <p id="playMsg"></p>
+      <button class="btn" id="btnUndo" type="button" hidden title="Take back your last choice. Only while nothing new has been revealed: no dice, no cards, no move by the other side.">Undo</button>
+      <button class="btn" id="btnTip" type="button" aria-pressed="false">Tip</button>
+      <button class="btn primary" id="btnMyMove" type="button">My move</button>
+    </footer>
+    <footer class="controls" id="watchBar">
+      <button class="btn" id="btnBack" type="button">Back</button>
+      <button class="btn primary" id="btnNext" type="button">Next action</button>
+      <button class="btn" id="btnSeason" type="button">Next season</button>
+      <button class="btn" id="btnAuto" type="button" aria-pressed="false">Auto-play</button>
+      <div class="speed" id="speed" role="group" aria-label="Auto-play speed">
+        <button type="button" data-speed="0">Slow</button>
+        <button type="button" data-speed="1">Steady</button>
+        <button type="button" data-speed="2">Fast</button>
+      </div>
+    </footer>
+  </aside>
+</div>
+
+<dialog class="dlg" id="dlgNew">
+  <h2>New game</h2>
+  <p>Every game has a number. The same number always plays out the same way, so you can watch a game again or tell someone which one to look at.</p>
+  <div class="seg" id="modeSeg" role="group" aria-label="Who plays">
+    <button type="button" data-mode="A" class="on">Play as Axis</button><button type="button" data-mode="L">Play as Allies</button><button type="button" data-mode="">Watch</button>
+  </div>
+  <!-- (two-player games) offered only where this copy of the page has a shared-game store: see js/net/store.js -->
+  <div class="seg" id="oppSeg" role="group" aria-label="Who you play against" hidden>
+    <button type="button" data-opp="0" class="on">Against the computer</button><button type="button" data-opp="1">Against another player</button>
+  </div>
+  <p class="note" id="modeNote"></p>
+  <div class="seg" id="easySeg" role="group" aria-label="Easy or standard">
+    <button type="button" data-easy="1" class="on">Easy: with tips</button><button type="button" data-easy="0">Standard</button>
+  </div>
+  <p class="note" id="easyNote"></p>
+  <!-- The "Computer: tough / cautious" choice is no longer offered (Adam, 25 Dec 2026): the computer always plays each side's
+       better style, cautious as the Axis and bold as the Allies. The buttons stay in the page, hidden, so nothing else changes. -->
+  <div class="seg" id="toughSeg" role="group" aria-label="How the computer plays" style="display:none">
+    <button type="button" data-tough="1" class="on">Computer: tough</button><button type="button" data-tough="0">Computer: cautious</button>
+  </div>
+  <p class="note" id="toughNote" style="display:none"></p>
+  <div class="seg" id="hlSeg" role="group" aria-label="Headlines expansion">
+    <button type="button" data-hl="0" class="on">Headlines: off</button><button type="button" data-hl="1">Headlines: on</button>
+  </div>
+  <p class="note" id="hlNote"></p>
+  <div class="seg" id="newsSeg" role="group" aria-label="Newsreel">
+    <button type="button" data-news="1" class="on">Newsreel: on</button><button type="button" data-news="0">Newsreel: off</button>
+  </div>
+  <p class="note">The newsreel sets the scene, then opens each season with the news from your game. It changes no rule.</p>
+  <button class="btn primary" id="dlgRandom" type="button">Start a new random game</button>
+  <div class="dlg-row">
+    <label for="seedInput">Game number</label>
+    <input id="seedInput" type="number" inputmode="numeric" min="0" max="999999" placeholder="e.g. 1939">
+    <button class="btn" id="dlgSeed" type="button">Play this one</button>
+  </div>
+  <p class="note" id="dlgNewMsg" role="status"></p>
+  <button class="btn quiet" id="dlgCancel" type="button">Cancel</button>
+</dialog>
+
+<!-- (two-player games) join a game another player started: type its code -->
+<dialog class="dlg" id="dlgJoin">
+  <h2>Join a game</h2>
+  <p>The player who started the game has a six-character code on their screen. Type it here.</p>
+  <div class="dlg-row">
+    <label for="joinCode">Game code</label>
+    <input id="joinCode" type="text" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false" maxlength="8" placeholder="e.g. K7M2QX">
+  </div>
+  <div class="seg" id="joinEasySeg" role="group" aria-label="Easy or standard">
+    <button type="button" data-easy="1" class="on">Easy: with tips</button><button type="button" data-easy="0">Standard</button>
+  </div>
+  <div class="seg" id="joinNewsSeg" role="group" aria-label="Newsreel">
+    <button type="button" data-news="1" class="on">Newsreel: on</button><button type="button" data-news="0">Newsreel: off</button>
+  </div>
+  <p class="note" id="joinMsg" role="status"></p>
+  <div class="confirm" id="joinSides" hidden></div>
+  <button class="btn primary" id="joinGo" type="button">Join</button>
+  <button class="btn quiet" id="joinCancel" type="button">Cancel</button>
+</dialog>
+
+<!-- the big card: opens when a card is tapped, closes on the next tap -->
+<!-- "what is this, and so what?": opens when a track, the score, the season or the resource bar is tapped -->
+<dialog class="infodlg newsdlg" id="dlgNews" aria-label="Newsreel"><div id="newsBody"></div><p class="hint" id="newsHint">Tap anywhere to continue</p></dialog>
+<dialog class="infodlg" id="dlgInfo" aria-label="Explanation"><div id="infoBody"></div><p class="hint">Tap anywhere to close</p></dialog>
+<!-- CARD REVIEW: every card in the game, one at a time, numbered, big face and small face side by side -->
+<dialog class="carddlg reviewdlg" id="dlgReview" aria-label="All cards, one at a time">
+  <p class="rv-head" id="rvHead"></p>
+  <div class="rv-cards"><div id="rvBig"></div><div id="rvSmall"></div></div>
+  <div class="rv-bar">
+    <button class="tool wide" type="button" data-rv="-10">−10</button><button class="tool wide" type="button" data-rv="-1">◀ Back</button>
+    <button class="tool wide" type="button" data-rv="1">Next ▶</button><button class="tool wide" type="button" data-rv="10">+10</button>
+    <button class="tool wide" type="button" data-rv="close">Close</button>
+  </div>
+</dialog>
+<dialog class="carddlg" id="dlgCard" aria-label="Card"><div id="cardBig"></div><p id="cardInfo"></p><div class="cardacts" id="cardActs"></div><p class="hint">Tap anywhere else to close</p></dialog>
+
+<script type="module" src="js/ui/viewer.js"></script>
+</body>
+</html>

@@ -1,0 +1,561 @@
+/* CARD FACES, after the design project's card pack (63 x 88 mm, drawn at 252 x 352 px).
+   .gcbox is the box the card sits in: it takes up 252*k by 352*k on the page, and the card inside is
+   scaled by the same k. Set --k on the box or on anything around it. */
+.gcbox { --paper: #f6f1e4; --ink: #1d1d1d;
+  display: block; width: calc(252px * var(--k, 1)); height: calc(352px * var(--k, 1)); flex: none;
+  padding: 0; margin: 0; border: 0; background: none; text-align: left; cursor: pointer; position: relative;
+  -webkit-tap-highlight-color: transparent; }
+.gc { width: 252px; height: 352px; transform: scale(var(--k, 1)); transform-origin: 0 0; position: absolute; left: 0; top: 0;
+  border-radius: 12px; background: var(--paper); color: var(--ink); box-shadow: 0 1px 4px #000a; overflow: hidden;
+  display: flex; flex-direction: column; font: 11px/1.3 "Helvetica Neue", Helvetica, "Segoe UI", Roboto, Arial, sans-serif; letter-spacing: 0; text-transform: none; }
+.gc-band { color: #fff; padding: 6px 8px 5px; display: flex; align-items: center; gap: 6px; min-height: 40px; }
+.gc.Axis .gc-band { background: #3b3b3b; } .gc.Allies .gc-band { background: #24538f; } .gc.Region .gc-band { background: #6b5a2e; }
+.gc.soviet .gc-band { background: #9b1c1c; } .gc.Friction .gc-band { background: #6e2f1c; }
+.gc-roundel { width: 26px; height: 26px; border-radius: 50%; flex: none; display: grid; place-items: center; font-size: 13px; font-weight: 800; border: 2px solid #fff; background: #666; overflow: hidden; }
+.gc-roundel svg { width: 100%; height: 100%; display: block; }
+/* top right corner: what the event costs, and its weeks on the time track */
+.gc-costbox { flex: none; align-self: stretch; display: flex; flex-direction: column; align-items: flex-end; justify-content: center; gap: 2px;
+  background: var(--paper); color: var(--ink); border-radius: 8px; padding: 3px 5px; margin: -2px -3px -1px 0; }
+.gc-pay { display: flex; align-items: center; } .gc-pay .gc-res { margin-right: 0; margin-left: 4px; } .gc-pay .gc-res:first-child { margin-left: 0; }
+.gc-costbox .gc-wk { margin: 0; }
+.gc-title { flex: 1; min-width: 0; } .gc-name { font-weight: 800; font-size: 13.5px; line-height: 1.1; } .gc-type { font-size: 9.5px; opacity: .85; }
+.gc-num { font-size: 9px; opacity: .85; align-self: flex-start; }
+.gc-value { width: 26px; height: 26px; border-radius: 50%; background: #fff; color: #111; font-weight: 900; font-size: 15px; display: grid; place-items: center; flex: none; }
+.gc-art { height: 118px; background: #bbb center / cover no-repeat; flex: none; filter: grayscale(1); }
+.gc.mini .gc-art { height: 150px; }   /* the small card has little text, so its photo can be bigger */
+.gc-art.none { background: repeating-linear-gradient(45deg, #cfc8b6, #cfc8b6 8px, #d9d3c2 8px, #d9d3c2 16px); display: grid; place-items: center; color: #6d6656; font-size: 10px; filter: none; }
+.gc-syms { display: flex; gap: 4px; padding: 5px 8px 0; align-items: center; } .gc-lab { font-size: 10px; color: #555; margin-right: 2px; }
+.gc-res { display: inline-flex; align-items: center; gap: 2px; margin-right: 5px; } .gc-res b { font-size: 13px; font-weight: 800; line-height: 1; }
+.gc-tok { width: 17px; height: 17px; border-radius: 50%; display: grid; place-items: center; font-size: 10.5px; font-weight: 800; border: 1.5px solid #111; flex: none; }
+.gc-tok svg { width: 12px; height: 12px; display: block; }
+.gc-tok.o { background: none; border: 0; border-radius: 0; width: 15px; height: 19px; margin: -1px 0; }
+.gc-tok.o svg { width: 15px; height: 19px; }
+.gc-tok.m { background: none; border: 0; border-radius: 0; width: 18px; height: 17px; }
+.gc-tok.m svg { width: 18px; height: 17px; } .gc-tok.c { background: #d9a520; color: #111; }
+.gc-cost { display: flex; align-items: center; gap: 4px; padding: 4px 8px 0; font-weight: 600; font-size: 10px; } .gc-free { font-weight: 800; font-size: 10px; }
+.gc-wk { margin-left: auto; display: inline-flex; align-items: center; gap: 2px; background: #222; color: #fff; border-radius: 7px; padding: 1px 6px; font-weight: 800; font-size: 10.5px; }
+.gc-wk svg { width: 10px; height: 10px; }
+.gc-body { padding: 5px 8px 0; flex: 1; overflow: hidden; min-height: 0; }
+/* the one short line of effect: large on the small card, a bold heading on the big one */
+.gc-sum { font-weight: 700; font-size: 1.36em; line-height: 1.22; text-wrap: balance; }
+.gc.full .gc-sum { font-size: 1.1em; margin-bottom: 5px; padding-bottom: 5px; border-bottom: 1px solid #0002; }
+.gc-print { color: #333; } .gc-pre { font-style: italic; color: #444; margin-bottom: 3px; }
+.gc-foot { padding: 4px 8px 6px; font-size: 9px; color: #444; display: flex; gap: 6px; align-items: center; border-top: 1px solid #0001; min-height: 22px; }
+.gc-life { font-weight: 700; white-space: nowrap; } .gc-unl { margin-left: auto; text-align: right; }
+.gc-flag { position: absolute; top: 44px; right: 6px; color: #c00; font-size: 16px; text-shadow: 0 0 2px #fff; }
+
+/* a hand of cards in the side panel: the screen code sets --k and the number of columns to fit the panel */
+.hand { display: grid; gap: 8px; justify-content: start; margin-top: 8px; }
+.gcbox:active .gc { filter: brightness(.9); }
+/* MAP / CARDS. The page is a grid: top strip, map, panel. The switch sits over the top left corner of the map.
+   With "Cards" chosen (.app.big) the map is put away and the panel takes its place as well as its own. */
+.top { grid-row: 1; } .map { grid-row: 2; grid-column: 1; } .panel { grid-row: 2; grid-column: 2; }
+.viewseg { grid-row: 2; grid-column: 1; align-self: start; justify-self: start; position: relative; z-index: 6; margin: 12px; background: var(--slat); box-shadow: 0 2px 8px #0006; }
+.viewseg button { min-width: 84px; padding: 0 14px; }
+@media (max-width: 760px), (max-aspect-ratio: 1/1) { .panel { grid-row: 3; grid-column: 1; } }
+.app.big .map { display: none; }
+.app.big .panel { grid-row: 2 / -1; grid-column: 1 / -1; }
+.app.big .viewseg { margin: 4px 0 0 8px; box-shadow: none; }
+.app.big .tabs { padding-left: 196px; min-height: 52px; }        /* room for the switch beside the tabs */
+/* one side's cards: the hand right across, then the Strategic Reserve and the table row side by side, then the market */
+.table-head { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.table-head .seg { width: 220px; max-width: 100%; flex: none; } .table-head em { color: var(--dim); font-style: normal; font-size: 14px; }
+.table-body { display: flex; flex-wrap: wrap; gap: 4px 22px; align-items: flex-start; }
+.tsec { min-width: 0; } .tsec.wide { flex: 1 1 100%; }
+.tsec h3 { font: 600 13px/1 var(--body); letter-spacing: .14em; text-transform: uppercase; color: var(--dim); margin: 12px 0 0; }
+.tsec h3 em { font-style: normal; letter-spacing: 0; text-transform: none; margin-left: 8px; }
+.tsec .row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.tsec .empty { margin-top: 8px; }
+/* cards played or bought in the step being shown (Action tab) */
+.played { display: flex; flex-wrap: wrap; gap: 10px; margin: 8px 0 4px; --k: .56; }
+.played figure { margin: 0; } .played figcaption { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--dim); margin-bottom: 4px; }
+/* the big card you get by tapping one */
+.carddlg { border: 0; background: none; padding: 0; max-width: none; max-height: none; overflow: visible; color: var(--chalk); }
+.carddlg::backdrop { background: rgba(8, 10, 9, .78); }
+.carddlg .gcbox { cursor: default; margin: 0 auto; }
+.carddlg .gc { box-shadow: 0 8px 40px #000c; }
+.carddlg p { margin: 12px auto 0; text-align: center; font-size: 15px; max-width: 520px; display: flex; flex-wrap: wrap; gap: 4px 6px; justify-content: center; align-items: center; }
+.carddlg p .gc-tok { display: inline-grid; }
+.carddlg .hint { color: var(--dim); font-size: 13px; }
+
+/* the resource bar under the tabs: each side's oil, materials and cash, always on show */
+.resbar { display: flex; flex-wrap: wrap; gap: 5px 22px; align-items: center; padding: 8px 12px; background: var(--slat-2); border-bottom: 1px solid #0c0f0e; color: var(--chalk); flex: none; }
+.rb { display: inline-flex; align-items: center; white-space: nowrap; }
+.rb-n { font: 600 11px/1 var(--body); letter-spacing: .08em; text-transform: uppercase; color: var(--dim); margin-right: 7px; min-width: 46px; }
+.rb .gc-res { min-width: 36px; }                 /* fixed widths, so the sides line up like a small table when they stack */
+.rb-t { display: inline-flex; align-items: center; gap: 4px; margin-left: 8px; padding-left: 10px; border-left: 1px solid var(--rule); font-size: 14px; color: var(--dim); }
+.rb-t svg { width: 15px; height: 15px; color: var(--chalk); } .rb-t b { font-size: 16px; font-weight: 800; color: var(--chalk); }
+.rb .lamp { margin-right: 6px; }
+.rb .gc-res { margin-right: 6px; gap: 2px; } .rb .gc-res b { font-size: 16px; } .rb .gc-res.nil { opacity: .45; }
+.rb .gc-tok.o, .rb .gc-tok.o svg { width: 14px; height: 18px; } .rb .gc-tok.m, .rb .gc-tok.m svg { width: 17px; height: 16px; }
+.rb .gc-tok.c { width: 17px; height: 17px; font-size: 11px; }
+.rb .gc-tok.o svg path:first-child, .rb .gc-tok.o svg ellipse { stroke: #7a847d; }   /* a pale outline so the black drum shows on the dark panel */
+.rb .gc-tok.m svg path { fill: #8b95a3; stroke: #0c0f0e; }
+.resbar { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+/* a market card with its price underneath */
+.buy p { margin: 3px 0 4px; text-align: center; font-size: 14px; color: var(--dim); } .buy p b { color: var(--chalk); font-size: 16px; }
+
+/* ---------------------------------------------------------------- PLAY MODE: the prompt in the Action tab */
+.prompt { border: 1.5px solid var(--brass); }
+.opts { display: grid; gap: 8px; margin-top: 10px; }
+.btn.opt { width: 100%; min-height: 50px; padding: 8px 14px; text-align: left; display: block; font-size: 17px; line-height: 1.2; white-space: normal; }
+.btn.opt small { display: block; font: 400 13px/1.3 var(--body); letter-spacing: 0; text-transform: none; color: var(--dim); margin-top: 3px; }
+.btn.opt.primary small { color: #3a2f12; }
+.btn.opt.picked { border-color: var(--brass); box-shadow: inset 0 0 0 1.5px var(--brass); }
+/* The secret objectives choice (rules version 41): one tile an objective, side by side on the Table, one under another in the rail.
+   Each tile is a big button: the VP in the corner, the name, what must be true, when it is checked, and whether it is true now. */
+.secgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; margin-top: 10px; }
+.btn.opt.sectile { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; text-align: left; min-height: 150px; padding: 12px 12px 10px; }
+.btn.opt.sectile b { font-size: 16px; line-height: 1.15; padding-right: 54px; }
+.btn.opt.sectile .vp { position: absolute; top: 10px; right: 10px; font: 700 15px/1 var(--body); color: var(--brass); letter-spacing: 0; }
+.btn.opt.sectile small { margin-top: 0; }
+.btn.opt.sectile small.yes { color: #8fd19e; }
+.btn.opt.sectile .tick { margin-top: auto; font: 600 12px/1 var(--body); letter-spacing: .06em; text-transform: uppercase; color: var(--dim); }
+.btn.opt.sectile.picked .tick { color: var(--brass); }
+
+.btn.opt .dice { vertical-align: -2px; }
+.confirm { display: flex; gap: 8px; margin-top: 12px; } .confirm .btn.opt { text-align: center; min-height: 48px; }
+.stepper { display: flex; align-items: center; gap: 10px; margin-top: 10px; font-size: 16px; }
+.stepper span { flex: 1; } .stepper b { min-width: 30px; text-align: center; font-size: 22px; }
+.stepper .btn { width: 50px; min-height: 46px; padding: 0; font-size: 24px; flex: none; }
+.prompt .played { --k: .5; } .prompt .buy .btn.opt { text-align: center; min-height: 44px; margin-top: 6px; }
+/* the bar that replaces the watch buttons */
+.playbar { display: flex; align-items: center; gap: 10px; } .playbar[hidden], #watchBar[hidden] { display: none; }
+.playbar p { flex: 1; margin: 0; font-size: 15px; } .playbar .btn { flex: none; min-width: 120px; }
+/* buttons under the big card */
+.cardacts { display: grid; gap: 8px; width: min(440px, 92vw); margin: 12px auto 0; }
+.cardacts:empty { display: none; } .cardacts .btn.opt { text-align: center; }
+.cardacts .btn.opt small { color: var(--dim); } .cardacts .btn.opt.primary small { color: #3a2f12; }
+.cardacts .gc-tok.o svg path:first-child, .cardacts .gc-tok.o svg ellipse { stroke: #7a847d; }
+#modeSeg { margin-bottom: 6px; } #modeNote { margin: 0 0 10px; }
+.prompt .now-head { font-size: 18px; } .news .lines { margin-top: 4px; }
+
+/* NOT PLAYABLE AS AN EVENT NOW: shaded with a banner (condition not met), red cost box (can't pay) */
+.gc.needs .gc-art, .gc.needs .gc-syms, .gc.needs .gc-body, .gc.needs .gc-foot { opacity: .42; }
+.gc.needs .gc-art { filter: grayscale(1) brightness(.8); }
+.gc-notyet { position: absolute; left: 0; right: 0; top: 70px; z-index: 2; background: #2b2b2bee; color: #fff; text-align: center; padding: 6px 8px 7px; }
+.gc.full .gc-notyet { top: 90px; }
+.gc-notyet b { display: block; font-size: 15px; letter-spacing: .12em; text-transform: uppercase; color: #f0c96a; }
+.gc-notyet span { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: 11px; line-height: 1.25; margin-top: 2px; }
+.gc.short .gc-costbox { background: #b8322a; color: #fff; box-shadow: 0 0 0 1.5px #fff inset; }
+.gc.short .gc-costbox .gc-tok.o svg path:first-child, .gc.short .gc-costbox .gc-tok.o svg ellipse { stroke: #fff; }
+.gc.short .gc-costbox .gc-tok.m svg path { fill: #fff; stroke: #111; }
+
+/* ---------------------------------------------------------------- THE BATTLE DISPLAY (on the map) */
+.battle { position: absolute; left: 50%; bottom: calc(10px + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 7;
+  width: min(600px, calc(100% - 20px)); background: #1c2321f2; color: var(--chalk); border: 1.5px solid var(--brass); border-radius: 8px;
+  padding: 10px 12px; box-shadow: 0 6px 24px #0009; }
+.battle[hidden] { display: none; }
+.bt-head { margin: 0 0 6px; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.bt-head b { font: 700 18px/1.1 var(--display); letter-spacing: .05em; text-transform: uppercase; }
+.bt-head span { font-size: 15px; } .bt-head em { margin-left: auto; font-style: normal; color: var(--dim); font-size: 13px; }
+.bt-row { display: flex; align-items: center; gap: 10px; padding: 5px 0; border-top: 1px solid var(--rule); min-height: 46px; }
+.bt-who { width: 76px; flex: none; font-weight: 600; font-size: 15px; } .bt-who small { display: block; font-weight: 400; color: var(--dim); font-size: 12px; margin-left: 18px; }
+.bt-units { flex: none; min-width: 84px; } .bt-units em { color: var(--dim); font-size: 13px; }
+.bt-dice { flex: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 5px; } .bt-dice small { color: var(--dim); font-size: 12px; }
+.die { width: 30px; height: 30px; border-radius: 6px; display: grid; place-items: center; font: 800 18px/1 var(--body); font-style: normal; flex: none; }
+.die.L { background: #f1efe6; color: #151515; }                                   /* light unit's die */
+.die.H { background: #3a3f3d; color: #fff; box-shadow: inset 0 0 0 1.5px #cfd4d1; }  /* heavy unit's die */
+.die.E { background: #b9862a; color: #fff; box-shadow: inset 0 0 0 1.5px #f3dca0; }  /* heavy, best armour */
+.die.air { background: #8fc0e8; color: #0d2c4a; border-radius: 50%; }             /* air support */
+.die.spin { opacity: .8; }
+.bt-mod { font-size: 18px; color: var(--brass); margin-left: 2px; }
+.bt-total { width: 40px; flex: none; text-align: right; font: 800 26px/1 var(--display); }
+.bt-result { margin: 6px 0 0; padding: 7px 10px; border-radius: 5px; font-size: 15px; font-weight: 600; background: var(--slat-2); }
+.bt-result.captured { background: #2f5a35; } .bt-result.repulsed, .bt-result.held { background: #6a2a25; } .bt-result.disputed { background: #6a5320; }
+.bt-result.wait { font-weight: 400; color: var(--dim); }
+.bt-foot { display: flex; align-items: center; gap: 8px; margin-top: 8px; } .bt-foot small { flex: 1; color: var(--dim); font-size: 12px; }
+.bt-foot .btn { min-height: 42px; padding: 0 14px; font-size: 15px; flex: none; }
+/* a loss floating up from a region */
+.burst { position: absolute; z-index: 4; pointer-events: none; transform: translate(-50%, -50%); padding: 4px 9px; border-radius: 99px;
+  font: 800 16px/1 var(--body); color: #fff; background: #c2281f; box-shadow: 0 0 0 2px #fff, 0 2px 8px #0008; white-space: nowrap;
+  animation: burst 2.3s ease-out forwards; }
+@keyframes burst { 0% { opacity: 0; transform: translate(-50%, -50%) scale(.6); } 12% { opacity: 1; transform: translate(-50%, -90%) scale(1.15); }
+  70% { opacity: 1; transform: translate(-50%, -190%) scale(1); } 100% { opacity: 0; transform: translate(-50%, -240%) scale(1); } }
+@media (prefers-reduced-motion: reduce) { .burst { animation: none; transform: translate(-50%, -190%); } }
+/* the other side's weeks, at the right of the resource bar */
+.rb-o { margin-left: auto; } .rb-o .rb-n { min-width: 0; } .rb-o .rb-t { border-left: 0; padding-left: 0; margin-left: 0; }
+/* Log tab: copy the log (for testing) */
+.copyrow { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; } .copyrow .btn { min-height: 40px; padding: 0 14px; font-size: 14px; flex: none; }
+.copybox { width: 100%; height: 220px; margin-bottom: 10px; font: 12px/1.35 ui-monospace, Menlo, monospace; background: #0f1312; color: var(--chalk); border: 1px solid var(--rule); border-radius: 4px; padding: 6px; }
+.copybox[hidden] { display: none; }
+
+/* a "turn" scene in the move display: the card played and what it did */
+.sc-body { display: flex; gap: 12px; align-items: flex-start; border-top: 1px solid var(--rule); padding-top: 8px; }
+.sc-cards { display: flex; gap: 8px; flex: none; --k: .46; } .sc-cards figure { margin: 0; }
+.sc-cards figcaption { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--dim); margin-bottom: 3px; }
+.sc-text { flex: 1; min-width: 0; font-size: 15px; } .sc-text .lines { margin: 0; } .sc-text .note { margin-top: 4px; }
+.bt-head .lamp { vertical-align: 2px; }
+.burst.plus { background: #2f7a3a; }
+
+/* EASY MODE: the tips */
+.tips { border: 1.5px dashed var(--brass); }
+.btn.opt.tip { border-color: #6b5a2e; } .btn.opt.tip.plain { cursor: default; background: transparent; }
+.btn.opt.tip small { color: var(--chalk); opacity: .8; }
+.playbar #btnTip { min-width: 70px; } .playbar #btnTip[hidden] { display: none; }
+#easySeg { margin-bottom: 6px; } #easySeg[hidden], #easyNote[hidden] { display: none; } #easyNote { margin: 0 0 10px; }
+
+/* ---------------------------------------------------------------- THE RAIL (map view, Adam 21 Dec)
+   With "Map" chosen (.app.rail) the panel is slim: resources and time, then the question and the action buttons.
+   The tabs, the cards and the log are in the Table view (.app.big). */
+.app.rail .tabs { display: none; }
+.app.rail .tabbody { padding: 8px; gap: 8px; }
+.app.rail .playbar p { display: none; } .app.rail .playbar { padding: 8px; } .app.rail .playbar .btn { flex: 1; min-width: 0; }
+.app.rail .playbar:not(:has(.btn:not([hidden]))) { display: none; }
+.app.rail .prompt { padding: 8px; } .app.rail .prompt .now-head { font-size: 16px; } .app.rail .now-head small { font-size: 12px; }
+.app.rail .opts { gap: 6px; margin-top: 8px; }
+.app.rail .btn.opt { min-height: 44px; padding: 6px 10px; font-size: 15px; } .app.rail .btn.opt small { font-size: 12px; margin-top: 1px; }
+.app.rail .confirm { flex-wrap: wrap; } .app.rail .confirm .btn.opt { flex: 1 1 100%; }
+.app.rail .note { font-size: 13px; }
+.app.rail .tips .h em { display: none; }
+@media (min-width: 761px) and (orientation: landscape) {        /* the rail beside the map */
+  .app.rail { grid-template-columns: minmax(0, 1fr) 218px; }
+  .app.rail .resbar { flex-direction: column; align-items: stretch; gap: 8px; padding: 8px 10px; }
+  .app.rail .rb { flex-wrap: wrap; row-gap: 5px; } .app.rail .rb-n { flex: 1 0 calc(100% - 32px); min-width: 0; }
+  .app.rail .rb-t { flex: 1 1 100%; margin-left: 0; padding-left: 0; border-left: 0; }
+  .app.rail .rb-o { margin-left: 0; flex-wrap: nowrap; } .app.rail .rb-o .rb-n { flex: none; } .app.rail .rb-o .rb-t { flex: none; }
+  .app.rail .stepper { flex-wrap: wrap; gap: 6px 10px; } .app.rail .stepper span { flex: 1 1 100%; }
+  .app.rail .played { --k: .66; } .app.rail .prompt .played { --k: .66; }
+  .app.rail .controls { grid-template-columns: 1fr 1fr; }
+  .app.rail .controls #btnNext { grid-column: 1 / -1; grid-row: 1; } .app.rail .controls #btnAuto, .app.rail .controls .speed { grid-column: 1 / -1; }
+  .app.rail .lines { font-size: 14px; }
+}
+@media (max-width: 760px), (max-aspect-ratio: 1/1) {             /* held upright: the rail runs under the map */
+  .app.rail { grid-template-rows: auto minmax(0, 64fr) minmax(0, 36fr); }
+  .app.rail .prompt .opts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* ---- "what is this, and so what?" (explain.js): rows that can be tapped, and the explanation's dialog ---- */
+.trk[data-x], .slat[data-x], .when[data-x], .vp[data-x], .seasons[data-x] { cursor: pointer; }
+.trk[data-x] { min-height: 40px; padding: 4px 6px; margin: 0 -6px; border-radius: 4px; }
+.trk[data-x] + .trk[data-x], .trk + .trk[data-x] { margin-top: 2px; }
+.trk[data-x] > span:first-child::after { content: "?"; display: inline-grid; place-items: center; width: 18px; height: 18px; margin-left: 8px; border-radius: 50%;
+  border: 1px solid var(--dim); color: var(--dim); font-size: 12px; font-weight: 600; vertical-align: 1px; }
+/* a round "?" beside a heading or in a prompt: opens the explanation (Adam, 27 Dec 2026: help for face-down cards, secret projects, Intelligence).
+   The ring is 22px; the invisible ::before stretches the finger target to about 40px. */
+.helpq { position: relative; display: inline-grid; place-items: center; width: 22px; height: 22px; margin: 0 8px; border-radius: 50%; border: 1px solid var(--dim);
+  color: var(--dim); font-size: 13px; font-weight: 600; font-style: normal; text-transform: none; letter-spacing: 0; cursor: pointer; vertical-align: 1px; }
+.helpq::before { content: ""; position: absolute; inset: -9px; }
+.helpq:active { background: #ffffff22; }
+.trk[data-x]:active, .slat[data-x]:active, .vp[data-x]:active, .when[data-x]:active { background: #ffffff14; }
+.tapnote { color: var(--dim); font-size: 13.5px; margin: 0 2px 8px; }
+.infodlg { border: 1px solid var(--rule); border-radius: 8px; background: #1b2220; color: var(--chalk); padding: 20px 22px 14px; width: min(600px, calc(100vw - 32px));
+  max-height: calc(100vh - 40px); overflow: auto; box-shadow: 0 10px 50px #000c; }
+.infodlg::backdrop { background: rgba(8, 10, 9, .72); }
+.infodlg h2 { font-size: 22px; margin: 0; letter-spacing: .02em; }
+.infodlg .info-now { color: var(--brass); font-size: 17px; font-weight: 600; margin: 4px 0 0; }
+.infodlg .info-h { font-size: 12.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--dim); margin: 16px 0 6px; }
+.infodlg ul { margin: 0; padding-left: 20px; display: grid; gap: 7px; }
+.infodlg li { font-size: 16px; line-height: 1.4; }
+.infodlg .info-h:first-of-type + ul li { font-size: 17px; }
+.infodlg .hint { color: var(--dim); font-size: 13px; text-align: center; margin: 16px 0 0; }
+.die.re { box-shadow: 0 0 0 2px #1d2422, 0 0 0 4px var(--brass); }   /* a heavy die that showed 1 and was rolled again (armour quality 2) */
+
+/* ---- the newsreel: typed out on a typewriter */
+.newsdlg { background: #ece5d3; color: #1d1b16; border-color: #8a8069; font-family: "American Typewriter", "Courier New", Courier, monospace; max-height: calc(100vh - 40px); overflow: auto; }
+.newsdlg h2 { font-family: Georgia, "Times New Roman", serif; font-size: 30px; line-height: 1.08; letter-spacing: 0; border-bottom: 3px double #1d1b16; padding-bottom: 10px; margin-bottom: 12px; }
+.newsdlg .news-k { font-size: 12.5px; letter-spacing: .16em; text-transform: uppercase; margin: 0 0 6px; color: #5d5646; }
+.newsdlg p { font-size: 16px; line-height: 1.5; margin: 0 0 10px; }
+.newsdlg .tw-rest { visibility: hidden; }
+.newsdlg.typing .news-real { visibility: hidden; }
+.newsdlg .news-real { font-size: 14.5px; border-top: 1px solid #8a8069; padding-top: 10px; margin-top: 14px; color: #3b372d; }
+.newsdlg .hint { color: #5d5646; font-family: system-ui, sans-serif; }
+/* ---- the headlines expansion: each headline is a newspaper cutting */
+.papers { display: grid; gap: 12px; margin-top: 12px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); align-items: stretch; }
+.hlprompt .paper { align-content: start; padding: 12px 14px 14px; }
+.hlprompt .confirm .btn { min-height: 56px; font-size: 17px; }
+.hl-names { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 6px; font-size: 14.5px; }
+.hl-names li.gone { opacity: .5; text-decoration: line-through; }
+.paper { display: grid; gap: 3px; text-align: left; width: 100%; background: #ece5d3; color: #1d1b16; border: 2px solid #8a8069; border-radius: 3px; padding: 10px 12px 11px; font: inherit; font-family: Georgia, "Times New Roman", serif; cursor: pointer; }
+.paper.still, .paper.gone { cursor: default; }
+.paper.still { margin-bottom: 8px; }
+.paper.picked { border-color: var(--brass); box-shadow: 0 0 0 3px var(--brass); }
+.paper .np-date { font: 11.5px system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #5d5646; }
+.paper .np-head { font-size: 20px; line-height: 1.1; font-weight: 700; text-transform: uppercase; letter-spacing: .01em; border-bottom: 1px solid #1d1b16; padding-bottom: 5px; }
+.paper .np-name { font-size: 13.5px; font-style: italic; color: #3b372d; }
+.paper .np-line { font-size: 14.5px; line-height: 1.35; }
+.paper .np-line b { font: 700 10.5px system-ui, sans-serif; letter-spacing: .1em; text-transform: uppercase; background: #1d1b16; color: #ece5d3; padding: 1px 5px; border-radius: 2px; margin-right: 4px; vertical-align: 1px; }
+.paper .np-line i { color: #5a2a1c; font-style: normal; font-weight: 600; }
+.paper.gone { opacity: .5; }
+.paper.gone .np-head { text-decoration: line-through; }
+.paper .np-stamp { font: 700 12px system-ui, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: #8c2b1d; }
+.hl-deck { font-size: 12.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--dim); margin: 10px 0 6px; }
+.hl-out { color: var(--dim); font-size: 13px; margin: 0 0 4px; }
+.hlprompt .paper .np-head { font-size: 21px; }
+.hlprompt .paper .np-line { font-size: 15.5px; line-height: 1.38; }
+.hlprompt .paper .np-name { font-size: 14.5px; }
+.paper .np-stamp.on { color: #1f5d2e; }
+.paper.live { border-color: #1f5d2e; cursor: default; }
+.hlprompt .paper.gone { opacity: .55; }
+
+/* ---- the odds of an attack (battle prompt) */
+.odds { margin: 10px 0 12px; }
+.odds-bar { display: flex; height: 14px; border-radius: 7px; overflow: hidden; background: #2a2f2c; gap: 2px; }
+.odds-bar i { display: block; min-width: 3px; }
+.odds-bar .cap, .odds b.cap { background: #4fae6a; }
+.odds-bar .dis, .odds b.dis { background: #d9a92b; }
+.odds-bar .rep, .odds b.rep { background: #c8553d; }
+.odds p { margin: 7px 0 3px; font-size: 15px; }
+.odds p b { color: #14181a; padding: 1px 6px; border-radius: 4px; font-variant-numeric: tabular-nums; }
+.odds small { color: var(--dim); font-size: 12.5px; line-height: 1.35; display: block; }
+.odds-up { font-weight: 700; color: var(--chalk); }
+
+/* ---- one row across the screen, whatever the width (Adam, 22 Dec 2026): the headlines, and the market's cards */
+.hlprompt .papers { grid-template-columns: repeat(var(--n, 5), minmax(0, 1fr)); gap: clamp(5px, .9vw, 12px); }
+.hlprompt .paper { padding: clamp(6px, 1vw, 14px); gap: clamp(2px, .3vw, 4px); overflow-wrap: anywhere; }
+.hlprompt .paper .np-head { font-size: clamp(11.5px, 1.75vw, 21px); padding-bottom: clamp(3px, .4vw, 5px); }
+.hlprompt .paper .np-line { font-size: clamp(10.5px, 1.3vw, 15.5px); }
+.hlprompt .paper .np-name { font-size: clamp(10.5px, 1.2vw, 14.5px); }
+.hlprompt .paper .np-date, .hlprompt .paper .np-stamp { font-size: clamp(8px, .95vw, 11.5px); letter-spacing: .05em; }
+.hlprompt .paper .np-line b { font-size: clamp(7.5px, .85vw, 10.5px); padding: 1px 4px; }
+.prompt .played.one-row { flex-wrap: nowrap; justify-content: center; }
+.prompt .played.one-row .buy { min-width: 0; }
+.prompt .played.one-row .buy .btn.opt { padding-left: 2px; padding-right: 2px; font-size: clamp(11px, 1.35vw, 15px); letter-spacing: .02em; white-space: nowrap; }
+.playbar #btnUndo { min-width: 80px; } .playbar #btnUndo[hidden] { display: none; }
+
+/* ---- the Market heading is a button: across the screen and back (Adam, 23 Dec 2026) */
+.now-head.tap { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.now-head.tap .mkt-x { margin-left: 8px; font-size: 1.05em; color: var(--brass); }
+.app.rail .now-head.tap { min-height: 44px; align-items: center; }
+
+/* ---- card text as bullet points, with the turning points picked out (Adam, 23 Dec 2026) */
+.gc-pts { margin: 0; padding: 0; list-style: none; }
+.gc-pts li { margin: 0 0 .24em; padding: 0; display: flex; gap: .4em; align-items: flex-start; }
+.gc-pts li > span { flex: 1; min-width: 0; }
+.gc .gi { width: 1.05em; height: 1.05em; flex: none; margin-top: .1em; color: #8a2b1d; vertical-align: -.14em; }
+.gc-pt { display: flex; gap: .3em; align-items: flex-start; margin: 0 0 .12em; } .gc-pt > span { flex: 1; min-width: 0; }   /* the small card: each point on its own line */
+.gc .hi { color: #b3261e; font-weight: 800; }
+.gc-flav { margin: .35em 0 0; color: #555; }
+
+/* ---- the marker's place on a track: a white dot with a dark ring (Adam, 23 Dec 2026) */
+.trk .cells i { position: relative; }
+.trk .cells i.zero { width: 7px; background: transparent; border: 1px solid var(--rule); }
+.trk .cells i.at::after { content: ""; position: absolute; left: 50%; top: 50%; width: 9px; height: 9px; margin: -4.5px 0 0 -4.5px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 2px #14181a; }
+.trk .cells.small i.at::after { width: 7px; height: 7px; margin: -3.5px 0 0 -3.5px; }
+.trk .cells i.at { outline: 2px solid #fff; outline-offset: 1px; z-index: 1; }
+
+/* ---- effects as pictures on the cards (Adam, 23 Dec 2026) */
+.gc .gg { display: flex; flex-wrap: wrap; align-items: center; gap: .18em .3em; flex: 1; min-width: 0; }
+.gc .gu { width: 1.75em; height: 1.28em; flex: none; } .gc .gu.A { color: #c9ccd0; } .gc .gu.L { color: #9dbdee; }
+.gc .gx { font-weight: 800; font-size: 1.1em; } .gc .ga { font-weight: 400; color: #8a2b1d; font-size: 1.1em; margin: 0 .1em; }
+.gc .gs { font-size: .8em; font-weight: 500; color: #555; margin-left: .25em; }
+.gc .gg .gc-res { margin-right: .1em; }
+.gc .gt { display: inline-flex; align-items: center; gap: .4em; } .gc .gt em { font-style: normal; font-weight: 700; }
+.gc .gtc { display: inline-flex; gap: 1.5px; }
+.gc .gtc i { width: 1em; height: 1em; background: #cfc6b2; display: grid; place-items: center; font-style: normal; font-size: .9em; font-weight: 800; line-height: 1; color: #14181a; position: relative; }
+.gc .gtc i.mid { background: #a89f8b; } .gc .gtc i.A { background: #8c9096; } .gc .gtc i.L { background: #6f9be0; }
+.gc .gtc i.at::after { content: ""; position: absolute; left: 50%; top: 50%; width: .42em; height: .42em; margin: -.21em 0 0 -.21em; border-radius: 50%; background: #fff; box-shadow: 0 0 0 1.5px #14181a; }
+.gc .gtc i.to { background: #f0c24b; outline: 1.5px solid #8a2b1d; z-index: 1; }
+
+/* ---- one-way tracks as progress bars, all the same length (Adam, 23 Dec 2026) */
+.trk .cells.prog { width: 232px; gap: 0; border: 1.5px solid #6b7672; border-radius: 10px; overflow: visible; background: #1c2321; padding: 1.5px; }
+.trk .cells.prog i { flex: 1 1 0; width: auto; height: 15px; border-radius: 0; background: transparent; border-right: 1px solid #ffffff1f; }
+.trk .cells.prog i:last-child { border-right: 0; border-radius: 0 7px 7px 0; }
+.trk .cells.prog i.zero { flex: 0 0 10px; width: 10px; border: 0; border-right: 1px solid #ffffff1f; border-radius: 7px 0 0 7px; background: #55615c; }
+.trk .cells.prog i.A { background: var(--axis); } .trk .cells.prog i.L { background: var(--allies); } .trk .cells.prog i.S { background: var(--soviet); } .trk .cells.prog i.B { background: var(--brass); }
+.trk .cells.prog i:not(.A):not(.L):not(.S):not(.B):not(.zero)::before { content: "›"; position: absolute; inset: 0; display: grid; place-items: center; font-style: normal; font-size: 12px; line-height: 1; color: #ffffff38; }
+.trk .cells.prog.small i:not(.zero)::before { font-size: 9px; }
+.trk .cells.prog i.at { outline: 0; }
+@media (max-width: 620px) { .trk .cells.prog { width: 170px; } }
+
+/* the US opinion track on a card: 0 on the left (darker end cap) up to war on the right (blue edge); narrow boxes so all fit */
+.gc .gt.us { flex-wrap: wrap; gap: .15em .4em; }
+.gc .gtc.us i { width: .62em; } .gc .gtc.us i.cap { background: #a89f8b; } .gc .gtc.us i.war { box-shadow: inset -2.5px 0 0 #2f5fb0; }
+.gc .gtc.us i.at::after { width: .36em; height: .36em; margin: -.18em 0 0 -.18em; }
+
+/* the flag at each end of a track on a card: bright at the end the card moves towards, faded at the other */
+.gc .gte { width: 1.15em; height: 1.15em; border-radius: 50%; overflow: hidden; flex: none; display: inline-block; border: 1px solid #14181a; opacity: .35; filter: grayscale(.6); }
+.gc .gte.on { opacity: 1; filter: none; box-shadow: 0 0 0 1.5px #f0c24b; }
+.gc .gte svg { width: 100%; height: 100%; display: block; }
+.gc .gt { gap: .3em; }
+
+/* resource symbols inside a line of words: all three sit on the middle of the line (the oil drum and girder are
+   drawings, the cash disc is a letter, so without this they sat at different heights) */
+.gc-pts .gc-res, .gc-pt .gc-res, .gc-sum .gc-res, .gc-print .gc-res, .note .gc-res, .played .gc-res { vertical-align: middle; }
+.gc-pts .gx, .gc-pt .gx, .gc-sum .gx { vertical-align: middle; }
+.gc .gtc i.cap { width: .5em; background: #a89f8b; }
+
+/* the technology tree on a card: what it needs first, and what it opens */
+.gc .gc-tech { display: block; font-weight: 700; color: #2c4a2e; } .gc .gc-tech.wait { color: #b3261e; } .gc .gc-tech .ga { color: inherit; }
+
+/* CARD REVIEW: big and small face side by side, the number above, Back / Next below */
+.reviewdlg .rv-head { margin: 0 auto 10px; font-size: 16px; }
+.reviewdlg .rv-cards { display: flex; gap: 18px; justify-content: center; align-items: flex-start; }
+.reviewdlg .rv-bar { display: flex; gap: 8px; justify-content: center; margin-top: 14px; }
+.reviewdlg .rv-bar .tool { min-width: 84px; height: 52px; font-size: 14px; padding: 0 12px; }
+@media (orientation: portrait) { .reviewdlg .rv-cards { flex-direction: column; align-items: center; gap: 10px; } .reviewdlg .rv-bar .tool { min-width: 60px; } }
+
+/* "OR PLAY FOR": the resources a card is worth, as a paper tab on the top left corner of its photo (symbols only) */
+.gc-artwrap { position: relative; flex: none; }
+.gc-playtab { position: absolute; left: 0; top: 0; display: flex; align-items: center; gap: 6px; padding: 4px 8px 4px 7px;
+  background: var(--paper, #f6f1e4); color: var(--ink, #1d1d1d); border-radius: 0 0 10px 0; box-shadow: 0 1px 3px #0008; }
+.gc-playtab .gc-res { margin: 0; }
+.gc.needs .gc-playtab { opacity: 1; }      /* a card that can't be played as an event can still be played for these */
+
+/* units on a card: one symbol and its number; the factory = an industry region */
+.gc .gun { display: inline-flex; align-items: center; gap: .15em; } .gc .gun b { font-weight: 800; }
+.gc .gf { width: 1.35em; height: 1.35em; vertical-align: middle; display: inline-block; }
+.gc .gs { display: inline-flex; align-items: center; gap: .3em; }
+
+/* a card STATUS that matters at a glance (neutrality violation): a red-lettered paper tab on the photo's top right corner */
+.gc-flagtab { position: absolute; right: 0; top: 0; z-index: 3; padding: 3px 8px 4px 9px; background: var(--paper, #f6f1e4); color: #b3261e;
+  font-weight: 800; font-size: 11px; letter-spacing: .04em; text-transform: uppercase; border-radius: 0 0 0 10px; box-shadow: 0 1px 3px #0008; white-space: nowrap; }
+.gc.full .gc-flagtab { font-size: 12px; }
+.gc .gtw { display: inline-flex; align-items: center; gap: .3em; flex: none; white-space: nowrap; }   /* a track and its end flag stay together */
+
+/* HOW AN OPERATION ARRIVES: an anchor (a landing from the sea) and/or a parachute (airborne), on the photo's top right */
+.gc-modetab { position: absolute; right: 0; top: 0; z-index: 3; display: flex; align-items: center; gap: 4px; padding: 3px 8px 4px 8px; background: var(--paper, #f6f1e4);
+  color: #1f3f6b; font-weight: 800; font-size: 11px; letter-spacing: .04em; text-transform: uppercase; border-radius: 0 0 0 10px; box-shadow: 0 1px 3px #0008; white-space: nowrap; }
+.gc-modetab.low { top: 24px; border-radius: 10px 0 0 10px; }     /* under a neutrality violation tab */
+.gc-modetab .gi { width: 17px; height: 17px; margin: 0; color: #1f3f6b; vertical-align: middle; }
+.gc.full .gc-modetab { font-size: 12px; } .gc.full .gc-modetab .gi { width: 19px; height: 19px; }
+
+/* the paratrooper and marine unit boxes on the landing / airborne tab */
+.gc-modetab .gu { width: 25px; height: 18px; flex: none; } .gc-modetab .gu.A { color: #c9ccd0; } .gc-modetab .gu.L { color: #9dbdee; }
+.gc.full .gc-modetab .gu { width: 29px; height: 21px; }
+
+/* what a card unlocks, in the bottom strip; on the small card it is one line, cut short with ... if it is long */
+.gc-unl.one { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.gc-foot { gap: 10px; }
+
+/* the deadline under the cost and weeks, top right */
+.gc-by { font-size: 9.5px; font-weight: 800; color: #8a2b1d; white-space: nowrap; line-height: 1.1; }
+.gc.short .gc-costbox .gc-by { color: #fff; }
+/* the bottom strip holds only what the card unlocks, as a list from the left */
+.gc-foot .gc-unl { margin-left: 0; text-align: left; font-size: 9.5px; line-height: 1.3; }
+.gc-type .gl { width: .95em; height: .95em; vertical-align: -.12em; margin-right: .3em; }
+.gc-by .gsn { width: 12px; height: 12px; vertical-align: -2px; margin-right: 2px; }
+.gc-by { display: inline-flex; align-items: center; gap: 1px; }
+
+/* an unlock card's number, top left above its flag, so the card can be found by number */
+.gc-left { flex: none; display: flex; flex-direction: column; align-items: center; gap: 1px; }
+.gc-no { font-size: 9.5px; font-weight: 800; letter-spacing: .02em; line-height: 1; color: #fff; }
+.gc-left .gc-roundel { width: 22px; height: 22px; }
+.gc-unl b { font-weight: 800; }
+
+/* the history note under a card's rules: quiet italics in the same size as the rules, never the dialog's big type */
+.gc .gc-flav { margin: .45em 0 0; padding: 0; color: #666; font-style: italic; font-size: .92em; line-height: 1.3; text-align: left; display: block; }
+.gc-by .gsn { width: 14px; height: 14px; vertical-align: -3px; }
+
+/* where an unlocked card goes (deck / operations row / market), and the era badge at the bottom right */
+.gc .gd { width: 1.15em; height: 1.15em; vertical-align: -.2em; margin-right: .2em; }
+.gc-no .gd { width: 11px; height: 11px; margin: 0 0 0 2px; vertical-align: -2px; }
+.gc-foot { align-items: flex-end; }
+.gc-era { margin-left: auto; flex: none; min-width: 16px; text-align: center; font: 800 9.5px/1.35 Georgia, "Times New Roman", serif; letter-spacing: .06em;
+  color: #333; border: 1.4px solid #555; border-radius: 4px; padding: 0 4px; background: #fff8; }
+
+/* a country's flag in front of its name in a card's top lines */
+.gc .gfl { width: 1.45em; height: .97em; vertical-align: -.1em; margin-right: .28em; border-radius: 1.5px; box-shadow: 0 0 0 1px #0007; display: inline-block; }
+
+/* Soviet units on cards: the red of the map's Soviet counters */
+.gc .gu.S, .gc-modetab .gu.S { color: #d8473d; }   /* redder (Adam, 24 Dec 2026, card 6): between the map's Soviet pink and its deep red */
+
+/* a region card's picture: a cut-out of the game's map, in colour */
+.gc-art.map { filter: none; background: #bcd3df; overflow: hidden; } .gc-art.map svg { width: 100%; height: 100%; display: block; }
+
+/* an instant card (a region card: cashed the moment it is drawn): a lightning bolt above its week */
+.gc-costbox.gc-instant { align-items: center; } .gc-bolt svg { width: 1.9em; height: 1.9em; display: block; }
+
+/* region cards: one-line titles, so every heading band is the same height; a long name ("Southern Germany & Austria") is set a little smaller */
+.gc.Region .gc-name { white-space: nowrap; } .gc.Region .gc-name.tight { font-size: .8em; letter-spacing: -.2px; line-height: 1.375; } .gc.Region .gc-type { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* a region card's band: who holds the region now (brown = neutral, and the printed card) */
+.gc.Region.hold-A .gc-band { background: #3b3b3b; } .gc.Region.hold-L .gc-band { background: #24538f; } .gc.Region.hold-S .gc-band { background: #9b1c1c; }
+
+/* the war plan row mark above the flag on the cards that live in that row */
+.gc-left .gc-no .gd { width: 1.7em; height: 1.7em; margin-right: 0; vertical-align: -.35em; }
+
+/* ONE HEADING HEIGHT FOR EVERY CARD THAT IS NOT A REGION CARD (Adam, 24 Dec 2026: "I'd like the header row to be fixed
+   ... it might need putting the season time limit somewhere else"). The title and the type line each keep to one
+   line, the cost box holds the cost and the weeks only, and the play-by date moved onto the photo (bottom left). */
+.gc:not(.Region) .gc-type { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.gc-name { overflow: hidden; }
+.gc:not(.Region) .gc-band { height: 50px; box-sizing: border-box; }
+.gc-bytab { position: absolute; left: 0; bottom: 0; z-index: 3; padding: 3px 8px 3px 7px; background: var(--paper, #f6f1e4); border-radius: 0 10px 0 0; box-shadow: 0 -1px 3px #0006; line-height: 1; }
+.gc-bytab .gc-by { font-size: 10.5px; }
+
+/* the unlocks strip: groups by destination; the other side's line starts with a small flag */
+.gc-ug { white-space: normal; margin-right: .5em; } .gc-uo .gc-roundel { display: inline-grid; width: 1.5em; height: 1.5em; border-width: 1px; vertical-align: -.4em; margin-right: .2em; }
+
+/* the "i" button at the foot of a big card, and the history note it shows */
+.gc-info { margin-left: auto; flex: none; width: 17px; height: 17px; padding: 0; display: inline-grid; place-items: center; box-sizing: border-box; border-radius: 50%; border: 1.5px solid #24538f; background: #fff; color: #24538f; font: italic 800 11px/1 Georgia, "Times New Roman", serif; cursor: pointer; position: relative; }
+.gc-info::after { content: ""; position: absolute; inset: -9px; }                 /* a bigger target for a finger */
+.gc-info + .gc-era { margin-left: 0; }
+.gc-infobox { position: absolute; left: 8px; right: 8px; bottom: 34px; max-height: calc(100% - 96px); overflow-y: auto; -webkit-overflow-scrolling: touch; z-index: 6; background: var(--paper, #f6f1e4); color: #222; border: 1.5px solid #24538f; border-radius: 8px; padding: 7px 9px 8px; box-shadow: 0 4px 14px #0007; font-size: 10.5px; line-height: 1.35; }
+.gc-infobox b { display: block; font-size: 11px; margin-bottom: 2px; } .gc-infonote { margin: 0; text-align: left; }
+
+/* what a card needs, on the photo with the play-by date */
+.gc-bytab { max-width: calc(100% - 6px); display: flex; flex-wrap: wrap; align-items: center; gap: 2px 8px; font-size: 9.5px; line-height: 1.2; color: #222; }
+.gc-req b { font-weight: 800; text-transform: uppercase; font-size: .86em; letter-spacing: .05em; color: #555; margin-right: 2px; } .gc-req .wait { color: #b3261e; font-weight: 700; } .gc-req .ok { color: #2c4a2e; font-weight: 700; }
+/* one section of effects: no rule between the game's lines and the printed points that add to them */
+.gc.full .gc-sum { border-bottom: 0; padding-bottom: 0; margin-bottom: 3px; }
+
+/* history notes: what happened, and the "what if" a card allows, kept apart */
+.gc-infotag { font-size: 8.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; margin: 3px 0 1px; } .gc-infotag.real { color: #2c4a2e; } .gc-infotag.alt { color: #9a5b00; }
+.gc-infoalt { margin-top: 6px; padding: 4px 7px 6px; background: #fbefd2; border-left: 3px solid #d39a1c; border-radius: 4px; }
+
+/* EFFECTS ABOVE, EXPLANATORY NOTES BELOW IN ITALICS (Adam, 24 Dec 2026: "distinguish between card effects and qualifying
+   information about those effects. Card effects at top of text box as currently shown then explanatory notes in italics
+   below"). The top lines are what the game does; the printed points left under them qualify or explain. */
+.gc.full .gc-print .gc-pts { font-style: italic; color: #555; font-size: .95em; margin-top: 5px; }
+.gc.full .gc-print .gc-pts b, .gc.full .gc-print .gc-pts strong { font-style: normal; }
+
+.gc-with { font-weight: 700; }
+
+/* 24 Dec 2026 (Adam, cards 5, 6, 7): a flag stays with its country's name, an unlock's number with its card's name; less gap after a resource symbol in a line of text */
+.gnb, .gc-un { white-space: nowrap; }
+.gc-pts .gc-res, .gc-pt .gc-res { margin-right: 1px; }
+.gc-after { display: inline-block; max-width: 100%; vertical-align: top; }   /* the words after a colon move down together (24 Dec 2026) */
+.gc-lead { white-space: nowrap; }
+.gc-sum li:has(.gc-after), .gc-sum .gc-pt:has(.gc-after) { text-wrap: wrap; }   /* no evening-out of lines where the colon rule decides the break */
+/* unit symbols in the map's colours (24 Dec 2026): light = pale box, the side's dark lines; heavy = deep box, white lines */
+.gu.A.lt { --uf: #eceef0; --us: #151515; } .gu.A.hv { --uf: #2b2d30; --us: #fff; }
+.gu.L.lt { --uf: #dfeafb; --us: #0d2c60; } .gu.L.hv { --uf: #1f4f9a; --us: #fff; }
+.gu.S.lt { --uf: #fde6e1; --us: #b01e28; } .gu.S.hv { --uf: #b01e28; --us: #fff; }
+.gc-seas { white-space: nowrap; } .gc-seas .gsn { width: 1.15em; height: 1.15em; vertical-align: -.2em; margin-right: .12em; display: inline-block; }
+.gc-print .gun { vertical-align: -.24em; }   /* a unit symbol and its number sit on the italic line, not above it (Adam, 24 Dec, card 6) */
+.gc-req .gc-rq, .gc-req > span { display: inline-block; }   /* a condition moves to the next line whole (24 Dec 2026, card 14) */
+
+/* THE OBJECTIVES BRIEFING (24 Dec 2026): the explanation dialog, a little wider, with the objective lists of the Cards tab */
+.infodlg.brief { width: min(680px, calc(100vw - 24px)); }
+.infodlg.brief .news-k { font-size: 12.5px; letter-spacing: .16em; text-transform: uppercase; margin: 0 0 6px; color: var(--brass); }
+.infodlg.brief .brief-how { font-size: 15px; line-height: 1.45; color: var(--dim); margin: 8px 0 0; }
+.infodlg.brief .info-h em { text-transform: none; letter-spacing: 0; font-style: normal; opacity: .8; margin-left: 6px; }
+.infodlg.brief ul.obj { list-style: none; padding-left: 0; gap: 2px; }
+.infodlg.brief ul.obj li { border-bottom: 1px solid #ffffff14; padding: 6px 0; font-size: 16px; }
+.infodlg.brief ul.obj .who { font-size: 13.5px; }
+.infodlg.brief ul.brief-tip { list-style: none; padding: 10px 12px; border: 1px solid var(--brass); border-radius: 6px; font-size: 15.5px; line-height: 1.4; }
+.infodlg.brief .brief-new { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; background: var(--brass); color: #1b2220; border-radius: 3px; padding: 1px 5px; margin-left: 4px; vertical-align: 1px; }
+/* unit symbols inside a top line of words ("Land [x]1 [o]1 in S Italy", card 175): sit on the line of the words, as in the printed text */
+.gc-pts li > span:not(.gg) .gun, .gc-pt > span:not(.gg) .gun { vertical-align: -.2em; }
+
+/* THE ONGOING-EFFECT TAB (24 Dec 2026): top right of the picture, where the landing / neutrality tabs were */
+.gc-ontab { position: absolute; right: 0; top: 0; z-index: 3; display: flex; align-items: center; gap: 4px; padding: 3px 8px 4px 9px; background: var(--paper, #f6f1e4); color: #1d1b16;
+  font-weight: 800; font-size: 9.5px; letter-spacing: .02em; border-radius: 0 0 0 10px; box-shadow: 0 1px 3px #0003; white-space: nowrap; }
+.gc.full .gc-ontab { font-size: 12.5px; }
+.gc-ontab .gc-oninf { color: #8a5a00; font-size: 1.25em; line-height: .8; }
+.gc-ontab .gc-res { margin: 0 1px; }
+.gc.full .gc-ontab { font-size: 11.5px; } .gc-playtab { z-index: 4; }     /* a long ongoing tab never covers the "play for" resources */
+.gc .gwho { font-weight: 700; margin-right: .15em; }
+.gc-nowinter .gsn { width: 1.35em; height: 1.35em; vertical-align: -.3em; margin-right: 0; }
+.gc-left .gc-rr { display: flex; gap: 2px; } .gc.Region .gc-left { align-items: flex-start; }
+
+/* "now: <region>" under a hold card's top line (Adam, 25 Dec 2026): the region the game would protect as things stand. */
+.gc .gs.gc-now { display: flex; margin: .15em 0 0 0; }
+
+/* "Weisung Nr. 21": the directive number as a small tag in the photo's bottom right corner (Adam, 25 Dec 2026). */
+.gc-dirtab { position: absolute; right: 0; bottom: 0; z-index: 2; padding: 2px 7px 2px 8px; background: #14110ccc; color: #f3ead2; border-radius: 9px 0 0 0;
+  font-size: 8.5px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; line-height: 1.25; white-space: nowrap; }
+.gc.full .gc-dirtab { font-size: 10px; padding: 3px 9px 3px 10px; }
+.gc-artwrap.has-dir .gc-bytab { max-width: calc(100% - 92px); }
+.gc.full .gc-artwrap.has-dir .gc-bytab { max-width: calc(100% - 118px); }
+
+/* A CARD BACK (rules version 36): the other side's face-down defence card. */
+.gcbox.cardback { cursor: default; }
+.gc.back { align-items: center; justify-content: center; gap: 6px; color: #fff; text-align: center;
+  background: repeating-linear-gradient(45deg, #0000 0 14px, #ffffff14 14px 28px), #3b3b3b; border: 6px solid #f6f1e4; box-sizing: border-box; }
+.gc.back.Allies { background: repeating-linear-gradient(45deg, #0000 0 14px, #ffffff14 14px 28px), #24538f; }
+.gc.back b { font-size: 26px; letter-spacing: .04em; text-transform: uppercase; } .gc.back span { font-size: 15px; opacity: .85; }
+
+/* A SECRET PROJECT'S TRACK (rules version 37): hidden until found. */
+.trk .cells.prog.secret { display: block; font-size: 12px; opacity: .75; background: none; }

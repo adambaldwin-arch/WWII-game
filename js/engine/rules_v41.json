@@ -1,0 +1,285 @@
+{
+ "ab_allied": true,
+ "ab_lvl": 2,
+ "air_die": [
+  0,
+  0,
+  0,
+  1,
+  1,
+  2
+ ],
+ "allied_early": 8,
+ "allied_row": [
+  "Overlord",
+  "Bagration",
+  "Fall Blau I",
+  "Zitadelle",
+  "Husky",
+  "Wacht am Rhein"
+ ],
+ "allied_win_at": 2,
+ "allies_in_italy_stat": true,
+ "alsos_free": 1,
+ "anzio_chain": 1,
+ "anzio_land": 1,
+ "anzio_unlock": 1,
+ "atl_us_yearly": true,
+ "atomic": 1,
+ "auto_unlock": true,
+ "axis_start": [
+  5,
+  6,
+  1
+ ],
+ "backstop_deadline": true,
+ "barb_row": true,
+ "bomb_discard": [
+  3,
+  2
+ ],
+ "bot2": true,
+ "breakthrough": true,
+ "build_units": {
+  "A": 3,
+  "L": 2
+ },
+ "buildup": true,
+ "buy_action": true,
+ "buy_any": true,
+ "buy_cap": 2,
+ "buy_to_top": true,
+ "cairo_fixed": 1,
+ "cape_route": true,
+ "capital_bonus_regions": [
+  "W1",
+  "E9",
+  "G1"
+ ],
+ "capital_rule": true,
+ "cards_only": true,
+ "carry": 3,
+ "carry_half": 1,
+ "cost_override": {
+  "Fall Gelb": [
+   4,
+   1,
+   0
+  ],
+  "Manhattan Project": [
+   1,
+   2,
+   3
+  ]
+ },
+ "cubes": {
+  "A": [
+   26,
+   12
+  ],
+  "L": [
+   34,
+   16
+  ]
+ },
+ "cut_cards": [
+  "Elektroboot research",
+  "Schnorchel",
+  "Jet engines",
+  "Gloster Meteor",
+  "V-3 London Gun",
+  "Tripartite Pact",
+  "Wasserkante",
+  "Störfang",
+  "Dutch merchant fleet"
+ ],
+ "danzig_b2": 2,
+ "discount": "minus1",
+ "dragoon_port": true,
+ "dragoon_torch": true,
+ "egypt_start": 1,
+ "era1_scale": "minus1",
+ "fbii_unlock": 1,
+ "fix16": [
+  "me262"
+ ],
+ "gelb_all_bonus": true,
+ "gelb_row": true,
+ "halt_order": 1,
+ "hand_bonus": {
+  "A": 1,
+  "L": 1
+ },
+ "hand_plus": true,
+ "herk_lvl1": true,
+ "herk_reach": true,
+ "husky_row": true,
+ "landing_lvl": 1,
+ "libya_start": 1,
+ "lifespans": true,
+ "ll_amts": [
+  1,
+  2,
+  2
+ ],
+ "ll_mode": "routes",
+ "maginot": true,
+ "manh_row": true,
+ "manstein_from": 3,
+ "marita_italy": true,
+ "mg_gamble": true,
+ "mg_jump": true,
+ "mg_limit": true,
+ "mg_unlock": true,
+ "move_range": 3,
+ "neutral_cards": 1,
+ "no_danzig_g1": 1,
+ "no_sudden": true,
+ "nuc_vp": 1,
+ "objv2": true,
+ "packs": 1,
+ "pact_any": true,
+ "pact_setup": 1,
+ "parallel_war": 2,
+ "per_power_actions": true,
+ "phoney_war": true,
+ "prep": 1,
+ "prio_override": {
+  "Activation of OB Süd": 3,
+  "Alsos": 3,
+  "Crossbow": 3,
+  "Herkules": 4,
+  "Hungary defects": 3,
+  "July plot": 3,
+  "Me 262": 3,
+  "Nordwind": 3,
+  "Operation Most III": 3,
+  "Peenemünde conference": 3,
+  "Plot exposed": 3,
+  "Republic of Salò": 3,
+  "Type XXI": 3,
+  "V-2": 3,
+  "Warsaw Uprising": 3
+ },
+ "rearm": [
+  0,
+  2,
+  1
+ ],
+ "rearm_unit": 1,
+ "research_save": true,
+ "retire_n": 3,
+ "rome_e2": 1,
+ "row_unlocks": [
+  "Shingle (Anzio)",
+  "Buffalo / Diadem"
+ ],
+ "scout": true,
+ "secret_vp": {
+  "A": {
+   "balkans": 4,
+   "fortress": 4,
+   "lebens": 2,
+   "lenin": 2,
+   "oil": 2,
+   "wonder": 4
+  },
+  "L": {
+   "bomber": 1,
+   "deep": 1,
+   "holdmed": 1,
+   "motherland": 1,
+   "race": 2,
+   "second": 2
+  }
+ },
+ "smart_invest": true,
+ "soviet_build": true,
+ "stack": [
+  6,
+  8
+ ],
+ "stand_fast": 2,
+ "stocks": "one",
+ "strip_back": 1,
+ "strip_inc": "trade",
+ "strip_noviol": 1,
+ "strips": 1,
+ "swe44": 1,
+ "thresholds": {
+  "1": 7,
+  "2": 7,
+  "3": 5
+ },
+ "time_track": {
+  "axis_bonus": 1,
+  "card_over": {
+   "Barbarossa": 3,
+   "Danzig ultimatum": 3,
+   "Fall Gelb": 3,
+   "Fall Weiss": 3,
+   "Romanian oil grab": 3,
+   "Strike West first": 3
+  },
+  "cost": {
+   "attack": 2,
+   "bigop": 4,
+   "build": 2,
+   "event": 1,
+   "friction": 1,
+   "invest": 2,
+   "move": 2,
+   "op1": 2,
+   "op2": 3,
+   "reserve": 1,
+   "resources": 1,
+   "scout": 1,
+   "upgrade": 2
+  },
+  "per_power": [
+   12,
+   2
+  ]
+ },
+ "tk_symbolic": 1,
+ "transit_m": 1,
+ "unlock_top": true,
+ "upgrade_replace": true,
+ "us_cap": 1,
+ "us_income_stage": {
+  "2": [
+   1,
+   2,
+   1
+  ],
+  "3": [
+   2,
+   2,
+   2
+  ]
+ },
+ "us_units_stage": {
+  "2": [
+   1,
+   0
+  ],
+  "3": [
+   1,
+   1
+  ]
+ },
+ "us_war_at": 15,
+ "vp_start": 1,
+ "wair_start": -1,
+ "war_fuel": true,
+ "war_gamble": true,
+ "war_noair": true,
+ "war_ops": 2,
+ "war_row": true,
+ "west_chain": true,
+ "westwall": true,
+ "ww_drain": [
+  3,
+  5
+ ]
+}

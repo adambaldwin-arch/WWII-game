@@ -74,6 +74,9 @@ export async function loadCards(rules, url = "js/data/cards.json") {
   await loadMapArt();
   // the longer history notes behind the "i" button (js/data/history.json: card name -> a paragraph); none if the file is missing
   try { const h = await (await fetch("js/data/history.json")).json(); for (const [k, v] of Object.entries(h)) if (k[0] !== "_") HIST.set(k, typeof v === "string" ? { real: v } : v); } catch (e) { /* no notes */ }
+  // PHOTO CREDITS (js/data/credits.json: picture file -> who to credit, the licence and its Wikimedia Commons page), 28 Dec 2026.
+  // On the public site only pictures that have an entry here are shown (js/site.js: PHOTOS = "credited").
+  try { const c = await (await fetch("js/data/credits.json")).json(); for (const [k, v] of Object.entries(c)) if (k[0] !== "_") CREDITS.set(k, v); } catch (e) { /* no credits file: no credits */ }
   const pack = await (await fetch(url)).json();
   pack.cards.push(...DESIGN_EXTRA);
   for (const d of pack.cards) {
@@ -882,6 +885,12 @@ let HISTORY = "";
 // that list dates Nr. 1 to 1 September 1939, other sources to 31 August 1939.
 const DIRECTIVE = { "Fall Weiss": "1", "Fall Gelb": "6", "Weserübung": "10a", "Seelöwe": "16", "Marita": "20", "Barbarossa": "21",
   "Sonnenblume": "22", "Mercury": "28", "Taifun": "35", "Fall Blau I": "41", "Case Anton": "42", "Fall Blau II": "45" };
+const CREDITS = new Map();     // picture file name -> { card, line, licence, licence_url, page }
+const fileOf = (d) => (d && d.image ? String(d.image).split("/").pop() : "");
+// Is this card's photograph shown? Everywhere in Claude's working copy; on the public site only once its credit is on record.
+const photoShown = (d) => !!(d && d.image) && (PHOTOS === true || (PHOTOS === "credited" && CREDITS.has(fileOf(d))));
+// The credits of the pictures on show, for the Photo credits page: [{ card, line, licence, licence_url, page }], by card name.
+export function photoCredits() { return PHOTOS ? [...CREDITS.values()] : []; }
 const HIST = new Map();        // card name -> its history note (history.json); the pack's short italic line is the fallback
 // One tap on the "i" shows the note over the lower part of that card; the next tap anywhere puts it away.
 if (typeof document !== "undefined") document.addEventListener("click", (ev) => {
@@ -891,8 +900,9 @@ if (typeof document !== "undefined") document.addEventListener("click", (ev) => 
   ev.stopPropagation(); ev.preventDefault();
   const box = document.createElement("div"); box.className = "gc-infobox"; box.dataset.for = b.dataset.name;
   // what happened, and (for a card that lets history go another way) the "what if", kept visibly apart
-  box.innerHTML = `<b>${esc(b.dataset.name)}</b><div class="gc-infotag real">In history</div><div class="gc-infonote">${esc(b.dataset.note)}</div>` +
-    (b.dataset.alt ? `<div class="gc-infoalt"><div class="gc-infotag alt">What if · this did not happen</div><div class="gc-infonote">${esc(b.dataset.alt)}</div></div>` : "");
+  box.innerHTML = `<b>${esc(b.dataset.name)}</b>` + (b.dataset.note ? `<div class="gc-infotag real">In history</div><div class="gc-infonote">${esc(b.dataset.note)}</div>` : "") +
+    (b.dataset.alt ? `<div class="gc-infoalt"><div class="gc-infotag alt">What if · this did not happen</div><div class="gc-infonote">${esc(b.dataset.alt)}</div></div>` : "") +
+    (b.dataset.credit ? `<div class="gc-infotag photo">Photo</div><div class="gc-infonote credit">${esc(b.dataset.credit)}</div>` : "");   // (the photograph's credit: js/data/credits.json)
   b.closest(".gc").appendChild(box);
 }, true);
 
@@ -934,7 +944,7 @@ function face(d, c, full, st = {}) {
   // the title "Romania" over the line "Region · Ploesti", so every region title fits one line on the big card; the
   // band has one fixed height on region cards (cards.css) for the few that still wrap on the small card.
   const rgn = d.side === "Region" ? String(d.name).match(/^(?:Region:\s*)?(.*?)(?:\s*\(([^)]*)\))?$/) : null;
-  const art = d.image && PHOTOS
+  const art = photoShown(d)
     ? `<div class="gc-art" style="background-image:url('${esc(d.image.replace("images/", "assets/cards/"))}')"></div>`
     : mapArt ? `<div class="gc-art map">${mapArt}</div>`
     : `<div class="gc-art none">${d.side === "Region" ? "region card" : d.side === "Friction" ? "fog of war" : "no photo yet"}</div>`;
@@ -1106,7 +1116,7 @@ function face(d, c, full, st = {}) {
   const line = full ? `<ul class="gc-pts">${sum.map((x) => `<li>${x}</li>`).join("")}</ul>` : sum.map((x) => `<span class="gc-pt">${x}</span>`).join("");
   const text = `${!isEvent && preTxt && preTxt !== "—" ? `<div class="gc-pre">Needs: ${preTxt.split(/;\s*/).filter(Boolean).map((x) => needNo(marked(x), sideCode)).join("; ")}</div>` : ""}${points(noRowText(reword(d)), new RegExp((vio.length ? "^\\**\\s*neutrality violation\\b|" : "") + (gelbPlan !== null ? "^(?:Original|Manstein) plan\\b|" : "") + "\\bpack into the (?:Axis|Allied) discard pile\\b" + (join ? "|" + join.drop : ""), "i"), vio.length > 0, said, d.name)}`;   // the red tab on the photo already says it (Adam, 23 Dec 2026)
   const textNo = replNo(text, sideCode);                                     // "Replaces #M105 Romania joins"
-  const infoBtn /* after text: points() has just set HISTORY for this card. A span, not a button: the whole card sits inside a button */ = full && (HIST.get(d.name) || HISTORY) ? `<span role="button" tabindex="0" class="gc-info" data-name="${esc(title(d.name))}" data-note="${esc((HIST.get(d.name) || {}).real || HISTORY)}" data-alt="${esc((HIST.get(d.name) || {}).whatif || "")}" aria-label="History of ${esc(title(d.name))}">i</span>` : "";
+  const infoBtn /* after text: points() has just set HISTORY for this card. A span, not a button: the whole card sits inside a button */ = full && (HIST.get(d.name) || HISTORY || (photoShown(d) && CREDITS.has(fileOf(d)))) ? `<span role="button" tabindex="0" class="gc-info" data-name="${esc(title(d.name))}" data-credit="${esc(photoShown(d) && CREDITS.has(fileOf(d)) ? CREDITS.get(fileOf(d)).line : "")}" data-note="${esc((HIST.get(d.name) || {}).real || HISTORY)}" data-alt="${esc((HIST.get(d.name) || {}).whatif || "")}" aria-label="History of ${esc(title(d.name))}">i</span>` : "";
   const body = isEvent
     ? `<div class="gc-sum">${line}</div>${full ? `<div class="gc-print">${textNo}</div>` : ""}`
     : (full || d.side === "Friction" ? text : "");

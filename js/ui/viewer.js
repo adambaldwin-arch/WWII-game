@@ -22,7 +22,7 @@ import { HEADLINE, DECK_TITLE } from "../engine/headlines.js";
 import { TECH, TECH_NEXT, ANSWER_LINKS } from "../engine/techtree.js";
 import { opening, dispatch, facts } from "./newsreel.js";
 import { HL_NEWS } from "./headlinenews.js";
-import { loadCards, cardFace, fitCardText, tokens, stock, CLOCK, design, setLive } from "./cardface.js";
+import { loadCards, cardFace, fitCardText, tokens, stock, CLOCK, design, setLive, photoCredits } from "./cardface.js";
 import { openStore, newCode, tidyCode } from "../net/store.js";               // two-player games: the shared record (28 Dec 2026)
 
 // ---------------------------------------------------------------- small helpers
@@ -466,7 +466,7 @@ const headlineRules = () => {
 // Weiss is played, so from then on "Soviet occupation of eastern Poland" can only be played for its resources.
 const overWhy = (g, c) => g.overReason(c) || (c && c.name === "Soviet occupation of eastern Poland" && g.flags.soviet_E2 ? "the USSR has already occupied eastern Poland" : "");
 const RULES_VERSION = 41;
-const BUILD = "28 Dec 18:45";          // changed by hand each time the page is updated                                // the version a new game gets
+const BUILD = "28 Dec 19:40";          // changed by hand each time the page is updated                                // the version a new game gets
 function begin(seed) {
   headlineRules();
   RULES.reserve_clear_from = S.rcFrom; RULES.auto_region_from = S.arFrom; RULES.market_phase_from = S.mpFrom; RULES.over_removed_from = S.orFrom; RULES.over_all_from = S.oaFrom; RULES.successors_from = S.suFrom; RULES.move_phase_from = S.mvFrom; RULES.q2_from = RULES.invest_med_from = S.b3From; RULES.b4_from = RULES.sealion_window_from = S.b4From;
@@ -1204,6 +1204,19 @@ function sortedBy(list, key) { return [...list].sort((a, b) => key(a) - key(b));
 function showBrief() {
   if (!g || !S.human) return;
   try { $("infoBody").innerHTML = briefHtml(); } catch (e) { console.error(e); return; }
+  $("dlgInfo").classList.add("brief");
+  if (!$("dlgInfo").open) $("dlgInfo").showModal();
+}
+// PHOTO CREDITS (Adam, 28 Dec 2026: "Some photos just need acknowledgements"): every photograph on show, who to credit, its
+// licence and its page on Wikimedia Commons, from js/data/credits.json. Reached from the main screen.
+function showCredits() {
+  const list = photoCredits().slice().sort((x, y) => x.card.localeCompare(y.card));
+  const item = (c) => `<li><a href="${esc(c.page)}" target="_blank" rel="noopener">${esc(c.card)}</a><span class="who">${esc(c.line)}` +
+    (c.licence_url ? ` · <a href="${esc(c.licence_url)}" target="_blank" rel="noopener">${esc(c.licence)}</a>` : c.licence && !c.line.toLowerCase().includes(c.licence.toLowerCase()) ? ` · ${esc(c.licence)}` : "") + `</span></li>`;
+  $("infoBody").innerHTML = `<p class="news-k">Acknowledgements</p><h2>Photo credits</h2>
+    <p class="brief-how">${list.length} photographs, all from Wikimedia Commons. Each has been cropped and resized for its card, and some are shown in black and white.
+    Where a picture is under a Creative Commons licence, the version on the card is offered under the same licence. Tap a card's name for the picture's own page.</p>
+    <ul class="obj credits">${list.map(item).join("")}</ul>`;
   $("dlgInfo").classList.add("brief");
   if (!$("dlgInfo").open) $("dlgInfo").showModal();
 }
@@ -2186,6 +2199,7 @@ function renderHome() {
     <h2>Games in progress${going.length ? `<em>${going.length}</em>` : ""}</h2>
     ${going.length ? `<ul class="hlist">${going.map(homeRow).join("")}</ul>` : `<p class="hnone">No game in progress. Tap New game to start one.</p>`}
     ${done.length ? `<h2>Finished<em>${done.length}</em></h2><ul class="hlist">${done.map(homeRow).join("")}</ul>` : ""}
+    ${photoCredits().length ? `<p class="hfoot"><button type="button" class="btn quiet" data-home="credits">Photo credits</button></p>` : ""}
   </div>`;
 }
 // Back to the main screen: the open game is saved first and stays exactly where it was.
@@ -2505,6 +2519,7 @@ function wire() {
     if (!b) { if (delAsk !== null) { delAsk = null; renderHome(); } return; }
     const [verb, id] = b.dataset.home.split(":");
     if (verb === "new") { $("seedInput").value = ""; mode = S.human || ""; easy = S.easy; hl = !!S.hl; news = S.news; tough = true; opp = false; showMode(); dlg.showModal(); }
+    else if (verb === "credits") showCredits();
     else if (verb === "join") { $("joinCode").value = ""; jMsg(""); $("joinSides").hidden = true; jShow(); jdlg.showModal(); }
     else if (verb === "open") openGame(+id);
     else if (verb === "del") { delAsk = +id; renderHome(); }

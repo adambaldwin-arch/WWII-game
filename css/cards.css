@@ -491,7 +491,7 @@
 .gc.full .gc-sum { border-bottom: 0; padding-bottom: 0; margin-bottom: 3px; }
 
 /* history notes: what happened, and the "what if" a card allows, kept apart */
-.gc-infotag { font-size: 8.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; margin: 3px 0 1px; } .gc-infotag.real { color: #2c4a2e; } .gc-infotag.alt { color: #9a5b00; }
+.gc-infotag { font-size: 8.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; margin: 3px 0 1px; } .gc-infotag.real { color: #2c4a2e; } .gc-infotag.alt { color: #9a5b00; } .gc-infotag.photo { color: #555; margin-top: 6px; } .gc-infonote.credit { font-size: 9px; line-height: 1.25; color: #444; }
 .gc-infoalt { margin-top: 6px; padding: 4px 7px 6px; background: #fbefd2; border-left: 3px solid #d39a1c; border-radius: 4px; }
 
 /* EFFECTS ABOVE, EXPLANATORY NOTES BELOW IN ITALICS (Adam, 24 Dec 2026: "distinguish between card effects and qualifying

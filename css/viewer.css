@@ -350,3 +350,8 @@ table.res thead th { font: 600 12px/1 var(--body); letter-spacing: .1em; text-tr
 .note.warn { color: var(--chalk); border-left: 4px solid var(--brass); padding-left: 8px; margin-top: 8px; }
 #joinCode { text-transform: uppercase; letter-spacing: 3px; font-size: 22px; min-height: 48px; width: 11ch; }
 #joinSides { margin: 8px 0; }
+
+/* ---- photo credits (28 Dec 2026) */
+.hfoot { margin-top: 18px; } .hfoot .btn { min-height: 40px; font-size: 13px; }
+.infodlg.brief ul.credits li { display: grid; gap: 2px; } .infodlg.brief ul.credits a { color: var(--chalk); text-decoration: underline; text-underline-offset: 3px; }
+.infodlg.brief ul.credits .who { color: var(--dim); } .infodlg.brief ul.credits .who a { color: inherit; }

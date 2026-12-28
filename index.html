@@ -8,6 +8,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Stardos+Stencil:wght@400;700&display=swap">
 <link rel="stylesheet" href="css/viewer.css">
 <link rel="stylesheet" href="css/cards.css">
+<link rel="stylesheet" href="css/phone.css">
 </head>
 <body>
 <!--
@@ -50,6 +51,7 @@
     <!-- THE BATTLE DISPLAY: forces, dice and result of the battle being shown on the map -->
     <section class="battle" id="battle" hidden aria-live="polite"></section>
     <div class="map-tools" id="mapTools">
+      <button class="tool wide both" id="btnTools" type="button" aria-expanded="false">Map tools</button>   <!-- (phone only) -->
       <button class="tool" id="zoomIn" type="button" aria-label="Zoom in">+</button>
       <button class="tool" id="zoomOut" type="button" aria-label="Zoom out">−</button>
       <button class="tool wide" id="zoomFit" type="button">Fit</button>
@@ -66,6 +68,7 @@
 
   <aside class="panel">
     <nav class="tabs" id="tabs">
+      <button type="button" data-tab="map" class="tab-map">Map</button>   <!-- (phone only: see css/phone.css) -->
       <button type="button" data-tab="action" class="on">Action</button>
       <button type="button" data-tab="board">Tracks</button>
       <button type="button" data-tab="cards">Cards</button>

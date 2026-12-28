@@ -466,7 +466,7 @@ const headlineRules = () => {
 // Weiss is played, so from then on "Soviet occupation of eastern Poland" can only be played for its resources.
 const overWhy = (g, c) => g.overReason(c) || (c && c.name === "Soviet occupation of eastern Poland" && g.flags.soviet_E2 ? "the USSR has already occupied eastern Poland" : "");
 const RULES_VERSION = 41;
-const BUILD = "28 Dec 17:30";          // changed by hand each time the page is updated                                // the version a new game gets
+const BUILD = "28 Dec 18:45";          // changed by hand each time the page is updated                                // the version a new game gets
 function begin(seed) {
   headlineRules();
   RULES.reserve_clear_from = S.rcFrom; RULES.auto_region_from = S.arFrom; RULES.market_phase_from = S.mpFrom; RULES.over_removed_from = S.orFrom; RULES.over_all_from = S.oaFrom; RULES.successors_from = S.suFrom; RULES.move_phase_from = S.mvFrom; RULES.q2_from = RULES.invest_med_from = S.b3From; RULES.b4_from = RULES.sealion_window_from = S.b4From;
@@ -733,6 +733,8 @@ function sizeCards() {
 }
 
 // MAP / CARDS: with "cards" the panel covers the map (css: .app.big), so the cards get the whole screen.
+// A phone held upright (the same test as css/phone.css).
+const isPhone = () => window.matchMedia("(max-width: 520px) and (orientation: portrait)").matches;
 function applyView() {
   $("app").classList.toggle("big", S.view === "cards");
   $("app").classList.toggle("rail", S.view === "map");               // the slim rail beside the map
@@ -996,7 +998,8 @@ function renderTab() {
   body.dataset.tab = S.tab;
   sizeCards();
   body.scrollTop = !rail && sameTab && S.tab !== "action" && S.tab !== "log" ? keep : 0;
-  for (const b of $("tabs").children) b.classList.toggle("on", b.dataset.tab === S.tab);
+  // (on a phone held upright the tabs are always on show and "Map" is one of them: see css/phone.css)
+  for (const b of $("tabs").children) b.classList.toggle("on", b.dataset.tab === "map" ? S.view === "map" : b.dataset.tab === S.tab && !(isPhone() && S.view === "map"));
 }
 
 // THE RESOURCE BAR: the oil, materials and cash of ONE side, "my side", with its time track in short: a clock
@@ -2278,7 +2281,15 @@ function wire() {
   $("btnBack").onclick = () => { setAuto(false); if (S.presses > 0) { goTo(S.presses - 1); render(); } };
   $("btnAuto").onclick = () => setAuto(!timer);
   $("speed").onclick = (e) => { const b = e.target.closest("button"); if (!b) return; S.speed = +b.dataset.speed; if (timer) setAuto(true); renderControls(); save(); };
-  $("tabs").onclick = (e) => { const b = e.target.closest("button"); if (!b) return; S.tab = b.dataset.tab; renderTab(); save(); };
+  $("tabs").onclick = (e) => {
+    const b = e.target.closest("button"); if (!b) return;
+    if (b.dataset.tab === "map") { S.view = "map"; applyView(); renderTab(); renderControls(); save(); return; }   // (phone) the Map tab
+    S.tab = b.dataset.tab;
+    if (isPhone() && S.view !== "cards") { S.view = "cards"; stopShow(true); applyView(); renderControls(); }       // (phone) any other tab puts the map away
+    renderTab(); save();
+  };
+  // (phone) the map's buttons are folded behind one button
+  $("btnTools").onclick = () => { const open = $("mapTools").classList.toggle("open"); $("btnTools").setAttribute("aria-expanded", open ? "true" : "false"); $("btnTools").textContent = open ? "Close" : "Map tools"; };
   // "What is this, and so what?": anything carrying data-x (a track, the score, the season, the resources) opens
   // the explanation written by explain.js from the rules and the game as it stands.
   const openInfo = (key) => {

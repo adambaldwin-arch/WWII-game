@@ -7,12 +7,26 @@
   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-100-0787-20,_Nordeuropa,_K%C3%BCstenbatterie.jpg"
  },
+ "card-8th-us-air-force-allies.jpg": {
+  "card": "8th US Air Force",
+  "line": "U.S. Army Air Forces (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:B-17F_formation_over_Schweinfurt,_Germany,_August_17,_1943.jpg"
+ },
  "card-a-13-cruiser-tank-allies.jpg": {
   "card": "A-13 Cruiser tank",
   "line": "No 1 Army Film & Photographic Unit / Imperial War Museums E 1004 (public domain)",
   "licence": "Public domain",
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:A13_Cruiser_Mk_IVA_tank_being_checked_over_shortly_after_arrival_in_Egypt,_1_November_1940._E1004.jpg"
+ },
+ "card-a-15-crusader-allies.jpg": {
+  "card": "A-15 Crusader",
+  "line": "Sgt Neill, No 1 Army Film & Photographic Unit / Imperial War Museums E 17616 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:IWM-E-17616-Crusader-19421002.jpg"
  },
  "card-achse-axis.jpg": {
   "card": "Achse",
@@ -217,6 +231,13 @@
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:Toulon_1942.jpg"
  },
+ "card-centimetric-radar-huff-duff-allies.jpg": {
+  "card": "Centimetric radar & Huff-Duff",
+  "line": "Royal Navy official photographer / Imperial War Museums FL 5516 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:HMCS_Snowberry_(K166)_IWM_FL_5516.jpg"
+ },
  "card-clodius-credits-axis.jpg": {
   "card": "Clodius credits",
   "line": "Bundesarchiv, Bild 102-00131 / CC-BY-SA 3.0",
@@ -279,6 +300,13 @@
   "licence": "CC BY-SA 3.0 DE",
   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-E12329,_M%C3%BCnchen,_B%C3%BCrgerbr%C3%A4ukeller,_Sprengstoffanschlag.jpg"
+ },
+ "card-escort-carriers-hedgehog-allies.jpg": {
+  "card": "Escort carriers & Hedgehog",
+  "line": "U.S. Navy, 80-G-K-2668 (public domain; shown in black and white)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:SBD,_F6F_and_TBF_aircraft_are_respotted_for_take_off_on_a_escort_carrier_c1943.jpg"
  },
  "card-fall-blau-i-axis.jpg": {
   "card": "Fall Blau I",
@@ -448,6 +476,27 @@
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:Hawker_Hurricanes_of_No._85_Squadron_RAF,_October_1940._CH1500.jpg"
  },
+ "card-husky-allies.jpg": {
+  "card": "Husky",
+  "line": "Sgt Stubbs, No 2 Army Film & Photographic Unit / Imperial War Museums NA 4275 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:British_troops_wade_ashore_during_the_invasion_of_Sicily,_10_July_1943._NA4275.jpg"
+ },
+ "card-hydra-peenemunde-allies.jpg": {
+  "card": "Hydra (Peenemünde)",
+  "line": "Flt Sgt E P H Peek, No. 540 Squadron RAF / Imperial War Museums C 4782 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Peenem%C3%BCnde_aerial_reconnaissance_photo_June_23,_1943_(IWM_C_4782).jpg"
+ },
+ "card-il-2-sturmovik-allies.jpg": {
+  "card": "Il-2 Sturmovik",
+  "line": "RIA Novosti archive, image #225 / Fyodor Levshin / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:RIAN_archive_225_IL-2_attacking.jpg"
+ },
  "card-italian-invasion-of-egypt-axis.jpg": {
   "card": "Italian invasion of Egypt",
   "line": "Archivio Centrale dello Stato (CC0)",
@@ -476,6 +525,13 @@
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:The_Arrival_of_the_First_Flotilla_of_Destroyers_From_America_To_the_Royal_Navy,_Devonport,_September_1940_A724.jpg"
  },
+ "card-liberty-ships-allies.jpg": {
+  "card": "Liberty ships",
+  "line": "Via FLETC, Brunswick, Georgia (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Bwk_Liberty_Ship_Assembly.jpg"
+ },
  "card-little-saturn-allies.jpg": {
   "card": "Little Saturn",
   "line": "Unknown photographer (public domain)",
@@ -503,6 +559,13 @@
   "licence": "Public domain",
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:Grant_M3A3_u_Kurska_%C4%8Dervenec_1943.jpg"
+ },
+ "card-m4-sherman-allies.jpg": {
+  "card": "M4 Sherman",
+  "line": "Unknown photographer / U.S. Army Heritage and Education Center (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Chrysler_Detroit_Tank_Plant_1942.jpg"
  },
  "card-margarethe-panzerfaust-axis.jpg": {
   "card": "Margarethe / Panzerfaust",
@@ -608,6 +671,13 @@
   "licence": "CC BY-SA 3.0 DE",
   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1972-025-10,_Hitler-Attentat,_20._Juli_1944.jpg"
+ },
+ "card-pointblank-allies.jpg": {
+  "card": "Pointblank",
+  "line": "U.S. Army Air Forces (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Regensburg,_after_being_bombed_by_B-17_Flying_Fortresses_of_the_385th_Bomb_Group,_17_August_1943.jpg"
  },
  "card-polish-air-defence-allies.jpg": {
   "card": "Polish air defence",
@@ -776,6 +846,13 @@
   "licence": "CC BY-SA 2.0",
   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
   "page": "https://commons.wikimedia.org/wiki/File:Original_cavity_magnetron,_1940_(9663811280).jpg"
+ },
+ "card-torch-allies.jpg": {
+  "card": "Torch",
+  "line": "Lt F A Hudson, Royal Navy official photographer / Imperial War Museums A 12649 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Royal_Navy_during_the_Second_World_War-_Operation_Torch,_North_Africa,_November_1942_A12649.jpg"
  },
  "card-transit-agreement-axis.jpg": {
   "card": "Transit agreement",

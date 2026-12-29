@@ -4792,8 +4792,8 @@
    "effect": "Landings in Vichy French North Africa: up to 2 battles by sea (naval level 1+), first battle +1. Vichy garrisons join the Axis side only for this battle.",
    "unlocks_own": "Husky, Dragoon (Era 3)",
    "unlocks_opponent": "Case Anton",
-   "image": null,
-   "image_note": null
+   "image": "images/card-torch-allies.jpg",
+   "image_note": "American troops wading ashore at Arzeu, near Oran, from a landing craft during Operation Torch, November 1942. Adam's choice 2 of four. From Wikimedia Commons (File:The Royal Navy during the Second World War- Operation Torch, North Africa, November 1942 A12649.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "husky-allies",
@@ -4826,8 +4826,8 @@
    "effect": "Invade Sicily / southern Italy: up to 2 battles by sea (naval level 1+), first battle +1.",
    "unlocks_own": "Shingle (Anzio)",
    "unlocks_opponent": "Achse",
-   "image": null,
-   "image_note": null
+   "image": "images/card-husky-allies.jpg",
+   "image_note": "British troops wading ashore during the invasion of Sicily, 10 July 1943. From Wikimedia Commons (File:British troops wade ashore during the invasion of Sicily, 10 July 1943. NA4275.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "a-15-crusader-allies",
@@ -4860,8 +4860,8 @@
    "effect": "Upgrade 1 light unit to heavy in a supplied region. Replaces A-13.",
    "unlocks_own": "A-34 Comet (Era 3)",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-a-15-crusader-allies.jpg",
+   "image_note": "A Crusader II tank in the Western Desert, 2 October 1942. Adam's choice A, in place of a colour photograph that showed General Sir Bernard Paget. From Wikimedia Commons (File:IWM-E-17616-Crusader-19421002.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "m3-allies",
@@ -4928,8 +4928,8 @@
    "effect": "Armour quality 2. Upgrade 2 light units to heavy in one supplied region. Replaces M3.",
    "unlocks_own": "Sherman Firefly (Era 3)",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-m4-sherman-allies.jpg",
+   "image_note": "Part of the Chrysler tank arsenal in Detroit, 1942, with tanks in the yard. From Wikimedia Commons (File:Chrysler Detroit Tank Plant 1942.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "il-2-sturmovik-allies",
@@ -4962,8 +4962,8 @@
    "effect": "Eastern air 1 step towards the Allies.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-il-2-sturmovik-allies.jpg",
+   "image_note": "Soviet Il-2 aircraft attacking over the Kursk salient, July 1943. From Wikimedia Commons (File:RIAN archive 225 IL-2 attacking.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "liberty-ships-allies",
@@ -4996,8 +4996,8 @@
    "effect": "Atlantic naval 1 step towards the Allies, and +1 materials this season.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-liberty-ships-allies.jpg",
+   "image_note": "A Liberty ship being assembled at Brunswick, Georgia. From Wikimedia Commons (File:Bwk Liberty Ship Assembly.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "8th-us-air-force-allies",
@@ -5030,8 +5030,8 @@
    "effect": "Western air 1 step and bombing 1 step towards the Allies.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-8th-us-air-force-allies.jpg",
+   "image_note": "B-17F Flying Fortresses over Schweinfurt, Germany, 17 August 1943. From Wikimedia Commons (File:B-17F formation over Schweinfurt, Germany, August 17, 1943.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "escort-carriers-hedgehog-allies",
@@ -5064,8 +5064,8 @@
    "effect": "Atlantic naval 2 steps towards the Allies.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-escort-carriers-hedgehog-allies.jpg",
+   "image_note": "Aircraft being respotted for take-off on the flight deck of a U.S. Navy escort carrier, mid-1943. A colour photograph, shown in black and white at Adam's request. From Wikimedia Commons (File:SBD, F6F and TBF aircraft are respotted for take off on a escort carrier c1943.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "centimetric-radar-huff-duff-allies",
@@ -5098,8 +5098,8 @@
    "effect": "Atlantic naval 1 step towards the Allies.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-centimetric-radar-huff-duff-allies.jpg",
+   "image_note": "The Royal Canadian Navy corvette HMCS Snowberry from the air, May 1943. From Wikimedia Commons (File:HMCS Snowberry (K166) IWM FL 5516.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "pointblank-allies",
@@ -5132,8 +5132,8 @@
    "effect": "Combined bomber offensive: bombing 2 steps towards the Allies.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-pointblank-allies.jpg",
+   "image_note": "Regensburg under attack by B-17 Flying Fortresses of the 385th Bomb Group, 17 August 1943. From Wikimedia Commons (File:Regensburg, after being bombed by B-17 Flying Fortresses of the 385th Bomb Group, 17 August 1943.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "hydra-peenemunde-allies",
@@ -5166,8 +5166,8 @@
    "effect": "Raid on Peenemünde: Wonder Weapons track 1 step back.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-hydra-peenemunde-allies.jpg",
+   "image_note": "Test Stand VII at Peenemünde in an RAF reconnaissance photograph, 23 June 1943. From Wikimedia Commons (File:Peenemünde aerial reconnaissance photo June 23, 1943 (IWM C 4782).jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "quebec-agreement-allies",

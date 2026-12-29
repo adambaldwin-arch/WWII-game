@@ -1350,5 +1350,68 @@
   "licence": "CC BY 4.0",
   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
   "page": "https://commons.wikimedia.org/wiki/File:Soviet_M3_Lee_tanks_of_the_6th_Guards_Army_Kursk_July_1943.jpg"
+ },
+ "card-bf-109e-axis.jpg": {
+  "card": "Bf 109E",
+  "line": "U.S. Army Air Forces, 342-FH-3A06232 / National Archives (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/?curid=160944756"
+ },
+ "card-magnetic-mines-axis.jpg": {
+  "card": "Magnetic mines",
+  "line": "Lt L Pelman, Royal Navy official photographer / Imperial War Museums A 6426 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/?curid=20076346"
+ },
+ "card-taranto-raid-allies.jpg": {
+  "card": "Taranto raid",
+  "line": "Australian War Memorial P00090.091 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/?curid=48857243"
+ },
+ "card-fliegerkorps-x-axis.jpg": {
+  "card": "Fliegerkorps X",
+  "line": "Bundesarchiv, Bild 101I-646-5188-17 / Opitz / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0 DE",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/?curid=5477308"
+ },
+ "card-sonnenblume-axis.jpg": {
+  "card": "Sonnenblume",
+  "line": "Bundesarchiv, Bild 101I-782-0004-27 / Moosmüller / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0 DE",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/?curid=5477776"
+ },
+ "card-gazala-axis.jpg": {
+  "card": "Gazala",
+  "line": "Unknown photographer / U.S. National Archives (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/?curid=1810456"
+ },
+ "card-operation-crusader-allies.jpg": {
+  "card": "Operation Crusader",
+  "line": "Lt Clements, No 1 Army Film & Photographic Unit / Imperial War Museums E 6724 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/?curid=723314"
+ },
+ "card-second-happy-time-axis.jpg": {
+  "card": "Second Happy Time",
+  "line": "U.S. National Archives / National Park Service (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/?curid=42907255"
+ },
+ "card-home-guard-allies.jpg": {
+  "card": "Home Guard",
+  "line": "Lt Puttnam, War Office official photographer / Imperial War Museums H 8128 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/?curid=30910996"
  }
 }

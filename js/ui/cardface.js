@@ -91,17 +91,17 @@ export async function loadCards(rules, url = "js/data/cards.json") {
 // Cards the browser game added that are not in the design pack yet (Adam, 21 Dec 2026). No photos yet.
 for (const d of [
   { name: "Bf 109E", side: "Axis", era: 1, power: "Germany", type: "Air", value: 2, symbols: { oil: 1, materials: 1, cash: 0 },
-    cost: { oil: 0, materials: 1, cash: 0 }, weeks: 1, lifespan: "lasting", prerequisite: "—", image: null,
+    cost: { oil: 0, materials: 1, cash: 0 }, weeks: 1, lifespan: "lasting", prerequisite: "—", image: "images/card-bf-109e-axis.jpg",
     effect: "**Western air +1.** *The Messerschmitt Bf 109E, the Luftwaffe's front-line fighter of 1939–40.*" },
   { name: "Magnetic mines", side: "Axis", era: 1, power: "Germany", type: "Naval", value: 2, symbols: { oil: 1, materials: 1, cash: 0 },
-    cost: { oil: 0, materials: 1, cash: 0 }, weeks: 1, lifespan: "lasting", prerequisite: "At war with Britain and France", image: null,
+    cost: { oil: 0, materials: 1, cash: 0 }, weeks: 1, lifespan: "lasting", prerequisite: "At war with Britain and France", image: "images/card-magnetic-mines-axis.jpg",
     effect: "**Atlantic naval +1.** *Magnetic mines sown in British coastal waters, autumn 1939.*" },
   // Successor cards (Adam, 22 Dec 2026): each replaces a card whose event can no longer happen. First drafts, no photos yet.
   { name: "Anti-Comintern Pact renewed", side: "Axis", era: 1, power: "Germany", type: "Diplomacy", value: 3, symbols: { oil: 1, materials: 0, cash: 2 },
     cost: { oil: 0, materials: 0, cash: 1 }, weeks: 1, lifespan: "one-shot", prerequisite: "USSR at war; Spain, Sweden or Turkey not joined", image: null,
     effect: "**Put an Axis flag on one neutral** (an Allied flag comes off first). *Replaces Four-Power Pact. The pact was renewed in Berlin in November 1941.*" },
   { name: "Second Happy Time", side: "Axis", era: 1, power: "Germany", type: "Naval", value: 1, symbols: { oil: 0, materials: 0, cash: 1 },
-    cost: { oil: 1, materials: 0, cash: 0 }, weeks: 1, lifespan: "one-shot", prerequisite: "US at war", image: null,
+    cost: { oil: 1, materials: 0, cash: 0 }, weeks: 1, lifespan: "one-shot", prerequisite: "US at war", image: "images/card-second-happy-time-axis.jpg",
     effect: "**Atlantic naval +1. Allies lose 1 cash.** *Replaces America First. U-boats off the American coast, early 1942.*" },
   { name: "Exploiting the East", side: "Axis", era: 1, power: "Germany", type: "Production", value: 2, symbols: { oil: 1, materials: 1, cash: 0 },
     cost: { oil: 0, materials: 0, cash: 1 }, weeks: 1, lifespan: "lasting", prerequisite: "Axis holds a Soviet region", image: null,
@@ -122,7 +122,7 @@ for (const d of [
     cost: { oil: 0, materials: 0, cash: 0 }, weeks: 1, lifespan: "one-shot", prerequisite: "At war with Germany", image: null,
     effect: "**Western air +1.** *Replaces Captured plans. British scientists jam the Luftwaffe's navigation beams, 1940–41.*" },
   { name: "Home Guard", side: "Allies", era: 1, power: "UK", type: "Production", value: 3, symbols: { oil: 1, materials: 1, cash: 1 },
-    cost: { oil: 0, materials: 0, cash: 0 }, weeks: 1, lifespan: "one-shot", prerequisite: "At war with Germany", image: null,
+    cost: { oil: 0, materials: 0, cash: 0 }, weeks: 1, lifespan: "one-shot", prerequisite: "At war with Germany", image: "images/card-home-guard-allies.jpg",
     effect: "**Place 2 light units in Britain.** *Replaces BEF arrives in France. Raised in May 1940.*" },
   // PLAN WEST (27 Dec 2026; js/engine/poland.js; in the game from rules version 38): the land card of the Polish guessing game.
   { name: "Plan West", side: "Allies", era: 1, power: "UK", type: "Command", value: 1, symbols: { oil: 0, materials: 1, cash: 0 },
@@ -131,22 +131,22 @@ for (const d of [
   // THE SIX DESERT WAR CARDS (25 Dec 2026; js/engine/desert.js; in the game from rules version 19). Numbers 112, 136, 217 and
   // 218 are the next free ones in the pack's own blocks (Axis Era 1, Axis Era 2, Allied Era 1).
   { name: "Taranto raid", side: "Allies", era: 1, power: "UK", type: "Naval", value: 2, symbols: { oil: 1, materials: 0, cash: 1 },
-    cost: { oil: 1, materials: 0, cash: 0 }, weeks: 1, lifespan: "one-shot", prerequisite: "Italy at war", image: null, entry: "Unlock (Regia Marina)", unlock_number: 218,
+    cost: { oil: 1, materials: 0, cash: 0 }, weeks: 1, lifespan: "one-shot", prerequisite: "Italy at war", image: "images/card-taranto-raid-allies.jpg", entry: "Unlock (Regia Marina)", unlock_number: 218,
     effect: "**Mediterranean naval +1.** *Swordfish torpedo bombers attack the Italian battle fleet in harbour.*" },
   { name: "Regia Marina", side: "Axis", era: 1, power: "Italy", type: "Naval", value: 2, symbols: { oil: 1, materials: 1, cash: 0 },
     cost: { oil: 0, materials: 1, cash: 0 }, weeks: 1, lifespan: "one-shot", prerequisite: "Italy at war", image: null, entry: "Market", unlocks_opponent: "Taranto raid",
     effect: "**Mediterranean naval +1.** *The Italian battle fleet puts to sea.*" },
   { name: "Fliegerkorps X", side: "Axis", era: 1, power: "Germany", type: "Air", value: 2, symbols: { oil: 1, materials: 0, cash: 1 },
-    cost: { oil: 1, materials: 0, cash: 0 }, weeks: 1, lifespan: "one-shot", prerequisite: "Italy at war", image: null, entry: "Market",
+    cost: { oil: 1, materials: 0, cash: 0 }, weeks: 1, lifespan: "one-shot", prerequisite: "Italy at war", image: "images/card-fliegerkorps-x-axis.jpg", entry: "Market",
     effect: "**Mediterranean naval +1.** *German dive-bombers in Sicily close the narrows to British convoys.*" },
   { name: "Sonnenblume", side: "Axis", era: 1, power: "Germany", type: "Operation", value: 2, symbols: { oil: 1, materials: 1, cash: 0 },
-    cost: { oil: 2, materials: 0, cash: 0 }, weeks: 2, lifespan: "one-shot", prerequisite: "Italy at war; Afrika Korps played", image: null, entry: "Unlock (Afrika Korps)", unlock_number: 112, unlocks_own: "Gazala (Era 2)",
+    cost: { oil: 2, materials: 0, cash: 0 }, weeks: 2, lifespan: "one-shot", prerequisite: "Italy at war; Afrika Korps played", image: "images/card-sonnenblume-axis.jpg", entry: "Unlock (Afrika Korps)", unlock_number: 112, unlocks_own: "Gazala (Era 2)",
     effect: "**Up to 2 battles in Libya or Egypt.** *Rommel attacks at once, against orders.*" },
   { name: "Operation Crusader", side: "Allies", era: 1, power: "UK", type: "Operation", value: 2, symbols: { oil: 1, materials: 1, cash: 0 },
-    cost: { oil: 2, materials: 1, cash: 0 }, weeks: 2, lifespan: "one-shot", prerequisite: "Italy at war", image: null, entry: "Unlock (Afrika Korps)", unlock_number: 217,
+    cost: { oil: 2, materials: 1, cash: 0 }, weeks: 2, lifespan: "one-shot", prerequisite: "Italy at war", image: "images/card-operation-crusader-allies.jpg", entry: "Unlock (Afrika Korps)", unlock_number: 217,
     effect: "**Up to 2 battles in Libya or Egypt.** *The Eighth Army fights its way through to Tobruk.*" },
   { name: "Gazala", side: "Axis", era: 2, power: "Germany", type: "Operation", value: 2, symbols: { oil: 1, materials: 1, cash: 0 },
-    cost: { oil: 2, materials: 1, cash: 0 }, weeks: 2, lifespan: "one-shot", prerequisite: "Italy at war; Afrika Korps played; Axis units in Libya or Egypt", image: null, entry: "Unlock (Sonnenblume)", unlock_number: 136,
+    cost: { oil: 2, materials: 1, cash: 0 }, weeks: 2, lifespan: "one-shot", prerequisite: "Italy at war; Afrika Korps played; Axis units in Libya or Egypt", image: "images/card-gazala-axis.jpg", entry: "Unlock (Sonnenblume)", unlock_number: 136,
     effect: "**Up to 2 battles in Libya or Egypt, the first at +1.** *Round the desert flank, and Tobruk falls.*" },
 ]) DESIGN_EXTRA.push(d);
 

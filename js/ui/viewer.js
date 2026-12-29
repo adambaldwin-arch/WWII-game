@@ -466,7 +466,7 @@ const headlineRules = () => {
 // Weiss is played, so from then on "Soviet occupation of eastern Poland" can only be played for its resources.
 const overWhy = (g, c) => g.overReason(c) || (c && c.name === "Soviet occupation of eastern Poland" && g.flags.soviet_E2 ? "the USSR has already occupied eastern Poland" : "");
 const RULES_VERSION = 41;
-const BUILD = "29 Dec 18:47";          // changed by hand each time the page is updated                                // the version a new game gets
+const BUILD = "29 Dec 19:00";          // changed by hand each time the page is updated                                // the version a new game gets
 function begin(seed) {
   headlineRules();
   RULES.reserve_clear_from = S.rcFrom; RULES.auto_region_from = S.arFrom; RULES.market_phase_from = S.mpFrom; RULES.over_removed_from = S.orFrom; RULES.over_all_from = S.oaFrom; RULES.successors_from = S.suFrom; RULES.move_phase_from = S.mvFrom; RULES.q2_from = RULES.invest_med_from = S.b3From; RULES.b4_from = RULES.sealion_window_from = S.b4From;
@@ -1419,7 +1419,7 @@ let resultText = "";    // how the game ended
 let tipOpen = false;    // Easy mode: are the tips for the present question showing?
 // the season's clocks; none while a headline is being removed (that happens before the season's clocks are set up)
 const seasonNow = () => (need && need.kind === "headline" ? null : g.season);
-const QUESTION = { react: "Play a card in reaction?", headline: "Headlines: remove one of the five.", action: "Choose your next action.", buy: "You may buy a card.", place: "You may lay an operation in your row.", scout: "Choose a card to keep.", battle: "Choose your attack.", breakthrough: "Breakthrough: one more attack?", redeploy: "Free move: up to 3 units to the next region.",
+const QUESTION = { react: "Play a card in reaction?", headline: "Headlines: remove one of the five.", action: "Choose your next action.", buy: "You may buy a card.", place: "Operations: keep in hand, or put face up?", scout: "Choose a card to keep.", battle: "Choose your attack.", breakthrough: "Breakthrough: one more attack?", redeploy: "Free move: up to 3 units to the next region.",
   secretpick: "Choose your secret objectives.", polishcard: "Lay one Polish card face down.", wayin: "Choose how Fall Weiss goes in.", bombe: "Choose what Bombe looks at.", holdspot: "Choose the region your card protects.", plantkeep: "Take your unused card back, or let it go." };   // (rules version 36)
 const TRACK_NAME = { wair: "Western air", eair: "Eastern air", mair: "Mediterranean air", ch: "Channel naval", atl: "Atlantic naval", bomb: "Bombing", med: "Mediterranean naval" };
 
@@ -1830,9 +1830,14 @@ function promptHtml() {
       <div class="confirm">${opt("Take it back", "react:1", "primary")}${opt("Let it go", "react:0")}</div></section>`;
   }
   if (q.kind === "place") {                             // rules version 7: operations from the hand into the open row
-    const cards = q.options.map((id) => `<div class="buy">${showCard(me, g.allCards[id], "In your hand", false)}${opt("Lay in the row", "place:" + id, "primary")}</div>`).join("");
-    return `<section class="slat prompt">${head("Operations row", `${q.left} place${q.left === 1 ? "" : "s"} free · no weeks`)}<p class="note">Start of the season: you may lay operations from your hand face up in your row. You play them from there as usual, and your hand is filled up again at once. The ${SIDE[me === A ? L : A]} can see them.</p>
-      <div class="played">${cards}</div><div class="confirm">${opt("Lay none", "place:none", "quiet")}</div></section>`;
+    // Reworded 29 Dec 2026 (Adam: "it also doesn't say what lay means so is confusing"; and with one card the choice looked
+    // forced, because the way out was under the cards, off the bottom of a laptop screen): it now comes ABOVE the cards.
+    const one = q.options.length === 1, foe = SIDE[me === A ? L : A];
+    const cards = q.options.map((id) => `<div class="buy">${showCard(me, g.allCards[id], "In your hand", false)}${opt("Put face up", "place:" + id, "primary")}</div>`).join("");
+    return `<section class="slat prompt">${head("Operations: hand or table?", "optional · free")}<p class="note">You may put ${one ? "this operation" : "any of these operations"} <b>face up on the table</b> now, instead of keeping ${one ? "it" : "them"} in your hand. This does not play the card: you still choose when to play it.</p>
+      <p class="note"><b>For:</b> you draw a new card to replace it.<br><b>Against:</b> the ${foe} can see it, and it can no longer be played for resources or hidden in your Reserve.</p>
+      <div class="confirm">${opt(one ? "Keep it in my hand" : "Keep the rest in my hand", "place:none")}</div>
+      <div class="played">${cards}</div><p class="note">Room for ${q.left} more this way.</p></section>`;
   }
   if (q.kind === "buy" && ui && ui.mode === "swap") {   // rules version 7, the swap: which card from the hand is given up
     const o = q.options.find((x) => x.id === ui.id), cards = (q.give || []).map((id) => `<div class="buy">${showCard(me, g.allCards[id], "In your hand", false)}${opt("Give up", "give:" + id, "primary")}</div>`).join("");
@@ -2107,7 +2112,7 @@ function cardActions(x) {
       (need.give && need.give.length && o.swap !== false ? opt(`Swap into your hand for ${o.full ?? o.price}<small>give up a card from your hand · once a season</small>`, "swapbuy:" + o.id) : "");
   }
   if (S.human && !over && need && need.kind === "place" && x.s === S.human && need.options.includes(x.c.id) && g.hand[S.human].includes(x.c))
-    return opt(`Lay in your operations row<small>no weeks · face up · your hand is filled up again</small>`, "place:" + x.c.id, "primary");
+    return opt(`Put face up on the table<small>free · you draw a new card · the enemy sees it · no longer usable for resources or the Reserve</small>`, "place:" + x.c.id, "primary");
   if (!S.human || over || !need || need.kind !== "action" || x.s !== S.human) return "";
   const c = x.c, q = need, w = q.weeks;
   if (c === FRICTION) return q.friction ? opt(`Clear this Friction card<small>${weeksTxt(w.friction)}</small>`, "card:friction", "primary") : "";

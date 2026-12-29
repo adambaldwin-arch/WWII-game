@@ -1,5 +1,12 @@
 {
  "_about": "Photo credits: one entry per picture file in assets/cards/ whose source page has been read (Wikimedia Commons, or the page given) (see the photo credits list). On the public site only these pictures are shown.",
+ "card-20th-mountain-army-axis.jpg": {
+  "card": "20th Mountain Army",
+  "line": "Bundesarchiv, Bild 101I-100-0787-20 / Fraß / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0 DE",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-100-0787-20,_Nordeuropa,_K%C3%BCstenbatterie.jpg"
+ },
  "card-achse-axis.jpg": {
   "card": "Achse",
   "line": "Unknown photographer (public domain)",
@@ -133,6 +140,13 @@
   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1978-062-24,_Floing,_Pontonbr%C3%BCcke_%C3%BCber_die_Maas.jpg"
  },
+ "card-fall-rot-axis.jpg": {
+  "card": "Fall Rot",
+  "line": "Bundesarchiv, Bild 101I-126-0350-26A / Fremke, Heinz / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0 DE",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-126-0350-26A,_Paris,_Einmarsch,_Parade_deutscher_Truppen.jpg"
+ },
  "card-fall-weiss-axis.jpg": {
   "card": "Fall Weiss",
   "line": "Bundesarchiv, Bild 183-51909-0003 / Hans Sönnke / CC-BY-SA 3.0",
@@ -182,6 +196,13 @@
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:SC_195655_-_Troops_of_338th_Inf.,_85th_Div.,_marching_toward_newly-won_position_in_Gothic_Line._19_September,_1944._(52609202898).jpg"
  },
+ "card-greco-italian-war-axis.jpg": {
+  "card": "Greco-Italian War",
+  "line": "Jheeeeeeteegh / CC BY 4.0",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Italian_soldiers_in_winter_1940.jpg"
+ },
  "card-herkules-axis.jpg": {
   "card": "Herkules",
   "line": "Lieut H E Cook, War Office official photographer / Imperial War Museums GM 935 (public domain)",
@@ -195,6 +216,13 @@
   "licence": "Public domain",
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:Stamp_of_Hungary_-_1941_-_Colnect_190649_-_Tanks.jpeg"
+ },
+ "card-italian-invasion-of-egypt-axis.jpg": {
+  "card": "Italian invasion of Egypt",
+  "line": "Archivio Centrale dello Stato (CC0)",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Italian_armored_vehicles_heading_to_Sidi_Barrani.jpg"
  },
  "card-kaiser-wilhelm-institute-axis.jpg": {
   "card": "Kaiser Wilhelm Institute",
@@ -224,12 +252,26 @@
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:Grant_M3A3_u_Kurska_%C4%8Dervenec_1943.jpg"
  },
+ "card-marita-axis.jpg": {
+  "card": "Marita",
+  "line": "Bundesarchiv, Bild 101I-163-0318-03 / Bauer / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0 DE",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-163-0318-03,_Griechenland,_Zugkraftwagen_mit_Anh%C3%A4nger_in_Ortschaft.jpg"
+ },
  "card-me-262-axis.jpg": {
   "card": "Me 262",
   "line": "U.S. Air Force (public domain)",
   "licence": "Public domain",
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:Messerschmitt_Me_262_Schwalbe(cropped).jpg"
+ },
+ "card-mercury-axis.jpg": {
+  "card": "Mercury",
+  "line": "Bundesarchiv, Bild 141-0864 / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0 DE",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_141-0864,_Kreta,_Landung_von_Fallschirmj%C3%A4gern.jpg"
  },
  "card-nordlicht-axis.jpg": {
   "card": "Nordlicht",
@@ -343,6 +385,13 @@
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:The_German_Navy_in_the_Second_World_War_HU104918.jpg"
  },
+ "card-taifun-axis.jpg": {
+  "card": "Taifun",
+  "line": "RIA Novosti archive, image #3500 / B. Vdovenko / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:RIAN_archive_3500_Muscovites_building_fortifications.jpg"
+ },
  "card-the-blitz-axis.jpg": {
   "card": "The Blitz",
   "line": "New York Times Paris Bureau Collection / U.S. National Archives (public domain)",
@@ -378,12 +427,26 @@
   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1991-061-16,_Niedersachswerfen,_Produktion_von_V1_-_V2.jpg"
  },
+ "card-unrestricted-submarine-warfare-axis.jpg": {
+  "card": "Unrestricted submarine warfare",
+  "line": "Bundesarchiv, Bild 101II-MW-3712-04A / Schlemmer / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0 DE",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101II-MW-3712-04A,_St._Nazaire,_U-96_einlaufend.jpg"
+ },
  "card-v-2-axis.jpg": {
   "card": "V-2",
   "line": "NASA / U.S. Army, GPN-2000-000613 (public domain)",
   "licence": "Public domain",
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:Bumper8_launch-GPN-2000-000613.jpg"
+ },
+ "card-venlo-incident-axis.jpg": {
+  "card": "Venlo incident",
+  "line": "Nationaal Archief / Anefo (CC0)",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Grensincident_Venlo,_Bestanddeelnr_902-6034.jpg"
  },
  "card-volkssturm-axis.jpg": {
   "card": "Volkssturm",

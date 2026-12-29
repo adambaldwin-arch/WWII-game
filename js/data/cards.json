@@ -1562,8 +1562,8 @@
    "effect": "Western air 2 steps towards the Allies. Prevents Seelöwe while Western air isn't Axis 3. Seeds Bombs on London (Forced) into the Axis deck.",
    "unlocks_own": "—",
    "unlocks_opponent": "The Blitz chain (via Bombs on London)",
-   "image": null,
-   "image_note": null
+   "image": "images/card-battle-of-britain-allies.jpg",
+   "image_note": "The pattern of condensation trails left by British and German aircraft after a dogfight, 18 September 1940. From Wikimedia Commons (File:British and German aircraft a dog fight.jpg; IWM H 4219), chosen by Adam on 29 Dec 2026 (option A of three) in place of the rooftop observer photo."
   },
   {
    "id": "berlin-raid-allies",

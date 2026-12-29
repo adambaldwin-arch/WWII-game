@@ -161,6 +161,13 @@
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:Vickers_Wellington_-_Air_Ministry_Second_World_War_CH1756.jpg"
  },
+ "card-black-sea-ports-axis.jpg": {
+  "card": "Black Sea ports",
+  "line": "Unknown photographer / Regional Library Pencho Slaveykov, Varna, via Europeana (CC0)",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Port_Varna_-_Italian_torpedo_boats.jpeg"
+ },
  "card-blitzkrieg-axis.jpg": {
   "card": "Blitzkrieg",
   "line": "Bundesarchiv, Bild 101I-218-0504-36 / Dieck / CC-BY-SA 3.0",
@@ -244,6 +251,13 @@
   "licence": "Public domain",
   "licence_url": "",
   "page": "https://collections.ushmm.org/search/catalog/pa1056220"
+ },
+ "card-defence-in-depth-allies.jpg": {
+  "card": "Defence in depth",
+  "line": "RIA Novosti archive, image #4408 / N. Bode / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:RIAN_archive_4408_Armor_piercers_on_the_Kursk_Bulge.jpg"
  },
  "card-dispersed-production-axis.jpg": {
   "card": "Dispersed production",
@@ -643,6 +657,13 @@
   "licence": "CC BY-SA 4.0",
   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%84%D0%B8%D1%86%D0%B8%D1%80%D0%B8_%D0%BA%D0%BE%D0%BF%D0%BD%D0%B5%D0%BD%D0%B5_%D0%B2%D0%BE%D1%98%D1%81%D0%BA%D0%B5_1939.jpg"
+ },
+ "card-second-el-alamein-allies.jpg": {
+  "card": "Second El Alamein",
+  "line": "Sgt Len Chetwyn, No 1 Army Film & Photographic Unit / Imperial War Museums E 18474 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:El_Alamein_1942_-_British_infantry.jpg"
  },
  "card-seelowe-axis.jpg": {
   "card": "Seelöwe",

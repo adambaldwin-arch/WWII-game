@@ -2616,8 +2616,8 @@
    "effect": "Axis +1 oil and +1 materials this season.",
    "unlocks_own": "",
    "unlocks_opponent": "",
-   "image": null,
-   "image_note": null
+   "image": "images/card-black-sea-ports-axis.jpg",
+   "image_note": "Warships moored in the port of Varna, Bulgaria, July 1932 (an Italian squadron of four torpedo boats on a visit). From Wikimedia Commons (File:Port Varna - Italian torpedo boats.jpeg; Regional Library Pencho Slaveykov, Varna, via Europeana), chosen by Adam on 29 Dec 2026 (option A). Pre-war, and the ships are Italian: a picture of the port, not of the wartime traffic."
   },
   {
    "id": "continuation-war-axis",
@@ -4690,8 +4690,8 @@
    "effect": "Kursk salient: every Soviet region defends +1 this season; Zitadelle loses its first-battle bonus.",
    "unlocks_own": "Kutuzov",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-defence-in-depth-allies.jpg",
+   "image_note": "Soviet anti-tank riflemen under shellfire on the Kursk salient, July 1943. From Wikimedia Commons (File:RIAN archive 4408 Armor piercers on the Kursk Bulge.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "kutuzov-allies",
@@ -4758,8 +4758,8 @@
    "effect": "Lightfoot / Supercharge: up to 2 battles into Egypt or Libya, first battle +1.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-second-el-alamein-allies.jpg",
+   "image_note": "British infantry advancing through dust and smoke at El Alamein, 24 October 1942 (IWM E 18474). Commons notes that the photographer, Sgt Len Chetwyn, often staged such scenes behind the lines. From Wikimedia Commons (File:El Alamein 1942 - British infantry.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "torch-allies",

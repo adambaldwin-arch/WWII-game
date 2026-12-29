@@ -6254,8 +6254,8 @@
    "effect": "Synthetic fuel plants bombed: the Axis loses 1 oil at the start of every season for the rest of the game.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-oil-campaign-allies.jpg",
+   "image_note": "Oil storage tanks burning at the Columbia Aquila refinery, Ploiești, during the low-level raid of 1 August 1943. From Wikimedia Commons (File:Ploesti, Romania. August 1, 1943. Oil storage tanks at the Columbia Aquila refinery burning.tif), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "crossbow-allies",

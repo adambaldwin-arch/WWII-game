@@ -182,6 +182,13 @@
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:Shinkolobwe.jpg"
  },
+ "card-berlin-offensive-allies.jpg": {
+  "card": "Berlin offensive",
+  "line": "Alexander Ustinov / Mos.ru / CC BY 4.0",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://commons.wikimedia.org/?curid=152873951"
+ },
  "card-berlin-raid-allies.jpg": {
   "card": "Berlin raid",
   "line": "Royal Air Force official photographer / Imperial War Museums CH 1756 (public domain)",
@@ -244,6 +251,13 @@
   "licence": "Public domain",
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:Photographic_copy_of_construction_drawing_6912-277_(from_record_group_of_Civil_Engineering,_Hill_Air_Force_Base,_Utah)._1940._8x10_negative_and_print._HILL_FIELD,_UTAH_A.C._HAER_UTAH,6-LAY.V,2D-8.tif"
+ },
+ "card-captured-plans-mechelen-incident-allies.jpg": {
+  "card": "Captured plans (Mechelen incident)",
+  "line": "Hispalois / CC BY-SA 4.0",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Plan_aleman_invasion_Belgica_capturado_enero_1940.JPG"
  },
  "card-case-anton-axis.jpg": {
   "card": "Case Anton",
@@ -791,6 +805,13 @@
   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1972-025-10,_Hitler-Attentat,_20._Juli_1944.jpg"
  },
+ "card-plunder-varsity-allies.jpg": {
+  "card": "Plunder / Varsity",
+  "line": "U.S. Army Signal Corps, SC 203346 / National Archives / CC BY-SA 4.0",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Parachute_drop_Wesel_1945.jpg"
+ },
  "card-pointblank-allies.jpg": {
   "card": "Pointblank",
   "line": "U.S. Army Air Forces (public domain)",
@@ -881,6 +902,13 @@
   "licence": "CC BY-SA 3.0 DE",
   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101II-MN-1369-10A,_Wilhelmshaven,_Prahme_f%C3%BCr_%22Unternehmen_Seel%C3%B6we%22.jpg"
+ },
+ "card-sherman-firefly-allies.jpg": {
+  "card": "Sherman Firefly",
+  "line": "U.S. Army Center of Military History (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:British_Sherman_Firefly_Namur.jpg"
  },
  "card-shingle-anzio-allies.jpg": {
   "card": "Shingle (Anzio)",

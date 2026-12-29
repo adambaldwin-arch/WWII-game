@@ -2242,8 +2242,8 @@
    "effect": "Reveal the Axis war plan or face-down offensive aimed at the West. If Fall Gelb is played next season, its first battle loses the +1. But the Axis may pay 1 cash to switch to the Manstein plan: Fall Gelb then gets +1 in every battle at once, even before spring 1940.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-captured-plans-mechelen-incident-allies.jpg",
+   "image_note": "A burnt page of the German invasion plans captured at Mechelen in January 1940, on display in the Royal Army Museum, Brussels. Shown in black and white."
   },
   {
    "id": "elser-bomb-allies",
@@ -5914,8 +5914,8 @@
    "effect": "Rhine crossing: up to 2 battles into Western, Northern Germany or Berlin, first battle +1.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-plunder-varsity-allies.jpg",
+   "image_note": "American paratroops dropping near Wesel during Operation Varsity, 24 March 1945."
   },
   {
    "id": "bagration-allies",
@@ -6016,8 +6016,8 @@
    "effect": "Up to 3 battles into Berlin, Northern Germany, East Prussia or Czechoslovakia, first battle +1.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-berlin-offensive-allies.jpg",
+   "image_note": "Soviet 203 mm B-4 heavy howitzers on the road to Berlin, April 1945."
   },
   {
    "id": "sherman-firefly-allies",
@@ -6050,8 +6050,8 @@
    "effect": "Upgrade 2 light units to heavy in one supplied region. Replaces M4 Sherman.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-sherman-firefly-allies.jpg",
+   "image_note": "A British Sherman Firefly and its crew on patrol by the Meuse at Namur, 1944."
   },
   {
    "id": "a-34-comet-allies",

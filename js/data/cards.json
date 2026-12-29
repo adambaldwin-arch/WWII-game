@@ -1086,8 +1086,8 @@
    "effect": "Axis nuclear track +1 (step 1 of 5). Wonder Weapons +1 (side benefit).",
    "unlocks_own": "Heavy water plant",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-uranverein-axis.jpg",
+   "image_note": "The Leipzig uranium machine (Leipziger Uranmaschine), the German test reactor built at Leipzig, 1942. Supplied by Adam on 29 Dec 2026 from Wikimedia Commons (File:Leipziger Uranmaschine.jpg): author unknown, source derstandard.at, tagged public domain. Only 400 x 385 pixels, so enlarged for the card."
   },
   {
    "id": "heavy-water-plant-axis",

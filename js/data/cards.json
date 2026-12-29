@@ -6458,8 +6458,8 @@
    "effect": "If Allied units are next to Hungary (and Margarethe isn't in effect), Hungary loses 1 unit.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-hungary-defects-allies.jpg",
+   "image_note": "German and Hungarian soldiers on a King Tiger tank in Budapest, October 1944, as Germany stopped Hungary leaving the war."
   },
   {
    "id": "operation-most-iii-allies",

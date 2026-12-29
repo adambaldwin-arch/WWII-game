@@ -6220,8 +6220,8 @@
    "effect": "Railways bombed: bombing 1 step towards the Allies.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-transportation-plan-allies.jpg",
+   "image_note": "Wrecked wagons in the railway yards at Juvisy-sur-Orge, near Paris, bombed by the RAF in April and June 1944."
   },
   {
    "id": "oil-campaign-allies",

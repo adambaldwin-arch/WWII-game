@@ -2344,8 +2344,8 @@
    "effect": "Allied nuclear track +1 (British study shows a bomb is feasible). US opinion +1 if Tizard Mission has been played.",
    "unlocks_own": "Quebec Agreement (Era 2)",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-maud-report-allies.jpg",
+   "image_note": "The first page of the MAUD Committee's report on the use of uranium, 1941, stamped Secret."
   },
   {
    "id": "tizard-mission-allies",

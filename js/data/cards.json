@@ -5710,8 +5710,8 @@
    "effect": "Diadem (Cassino, May 1944) and the Anzio breakout: up to 2 battles in Southern or Northern Italy, first battle +1.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-buffalo-diadem-allies.jpg",
+   "image_note": "A British Sherman tank and jeep of 4th Armoured Brigade entering the ruins of Cassino, 18 May 1944. From Wikimedia Commons (File:A British Sherman tank and jeep of 4th Armoured Brigade entering the ruins of Cassino, Italy, 18 May 1944. NA15079.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "overlord-allies",
@@ -5744,8 +5744,8 @@
    "effect": "D-Day: up to 3 battles by sea into Northern France, the Low Countries or Southern France, first battle +1. Sits face up in the Allied operations row from the start of Era 3.",
    "unlocks_own": "Cobra, Dragoon",
    "unlocks_opponent": "Activation of OB West",
-   "image": null,
-   "image_note": null
+   "image": "images/card-overlord-allies.jpg",
+   "image_note": "American troops wading ashore at Omaha Beach from a landing craft, 6 June 1944 ('Into the Jaws of Death'). From Wikimedia Commons (File:Into the Jaws of Death 23-0455M edit.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "fortitude-allies",
@@ -5982,8 +5982,8 @@
    "effect": "Up to 3 battles into Axis-held eastern regions, first battle +1.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-vistulaoder-allies.jpg",
+   "image_note": "A night salvo of Katyusha rocket launchers of the 1st Belorussian Front, before February 1945. Found by Claude and approved by Adam. From Wikimedia Commons (File:Залп гвардейских минометов \"Катюша\" 1-го Белорусского фронта.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "berlin-offensive-allies",
@@ -6390,8 +6390,8 @@
    "effect": "If Allied units are next to Romania (and Margarethe isn't in effect), Romania changes sides.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-royal-coup-in-romania-allies.jpg",
+   "image_note": "Red Army soldiers on a lorry entering Bucharest, 31 August 1944, the week after King Michael's coup. Found by Claude and approved by Adam; no named photographer: thin provenance. From Wikimedia Commons (File:Armata Rossa a Bucarest 1944.png), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "finland-surrenders-allies",

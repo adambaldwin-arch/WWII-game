@@ -6560,8 +6560,8 @@
    "effect": "Northern France gets no defensive bonus from cards this season.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-french-resistance-jedburghs-allies.jpg",
+   "image_note": "Fighters of the Maquis, the French Resistance, lined up with their rifles, about 1944."
   },
   {
    "id": "warsaw-uprising-allies",

@@ -42,6 +42,13 @@
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:Charles_Lindbergh_speaking_at_America_First_rally.jpg"
  },
+ "card-anti-communist-volunteers-axis.jpg": {
+  "card": "Anti-communist volunteers",
+  "line": "Arbeiderbevegelsens arkiv og bibliotek / CC BY-SA 3.0",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Den_norske_legion.jpg"
+ },
  "card-army-expansion-axis.jpg": {
   "card": "Army Expansion",
   "line": "U.S. National Archives, NARA 559369 (public domain)",
@@ -258,6 +265,13 @@
   "licence": "Public domain",
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:Grant_M3A3_u_Kurska_%C4%8Dervenec_1943.jpg"
+ },
+ "card-margarethe-panzerfaust-axis.jpg": {
+  "card": "Margarethe / Panzerfaust",
+  "line": "Bundesarchiv, Bild 101I-680-8283A-12A / Faupel / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0 DE",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-680-8283A-12A,_Budapest,_marschierende_Pfeilkreuzler_und_Panzer_VI.jpg"
  },
  "card-marita-axis.jpg": {
   "card": "Marita",

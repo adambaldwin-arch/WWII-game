@@ -5778,8 +5778,8 @@
    "effect": "Deception: the Axis can't use defensive bonuses from cards against your next operation this season.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-fortitude-allies.jpg",
+   "image_note": "A dummy RAF Douglas Boston aircraft, October 1943: the kind of decoy used in the deception plans. From Wikimedia Commons (File:Dummy aircraft - Oct. 1943.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "cobra-allies",
@@ -5812,8 +5812,8 @@
    "effect": "Breakout: up to 2 battles in France or the Low Countries, first battle +1.",
    "unlocks_own": "Market Garden",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-cobra-allies.jpg",
+   "image_note": "An American tank destroyer firing in the fight for Saint-Lô, 20 July 1944, days before Operation Cobra. From Wikimedia Commons (File:SC 191876 - an American armored vehicle blasts Nazis fleeing St. Lo and moves on into the city in the face of concentrated artillery fire.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "dragoon-allies",
@@ -5846,8 +5846,8 @@
    "effect": "Landings in Southern France: up to 2 battles by sea, Vichy garrison as for Torch. Marseille: while the Allies hold Southern France (after the Fall of France), they receive +1 materials each season (a delivery).",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-dragoon-allies.jpg",
+   "image_note": "French civilian volunteers helping to unload landing craft on the beaches of southern France, 16 August 1944. From Wikimedia Commons (File:80-G-242125 French civilian volunteers on the beaches of Southern France help unload supplies.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "market-garden-allies",
@@ -5880,8 +5880,8 @@
    "effect": "Airborne drop on the Rhine bridges: up to 2 battles into the Low Countries or Western Germany, first battle +1. Airborne jump: may attack from an Allied region up to 2 regions away, skipping the region between. A bridge too far: each battle that doesn't capture costs 1 extra Allied unit.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-market-garden-allies.jpg",
+   "image_note": "Allied aircraft overhead and paratroopers landing in the Netherlands, September 1944. From Wikimedia Commons (File:A fleet of Allied aircraft flies overhead as paratroopers of the Allied Airborne Command float groundward in the invasion of the Netherlands, still another step towards the liberation of Europe HD-SN-99-02724.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "plunder-varsity-allies",

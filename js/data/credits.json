@@ -252,6 +252,13 @@
   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-00131,_Berlin,_Reichsbank,_Geldtransport_mit_Taschen.jpg"
  },
+ "card-cobra-allies.jpg": {
+  "card": "Cobra",
+  "line": "Witscher, U.S. Army Signal Corps, SC 191876 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:SC_191876_-_an_American_armored_vehicle_blasts_Nazis_fleeing_St._Lo_and_moves_on_into_the_city_in_the_face_of_concentrated_artillery_fire.jpg"
+ },
  "card-compass-allies.jpg": {
   "card": "Compass",
   "line": "Capt G Keating, No 1 Army Film & Photographic Unit / Imperial War Museums E 1513 (public domain)",
@@ -300,6 +307,13 @@
   "licence": "CC BY-SA 3.0",
   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
   "page": "https://commons.wikimedia.org/wiki/File:Kofferset_3MK_II.jpg"
+ },
+ "card-dragoon-allies.jpg": {
+  "card": "Dragoon",
+  "line": "U.S. Navy, 80-G-242125 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:80-G-242125_French_civilian_volunteers_on_the_beaches_of_Southern_France_help_unload_supplies.jpg"
  },
  "card-dynamo-allies.jpg": {
   "card": "Dynamo",
@@ -363,6 +377,13 @@
   "licence": "Public domain",
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:Finnish-lightmachinegun-skis-winterwar.png"
+ },
+ "card-fortitude-allies.jpg": {
+  "card": "Fortitude",
+  "line": "Royal Air Force official photographer / The National Archives (UK), AIR 20/4349 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Dummy_aircraft_-_Oct._1943.jpg"
  },
  "card-fortress-order-axis.jpg": {
   "card": "Fortress order",
@@ -608,6 +629,13 @@
   "licence": "CC BY-SA 3.0 DE",
   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-163-0318-03,_Griechenland,_Zugkraftwagen_mit_Anh%C3%A4nger_in_Ortschaft.jpg"
+ },
+ "card-market-garden-allies.jpg": {
+  "card": "Market Garden",
+  "line": "Tischler / U.S. National Archives (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:A_fleet_of_Allied_aircraft_flies_overhead_as_paratroopers_of_the_Allied_Airborne_Command_float_groundward_in_the_invasion_of_the_Netherlands,_still_another_step_towards_the_liberation_of_Europe_HD-SN-99-02724.jpg"
  },
  "card-me-262-axis.jpg": {
   "card": "Me 262",

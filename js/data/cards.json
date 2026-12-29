@@ -5302,8 +5302,8 @@
    "effect": "Second front agreed: Overlord costs 1 oil less; you may use a 2nd Strategic Reserve slot until the end of the era.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-tehran-conference-allies.jpg",
+   "image_note": "The Sword of Stalingrad is presented at the Tehran Conference, about 29 November 1943."
   },
   {
    "id": "ultra-allies",

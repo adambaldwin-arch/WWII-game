@@ -103,11 +103,12 @@
 .btn.opt.primary small { color: #3a2f12; }
 .btn.opt.picked { border-color: var(--brass); box-shadow: inset 0 0 0 1.5px var(--brass); }
 /* The secret objectives choice (rules version 41): one tile an objective, side by side on the Table, one under another in the rail.
-   Each tile is a big button: the VP in the corner, the name, what must be true, when it is checked, and whether it is true now. */
+   Each tile is a big button: the VP at the top right, then the name, what must be true, when it is checked, and whether it is true now. */
 .secgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; margin-top: 10px; }
 .btn.opt.sectile { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; text-align: left; min-height: 150px; padding: 12px 12px 10px; }
-.btn.opt.sectile b { font-size: 16px; line-height: 1.15; padding-right: 54px; }
-.btn.opt.sectile .vp { position: absolute; top: 10px; right: 10px; font: 700 15px/1 var(--body); color: var(--brass); letter-spacing: 0; }
+/* the VP has a line of its own above the name: in the corner a long word (MEDITERRANEAN) ran underneath it (Adam, 29 Dec 2026) */
+.btn.opt.sectile b { font-size: 16px; line-height: 1.15; max-width: 100%; }
+.btn.opt.sectile .vp { align-self: flex-end; font: 700 15px/1 var(--body); color: var(--brass); letter-spacing: 0; }
 .btn.opt.sectile small { margin-top: 0; }
 .btn.opt.sectile small.yes { color: #8fd19e; }
 .btn.opt.sectile .tick { margin-top: auto; font: 600 12px/1 var(--body); letter-spacing: .06em; text-transform: uppercase; color: var(--dim); }

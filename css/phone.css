@@ -70,9 +70,9 @@
   .hlprompt .confirm .btn { min-height: 48px; font-size: 15px; }
 
   /* the secret objectives and other tile choices: two across */
-  .secgrid { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .secgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
   .btn.opt.sectile { min-height: 0; padding: 10px; }
-  .btn.opt.sectile b { font-size: 14.5px; padding-right: 44px; }
+  .btn.opt.sectile b { font-size: 14.5px; }
 
   /* ---- dialogs: the width of the screen, and they scroll */
   .dlg { width: calc(100vw - 20px); max-width: none; max-height: calc(100dvh - 24px); overflow-y: auto; padding: 14px; }

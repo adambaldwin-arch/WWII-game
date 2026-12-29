@@ -238,6 +238,13 @@
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:SC_329852_-_A_German_Mark_V_Panther_tank_has_been_knocked_out_by_the_U.S._Army_Air_Corps._It_stands_alone_in_this_field_near_Ploy,_France._14_October,_1944._(52594167116).jpg"
  },
+ "card-panzer-iii-axis.jpg": {
+  "card": "Panzer III",
+  "line": "Bundesarchiv, Bild 101I-185-0137-14A / Grimm, Arthur / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0 DE",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-185-0137-14A,_Jugoslawien,_Panzer_III_in_Fahrt.jpg"
+ },
  "card-panzer-iv-axis.jpg": {
   "card": "Panzer IV",
   "line": "Bundesarchiv, Bild 101I-175-1267-12 / Teschendorf / CC-BY-SA 3.0",

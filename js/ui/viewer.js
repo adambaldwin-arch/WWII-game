@@ -466,7 +466,7 @@ const headlineRules = () => {
 // Weiss is played, so from then on "Soviet occupation of eastern Poland" can only be played for its resources.
 const overWhy = (g, c) => g.overReason(c) || (c && c.name === "Soviet occupation of eastern Poland" && g.flags.soviet_E2 ? "the USSR has already occupied eastern Poland" : "");
 const RULES_VERSION = 41;
-const BUILD = "29 Dec 21:39";          // changed by hand each time the page is updated                                // the version a new game gets
+const BUILD = "29 Dec 21:53";          // changed by hand each time the page is updated                                // the version a new game gets
 function begin(seed) {
   headlineRules();
   RULES.reserve_clear_from = S.rcFrom; RULES.auto_region_from = S.arFrom; RULES.market_phase_from = S.mpFrom; RULES.over_removed_from = S.orFrom; RULES.over_all_from = S.oaFrom; RULES.successors_from = S.suFrom; RULES.move_phase_from = S.mvFrom; RULES.q2_from = RULES.invest_med_from = S.b3From; RULES.b4_from = RULES.sealion_window_from = S.b4From;
@@ -1833,11 +1833,11 @@ function promptHtml() {
     // Reworded 29 Dec 2026 (Adam: "it also doesn't say what lay means so is confusing"; and with one card the choice looked
     // forced, because the way out was under the cards, off the bottom of a laptop screen): it now comes ABOVE the cards.
     const one = q.options.length === 1, foe = SIDE[me === A ? L : A];
-    const cards = q.options.map((id) => `<div class="buy">${showCard(me, g.allCards[id], "In your hand", false)}${opt("Put face up", "place:" + id, "primary")}</div>`).join("");
+    const cards = q.options.map((id) => `<div class="buy">${showCard(me, g.allCards[id], "In your hand", false)}${opt("Put face up", "place:" + id)}</div>`).join("");
     return `<section class="slat prompt">${head("Operations: hand or table?", "optional · free")}<p class="note">You may put ${one ? "this operation" : "any of these operations"} <b>face up on the table</b> now, instead of keeping ${one ? "it" : "them"} in your hand. This does not play the card: you still choose when to play it.</p>
       <p class="note"><b>For:</b> you draw a new card to replace it.<br><b>Against:</b> the ${foe} can see it, and it can no longer be played for resources or hidden in your Reserve.</p>
-      <div class="confirm">${opt(one ? "Keep it in my hand" : "Keep the rest in my hand", "place:none")}</div>
-      <div class="played">${cards}</div><p class="note">Room for ${q.left} more this way.</p></section>`;
+      <div class="played">${cards}</div><p class="note">Room for ${q.left} more this way.</p>
+      <div class="confirm donebar">${opt(`Done<small>keep ${one ? "this card" : "the rest"} in my hand</small>`, "place:none", "primary")}</div></section>`;   // pinned to the foot of the panel (cards.css), always in sight: Adam, 29 Dec 2026, "there's no done button, do I have to lay both?"
   }
   if (q.kind === "buy" && ui && ui.mode === "swap") {   // rules version 7, the swap: which card from the hand is given up
     const o = q.options.find((x) => x.id === ui.id), cards = (q.give || []).map((id) => `<div class="buy">${showCard(me, g.allCards[id], "In your hand", false)}${opt("Give up", "give:" + id, "primary")}</div>`).join("");

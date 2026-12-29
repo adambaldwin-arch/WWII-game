@@ -5200,8 +5200,8 @@
    "effect": "Nuclear track +1 (Tube Alloys joins the Manhattan Project).",
    "unlocks_own": "Manhattan Project (Era 3)",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-quebec-agreement-allies.jpg",
+   "image_note": "Press photographers at the Quebec Conference, August 1943, photographing President Roosevelt's dog while they wait for news of the talks. From Wikimedia Commons (File:The Quebec Conference, August 1943 H32147.jpg; IWM H 32147), chosen by Adam on 29 Dec 2026 because every other photograph of the conference shows the leaders. The agreement on atomic co-operation was signed at this conference."
   },
   {
    "id": "lend-lease-to-the-ussr-allies",

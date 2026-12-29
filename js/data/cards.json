@@ -6356,8 +6356,8 @@
    "effect": "Nuclear track +1. At 5: the Allies complete the chain (Atomic diplomacy). Waits face up in the operations row until it can be played; savings allowed.",
    "unlocks_own": "Atomic diplomacy",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-manhattan-project-allies.jpg",
+   "image_note": "Operators at the calutron control panels of the Y-12 plant, Oak Ridge, Tennessee, about 1944. Shown in black and white."
   },
   {
    "id": "royal-coup-in-romania-allies",

@@ -5506,8 +5506,8 @@
    "effect": "The Axis loses 1 unit in Yugoslavia.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-tito-s-partisans-allies.jpg",
+   "image_note": "Yugoslav partisans of the 7th Vojvodina Brigade entering liberated Novi Sad, 23 October 1944."
   },
   {
    "id": "no-step-back-allies",

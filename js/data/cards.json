@@ -5472,8 +5472,8 @@
    "effect": "Partisans behind the lines: an Axis-held region in Belarus, Ukraine or Poland with 2+ units loses 1 unit.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-russian-partisans-allies.jpg",
+   "image_note": "Soviet partisans on a forest road. The date and place are not recorded."
   },
   {
    "id": "tito-s-partisans-allies",

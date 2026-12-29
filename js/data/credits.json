@@ -1176,6 +1176,20 @@
   "licence_url": "",
   "page": "https://commons.wikimedia.org/?curid=24469157"
  },
+ "card-turkey-declares-war-allies.jpg": {
+  "card": "Turkey declares war",
+  "line": "Bundesarchiv, Bild 101I-704-0149-32A / Mahla / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0 DE",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/?curid=5413439"
+ },
+ "card-turkey-stops-chromite-allies.jpg": {
+  "card": "Turkey stops chromite",
+  "line": "Russell Lee, U.S. Office of War Information / Library of Congress, LC-USW3-008948-D (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Ben_Bow_chromite_mine_1942a.jpg"
+ },
  "card-type-ix-u-boat-axis.jpg": {
   "card": "Type IX U-boat",
   "line": "U.S. Naval History and Heritage Command, NH 71374 (public domain)",

@@ -6696,8 +6696,8 @@
    "effect": "Turkey 1 step towards the Allies (stops at Leaning). *April 1944: under Allied pressure Turkey stopped chromite sales to Germany.*",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-turkey-stops-chromite-allies.jpg",
+   "image_note": "A trainload of chrome ore leaving a chromite mine in Montana, USA, September 1942. A stand-in for a Turkish mine."
   },
   {
    "id": "wolfram-embargo-allies",
@@ -6764,8 +6764,8 @@
    "effect": "Turkey joins the Allies symbolically: mark it Allied ally (it scores for Neutral friends); place no garrison and take no region card (no Turkish troops fought). *23 February 1945.*",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-turkey-declares-war-allies.jpg",
+   "image_note": "Turkish officers inspecting a German Tiger tank on the Eastern Front in 1943, while Turkey was still neutral."
   },
   {
    "id": "region-w1",

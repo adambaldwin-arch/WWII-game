@@ -5268,8 +5268,8 @@
    "effect": "Casablanca: no negotiated peace. The Axis adds 1 Friction card to its deck.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-unconditional-surrender-allies.jpg",
+   "image_note": "A German soldier with a white flag surrenders to American troops outside St Lô, 20 July 1944."
   },
   {
    "id": "tehran-conference-allies",

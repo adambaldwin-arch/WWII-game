@@ -5438,8 +5438,8 @@
    "effect": "Turned agents: as Mincemeat, and look at the Axis Strategic Reserve card.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-double-cross-allies.jpg",
+   "image_note": "A suitcase radio set of 1943 (Wireless Transceiver No 3 Mk II), of the kind used by agents and resistance groups. From Wikimedia Commons (File:Kofferset 3MK II.jpg; the original is only 606 x 371), Adam's choice A on 29 Dec 2026 in place of a portrait of agent Garbo. Not a Double Cross set itself: a stand-in."
   },
   {
    "id": "russian-partisans-allies",
@@ -5574,8 +5574,8 @@
    "effect": "Veteran commanders: upgrade 1 light unit to heavy in a supplied region and remove 1 Friction card permanently.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-recalled-to-active-duty-allies.jpg",
+   "image_note": "Soviet officers gathered round a 57-mm anti-tank gun at a training ground on the Leningrad Front, 22 July 1942. From Wikimedia Commons (File:1942. Officers at the training ground. Leningrad Front.png; anonymous, source moypolk.ru), Adam's choice 1 of two on 29 Dec 2026: unnamed officers rather than a named commander. Soviet officers on a UK card: a stand-in."
   },
   {
    "id": "local-offensive-allies-e2",

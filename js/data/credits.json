@@ -287,6 +287,13 @@
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:AGO_Flugzeugwerke_aircraft_factory,_Oschersleben,_Germany,_circa_in_April_1944_(204905373).jpg"
  },
+ "card-double-cross-allies.jpg": {
+  "card": "Double Cross",
+  "line": "Hanedoes / CC BY-SA 3.0",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Kofferset_3MK_II.jpg"
+ },
  "card-dynamo-allies.jpg": {
   "card": "Dynamo",
   "line": "Boesig, German war reporter / Library of Congress Lot 2787-2, via National Museum of the U.S. Navy (public domain)",
@@ -720,6 +727,13 @@
   "licence": "Public domain",
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:The_Quebec_Conference,_August_1943_H32147.jpg"
+ },
+ "card-recalled-to-active-duty-allies.jpg": {
+  "card": "Recalled to active duty",
+  "line": "Unknown photographer, 22 July 1942 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1942._Officers_at_the_training_ground._Leningrad_Front.png"
  },
  "card-reorganisation-of-high-command-axis.jpg": {
   "card": "Reorganisation of High Command",

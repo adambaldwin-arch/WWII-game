@@ -902,7 +902,7 @@ if (typeof document !== "undefined") document.addEventListener("click", (ev) => 
   // what happened, and (for a card that lets history go another way) the "what if", kept visibly apart
   box.innerHTML = `<b>${esc(b.dataset.name)}</b>` + (b.dataset.note ? `<div class="gc-infotag real">In history</div><div class="gc-infonote">${esc(b.dataset.note)}</div>` : "") +
     (b.dataset.alt ? `<div class="gc-infoalt"><div class="gc-infotag alt">What if · this did not happen</div><div class="gc-infonote">${esc(b.dataset.alt)}</div></div>` : "") +
-    (b.dataset.credit ? `<div class="gc-infotag photo">Photo</div><div class="gc-infonote credit">${esc(b.dataset.credit)}</div>` : "");   // (the photograph's credit: js/data/credits.json)
+    (b.dataset.credit ? `<div class="gc-infotag photo">Photo</div>${b.dataset.shows ? `<div class="gc-infonote">${esc(b.dataset.shows)}</div>` : ""}<div class="gc-infonote credit">${esc(b.dataset.credit)}</div>` : "");   // (the photograph's credit: js/data/credits.json)
   b.closest(".gc").appendChild(box);
 }, true);
 
@@ -1116,7 +1116,7 @@ function face(d, c, full, st = {}) {
   const line = full ? `<ul class="gc-pts">${sum.map((x) => `<li>${x}</li>`).join("")}</ul>` : sum.map((x) => `<span class="gc-pt">${x}</span>`).join("");
   const text = `${!isEvent && preTxt && preTxt !== "—" ? `<div class="gc-pre">Needs: ${preTxt.split(/;\s*/).filter(Boolean).map((x) => needNo(marked(x), sideCode)).join("; ")}</div>` : ""}${points(noRowText(reword(d)), new RegExp((vio.length ? "^\\**\\s*neutrality violation\\b|" : "") + (gelbPlan !== null ? "^(?:Original|Manstein) plan\\b|" : "") + "\\bpack into the (?:Axis|Allied) discard pile\\b" + (join ? "|" + join.drop : ""), "i"), vio.length > 0, said, d.name)}`;   // the red tab on the photo already says it (Adam, 23 Dec 2026)
   const textNo = replNo(text, sideCode);                                     // "Replaces #M105 Romania joins"
-  const infoBtn /* after text: points() has just set HISTORY for this card. A span, not a button: the whole card sits inside a button */ = full && (HIST.get(d.name) || HISTORY || (photoShown(d) && CREDITS.has(fileOf(d)))) ? `<span role="button" tabindex="0" class="gc-info" data-name="${esc(title(d.name))}" data-credit="${esc(photoShown(d) && CREDITS.has(fileOf(d)) ? CREDITS.get(fileOf(d)).line : "")}" data-note="${esc((HIST.get(d.name) || {}).real || HISTORY)}" data-alt="${esc((HIST.get(d.name) || {}).whatif || "")}" aria-label="History of ${esc(title(d.name))}">i</span>` : "";
+  const infoBtn /* after text: points() has just set HISTORY for this card. A span, not a button: the whole card sits inside a button */ = full && (HIST.get(d.name) || HISTORY || (photoShown(d) && CREDITS.has(fileOf(d)))) ? `<span role="button" tabindex="0" class="gc-info" data-name="${esc(title(d.name))}" data-credit="${esc(photoShown(d) && CREDITS.has(fileOf(d)) ? CREDITS.get(fileOf(d)).line : "")}" data-shows="${esc(photoShown(d) && CREDITS.has(fileOf(d)) ? CREDITS.get(fileOf(d)).shows || "" : "")}" data-note="${esc((HIST.get(d.name) || {}).real || HISTORY)}" data-alt="${esc((HIST.get(d.name) || {}).whatif || "")}" aria-label="History of ${esc(title(d.name))}">i</span>` : "";
   const body = isEvent
     ? `<div class="gc-sum">${line}</div>${full ? `<div class="gc-print">${textNo}</div>` : ""}`
     : (full || d.side === "Friction" ? text : "");

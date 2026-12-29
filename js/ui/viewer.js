@@ -466,7 +466,7 @@ const headlineRules = () => {
 // Weiss is played, so from then on "Soviet occupation of eastern Poland" can only be played for its resources.
 const overWhy = (g, c) => g.overReason(c) || (c && c.name === "Soviet occupation of eastern Poland" && g.flags.soviet_E2 ? "the USSR has already occupied eastern Poland" : "");
 const RULES_VERSION = 41;
-const BUILD = "29 Dec 19:11";          // changed by hand each time the page is updated                                // the version a new game gets
+const BUILD = "29 Dec 19:18";          // changed by hand each time the page is updated                                // the version a new game gets
 function begin(seed) {
   headlineRules();
   RULES.reserve_clear_from = S.rcFrom; RULES.auto_region_from = S.arFrom; RULES.market_phase_from = S.mpFrom; RULES.over_removed_from = S.orFrom; RULES.over_all_from = S.oaFrom; RULES.successors_from = S.suFrom; RULES.move_phase_from = S.mvFrom; RULES.q2_from = RULES.invest_med_from = S.b3From; RULES.b4_from = RULES.sealion_window_from = S.b4From;
@@ -1796,7 +1796,7 @@ function promptHtml() {
       return `<button type="button" class="btn opt sectile ${on ? "picked" : ""}" data-do="sec:${x.key}"><span class="vp">${x.vp} VP</span><b>${esc(x.name)}</b><small>${esc(x.condition)}</small><small>${when(x.when)}</small><small class="${x.now ? "yes" : ""}">${x.now ? "True on the map now" : "Not true on the map now"}</small><span class="tick">${on ? "✓ Kept" : "Tap to keep"}</span></button>`; };
     return `<section class="slat prompt">${head("Secret objectives", q.era === 1 ? `keep ${n} of ${q.options.length}` : `Era ${q.era}: keep ${n} of ${q.options.length}`)}
       <p class="note">${q.era === 1 ? "Your opening hand is on the Cards tab and the public objectives are on the Tracks tab. " : ""}Only you see these. Each scores its VP if what it says is true when it is checked. The ${q.options.length - n === 1 ? "one" : ["", "", "two", "three"][q.options.length - n] || "ones"} you do not keep leave${q.options.length - n === 1 ? "s" : ""} the game.</p>
-      <div class="secgrid">${info.map(tile).join("")}</div>
+      <div class="secgrid">${info.map(tile).join("")}</div>${q.era === 1 && RULES.pact_setup && !RULES.no_pact ? '<p class="note" style="margin-top:12px"><b>Already in force: the German-Soviet Pact</b>, signed in August 1939. Nobody has to play it. The Axis gain 1 oil each season until the USSR is at war, and when Poland is invaded the USSR occupies eastern Poland.</p>' : ""}
       <div class="confirm">${opt(left > 0 ? `Choose ${left} more` : n === 1 ? "Keep this one" : `Keep these ${n}`, "secok", "primary", left !== 0)}</div></section>`;
   }
   if (q.kind === "polishcard") {                        // rules version 38: set-up: one Polish card face down

@@ -1528,8 +1528,8 @@
    "effect": "Evacuate up to 3 Allied units from Northern France / Low Countries to Britain (ignores the naval track). They arrive as light units.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-dynamo-allies.jpg",
+   "image_note": "Weary British and French soldiers above the beach at Dunkirk, June 1940, photographed by a German war reporter (Boesig); Library of Congress Lot 2787, captioned 'Retreat of the British at Dunkirk'. Found and uploaded by Adam on 29 Dec 2026 from Wikimedia Commons (File:Lot-2787-2 (33649802260).jpg). As a German reporter took it, the men are probably prisoners after the evacuation ended (Claude's reading; the caption does not say)."
   },
   {
    "id": "battle-of-britain-allies",

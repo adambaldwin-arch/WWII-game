@@ -466,7 +466,7 @@ const headlineRules = () => {
 // Weiss is played, so from then on "Soviet occupation of eastern Poland" can only be played for its resources.
 const overWhy = (g, c) => g.overReason(c) || (c && c.name === "Soviet occupation of eastern Poland" && g.flags.soviet_E2 ? "the USSR has already occupied eastern Poland" : "");
 const RULES_VERSION = 41;
-const BUILD = "29 Dec 19:18";          // changed by hand each time the page is updated                                // the version a new game gets
+const BUILD = "29 Dec 19:54";          // changed by hand each time the page is updated                                // the version a new game gets
 function begin(seed) {
   headlineRules();
   RULES.reserve_clear_from = S.rcFrom; RULES.auto_region_from = S.arFrom; RULES.market_phase_from = S.mpFrom; RULES.over_removed_from = S.orFrom; RULES.over_all_from = S.oaFrom; RULES.successors_from = S.suFrom; RULES.move_phase_from = S.mvFrom; RULES.q2_from = RULES.invest_med_from = S.b3From; RULES.b4_from = RULES.sealion_window_from = S.b4From;

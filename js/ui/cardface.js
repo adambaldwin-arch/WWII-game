@@ -98,35 +98,35 @@ for (const d of [
     effect: "**Atlantic naval +1.** *Magnetic mines sown in British coastal waters, autumn 1939.*" },
   // Successor cards (Adam, 22 Dec 2026): each replaces a card whose event can no longer happen. First drafts, no photos yet.
   { name: "Anti-Comintern Pact renewed", side: "Axis", era: 1, power: "Germany", type: "Diplomacy", value: 3, symbols: { oil: 1, materials: 0, cash: 2 },
-    cost: { oil: 0, materials: 0, cash: 1 }, weeks: 1, lifespan: "one-shot", prerequisite: "USSR at war; Spain, Sweden or Turkey not joined", image: null,
+    cost: { oil: 0, materials: 0, cash: 1 }, weeks: 1, lifespan: "one-shot", prerequisite: "USSR at war; Spain, Sweden or Turkey not joined", image: "images/card-anti-comintern-pact-renewed-axis.jpg",
     effect: "**Put an Axis flag on one neutral** (an Allied flag comes off first). *Replaces Four-Power Pact. The pact was renewed in Berlin in November 1941.*" },
   { name: "Second Happy Time", side: "Axis", era: 1, power: "Germany", type: "Naval", value: 1, symbols: { oil: 0, materials: 0, cash: 1 },
     cost: { oil: 1, materials: 0, cash: 0 }, weeks: 1, lifespan: "one-shot", prerequisite: "US at war", image: "images/card-second-happy-time-axis.jpg",
     effect: "**Atlantic naval +1. Allies lose 1 cash.** *Replaces America First. U-boats off the American coast, early 1942.*" },
   { name: "Exploiting the East", side: "Axis", era: 1, power: "Germany", type: "Production", value: 2, symbols: { oil: 1, materials: 1, cash: 0 },
-    cost: { oil: 0, materials: 0, cash: 1 }, weeks: 1, lifespan: "lasting", prerequisite: "Axis holds a Soviet region", image: null,
+    cost: { oil: 0, materials: 0, cash: 1 }, weeks: 1, lifespan: "lasting", prerequisite: "Axis holds a Soviet region", image: "images/card-exploiting-the-east-axis.jpg",
     effect: "**Gain 2 materials.** *Replaces German-Soviet Trade Agreement: what trade once supplied is now taken.*" },
   { name: "Ploesti under occupation", side: "Axis", era: 1, power: "Germany", type: "Production", value: 2, symbols: { oil: 1, materials: 0, cash: 1 },
     cost: { oil: 0, materials: 0, cash: 1 }, weeks: 1, lifespan: "lasting", prerequisite: "Axis holds Romania", image: null,
     effect: "**Gain 2 oil.** *Replaces Romania joins: Romania's oilfields taken by force.*" },
   { name: "Free French", side: "Allies", era: 1, power: "France", type: "Production", value: 3, symbols: { oil: 2, materials: 0, cash: 1 },
-    cost: { oil: 0, materials: 1, cash: 0 }, weeks: 1, lifespan: "lasting", prerequisite: "At war with Germany", image: null,
+    cost: { oil: 0, materials: 1, cash: 0 }, weeks: 1, lifespan: "lasting", prerequisite: "At war with Germany", image: "images/card-free-french-allies.jpg",
     effect: "**Place 2 light units** in Egypt, the Middle East, French North Africa or Iraq (Allied-held). *Replaces Dynamo. France has fallen; some fight on.*" },
   { name: "Stavka reserve", side: "Allies", era: 1, power: "USSR", type: "Production", value: 4, symbols: { oil: 2, materials: 2, cash: 0 },
-    cost: { oil: 0, materials: 1, cash: 0 }, weeks: 1, lifespan: "lasting", prerequisite: "USSR at war", image: null,
+    cost: { oil: 0, materials: 1, cash: 0 }, weeks: 1, lifespan: "lasting", prerequisite: "USSR at war", image: "images/card-stavka-reserve-allies.jpg",
     effect: "**Place 1 light and 1 heavy unit** in Moscow or the regions behind it. *Replaces Soviet pre-emptive strike.*" },
   { name: "Anglo-Soviet Agreement", side: "Allies", era: 1, power: "UK", type: "Diplomacy", value: 3, symbols: { oil: 1, materials: 0, cash: 2 },
-    cost: { oil: 0, materials: 0, cash: 0 }, weeks: 1, lifespan: "one-shot", prerequisite: "USSR at war", image: null,
+    cost: { oil: 0, materials: 0, cash: 0 }, weeks: 1, lifespan: "one-shot", prerequisite: "USSR at war", image: "images/card-anglo-soviet-agreement-allies.jpg",
     effect: "**Gain 1 cash. US opinion +1.** *Replaces Balkan crisis. Signed in Moscow, July 1941.*" },
   { name: "Battle of the Beams", side: "Allies", era: 1, power: "UK", type: "Intelligence", value: 1, symbols: { oil: 0, materials: 0, cash: 1 },
-    cost: { oil: 0, materials: 0, cash: 0 }, weeks: 1, lifespan: "one-shot", prerequisite: "At war with Germany", image: null,
+    cost: { oil: 0, materials: 0, cash: 0 }, weeks: 1, lifespan: "one-shot", prerequisite: "At war with Germany", image: "images/card-battle-of-the-beams-allies.jpg",
     effect: "**Western air +1.** *Replaces Captured plans. British scientists jam the Luftwaffe's navigation beams, 1940–41.*" },
   { name: "Home Guard", side: "Allies", era: 1, power: "UK", type: "Production", value: 3, symbols: { oil: 1, materials: 1, cash: 1 },
     cost: { oil: 0, materials: 0, cash: 0 }, weeks: 1, lifespan: "one-shot", prerequisite: "At war with Germany", image: "images/card-home-guard-allies.jpg",
     effect: "**Place 2 light units in Britain.** *Replaces BEF arrives in France. Raised in May 1940.*" },
   // PLAN WEST (27 Dec 2026; js/engine/poland.js; in the game from rules version 38): the land card of the Polish guessing game.
   { name: "Plan West", side: "Allies", era: 1, power: "UK", type: "Command", value: 1, symbols: { oil: 0, materials: 1, cash: 0 },
-    cost: { oil: 0, materials: 0, cash: 0 }, weeks: 1, lifespan: "one-shot", prerequisite: null, image: null, entry: "Set-up (Polish defence)",
+    cost: { oil: 0, materials: 0, cash: 0 }, weeks: 1, lifespan: "one-shot", prerequisite: null, image: "images/card-plan-west-allies.jpg", entry: "Set-up (Polish defence)",
     effect: "**Laid face down at set-up**: one of three Polish cards, the other two are put aside." },
   // THE SIX DESERT WAR CARDS (25 Dec 2026; js/engine/desert.js; in the game from rules version 19). Numbers 112, 136, 217 and
   // 218 are the next free ones in the pack's own blocks (Axis Era 1, Axis Era 2, Allied Era 1).
@@ -134,7 +134,7 @@ for (const d of [
     cost: { oil: 1, materials: 0, cash: 0 }, weeks: 1, lifespan: "one-shot", prerequisite: "Italy at war", image: "images/card-taranto-raid-allies.jpg", entry: "Unlock (Regia Marina)", unlock_number: 218,
     effect: "**Mediterranean naval +1.** *Swordfish torpedo bombers attack the Italian battle fleet in harbour.*" },
   { name: "Regia Marina", side: "Axis", era: 1, power: "Italy", type: "Naval", value: 2, symbols: { oil: 1, materials: 1, cash: 0 },
-    cost: { oil: 0, materials: 1, cash: 0 }, weeks: 1, lifespan: "one-shot", prerequisite: "Italy at war", image: null, entry: "Market", unlocks_opponent: "Taranto raid",
+    cost: { oil: 0, materials: 1, cash: 0 }, weeks: 1, lifespan: "one-shot", prerequisite: "Italy at war", image: "images/card-regia-marina-axis.jpg", entry: "Market", unlocks_opponent: "Taranto raid",
     effect: "**Mediterranean naval +1.** *The Italian battle fleet puts to sea.*" },
   { name: "Fliegerkorps X", side: "Axis", era: 1, power: "Germany", type: "Air", value: 2, symbols: { oil: 1, materials: 0, cash: 1 },
     cost: { oil: 1, materials: 0, cash: 0 }, weeks: 1, lifespan: "one-shot", prerequisite: "Italy at war", image: "images/card-fliegerkorps-x-axis.jpg", entry: "Market",
@@ -483,11 +483,11 @@ function design0(c) {
   return DESIGN.get(`${n}|${c.side}|${c.era}`) || DESIGN.get(`${n}|${c.side}`) || null;
 }
 
-// Friction is not in the pack (it has no photo or cost). Text from the rules, section 13.
+// Friction is not in the pack (it has no cost; its photo was added on 29 Dec 2026). Text from the rules, section 13.
 const FRICTION_DESIGN = {
   name: "Friction", side: "Friction", era: null, power: "!", type: "Burden · fog of war", copies: 1, value: 0,
   symbols: { oil: 0, materials: 0, cash: 0 }, cost: null, weeks: 1, lifespan: "burden",
-  prerequisite: null, image: null,
+  prerequisite: null, image: "images/card-friction.jpg",
   effect: "Sits in your hand doing nothing. Spend an action (1 week) to clear it to your discard pile. Some cards, or 2 materials, remove it for good.",
 };
 

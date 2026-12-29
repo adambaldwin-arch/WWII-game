@@ -1800,8 +1800,8 @@
    "effect": "This era, Soviet region cards lost in Ukraine or Belarus go to the Axis damaged. Place 2 light units in the Moscow region.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-soviet-factory-evacuation-allies.jpg",
+   "image_note": "Workers making air bombs in a Moscow plant, December 1941. A stand-in: not one of the factories moved east."
   },
   {
    "id": "general-winter-allies",

@@ -1,5 +1,5 @@
 {
- "_about": "Photo credits: one entry per picture file in assets/cards/ whose Wikimedia Commons page has been read (see the photo credits list). On the public site only these pictures are shown.",
+ "_about": "Photo credits: one entry per picture file in assets/cards/ whose source page has been read (Wikimedia Commons, or the page given) (see the photo credits list). On the public site only these pictures are shown.",
  "card-achse-axis.jpg": {
   "card": "Achse",
   "line": "Unknown photographer (public domain)",
@@ -97,6 +97,13 @@
   "licence": "Public domain",
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:Toulon_1942.jpg"
+ },
+ "card-danzig-ultimatum-axis.jpg": {
+  "card": "Danzig ultimatum",
+  "line": "U.S. National Archives, 306-NT-1165-4 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://collections.ushmm.org/search/catalog/pa1056220"
  },
  "card-dispersed-production-axis.jpg": {
   "card": "Dispersed production",

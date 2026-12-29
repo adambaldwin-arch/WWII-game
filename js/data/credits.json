@@ -1687,5 +1687,13 @@
   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
   "page": "https://commons.wikimedia.org/?curid=1713685",
   "shows": "A car stuck on a muddy road in the Soviet Union, autumn 1941."
+ },
+ "card-ploesti-under-occupation-axis.jpg": {
+  "card": "Ploesti under occupation",
+  "line": "U.S. Air Force, A55225AC / National Archives (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/?curid=145386344",
+  "shows": "The Creditul Minier oil refinery at Ploesti from the air, 1944. The lines and numbers were added by American photo analysts."
  }
 }

@@ -107,7 +107,7 @@ for (const d of [
     cost: { oil: 0, materials: 0, cash: 1 }, weeks: 1, lifespan: "lasting", prerequisite: "Axis holds a Soviet region", image: "images/card-exploiting-the-east-axis.jpg",
     effect: "**Gain 2 materials.** *Replaces German-Soviet Trade Agreement: what trade once supplied is now taken.*" },
   { name: "Ploesti under occupation", side: "Axis", era: 1, power: "Germany", type: "Production", value: 2, symbols: { oil: 1, materials: 0, cash: 1 },
-    cost: { oil: 0, materials: 0, cash: 1 }, weeks: 1, lifespan: "lasting", prerequisite: "Axis holds Romania", image: null,
+    cost: { oil: 0, materials: 0, cash: 1 }, weeks: 1, lifespan: "lasting", prerequisite: "Axis holds Romania", image: "images/card-ploesti-under-occupation-axis.jpg",
     effect: "**Gain 2 oil.** *Replaces Romania joins: Romania's oilfields taken by force.*" },
   { name: "Free French", side: "Allies", era: 1, power: "France", type: "Production", value: 3, symbols: { oil: 2, materials: 0, cash: 1 },
     cost: { oil: 0, materials: 1, cash: 0 }, weeks: 1, lifespan: "lasting", prerequisite: "At war with Germany", image: "images/card-free-french-allies.jpg",

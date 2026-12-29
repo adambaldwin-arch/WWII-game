@@ -6788,7 +6788,7 @@
    "start_controller": "Allies (UK)",
    "effect": "No event. Play for its resources. Goes to whoever controls the region.",
    "image": "images/card-region-w1.jpg",
-   "image_note": "Shipbuilders at work in a yard on the River Clyde, Glasgow, 1944."
+   "image_note": "Crusader tanks being built at a factory in England, 1941."
   },
   {
    "id": "region-w2",
@@ -6810,7 +6810,8 @@
    "soviet_flag": false,
    "start_controller": "Allies (France)",
    "effect": "No event. Play for its resources. Goes to whoever controls the region.",
-   "image": null
+   "image": "images/card-region-w2.jpg",
+   "image_note": "German troops march past the Arc de Triomphe, Paris, 1940."
   },
   {
    "id": "region-w3",
@@ -6947,7 +6948,8 @@
    "soviet_flag": false,
    "start_controller": "Axis",
    "effect": "No event. Play for its resources. Goes to whoever controls the region.",
-   "image": null
+   "image": "images/card-region-g2.jpg",
+   "image_note": "An unfinished siege gun in the wrecked Krupp armaments works at Essen, 1945."
   },
   {
    "id": "region-g3",

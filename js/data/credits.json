@@ -1170,11 +1170,11 @@
  },
  "card-region-w1.jpg": {
   "card": "Region: Britain (British Empire)",
-  "line": "Ministry of Information / Imperial War Museums, D 20823",
+  "line": "Ministry of Information / Imperial War Museums, D 4501",
   "licence": "Public domain",
   "licence_url": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Glasgow_Shipyard-_Shipbuilding_in_Wartime%2C_Glasgow%2C_Lanarkshire%2C_Scotland%2C_UK%2C_1944_D20823.jpg",
-  "shows": "Shipbuilders at work in a yard on the River Clyde, Glasgow, 1944."
+  "page": "https://commons.wikimedia.org/wiki/File:Birth_of_a_British_Tank-_Tank_Production_in_England%2C_1941_D4501.jpg",
+  "shows": "Crusader tanks being built at a factory in England, 1941."
  },
  "card-region-e14.jpg": {
   "card": "Region: Caucasus (Baku)",
@@ -1248,6 +1248,14 @@
   "page": "https://commons.wikimedia.org/wiki/File:RIAN_archive_604273_Barricades_on_city_streets.jpg",
   "shows": "Barricades and anti-tank obstacles on a street in Moscow."
  },
+ "card-region-w2.jpg": {
+  "card": "Region: Northern France",
+  "line": "Bundesarchiv, Bild 101I-126-0347-09A / Gutjahr / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0 DE",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-126-0347-09A%2C_Paris%2C_Deutsche_Truppen_am_Arc_de_Triomphe.jpg",
+  "shows": "German troops march past the Arc de Triomphe, Paris, 1940."
+ },
  "card-region-g1.jpg": {
   "card": "Region: Northern Germany",
   "line": "Willy Pragher / Landesarchiv Baden-Württemberg, Staatsarchiv Freiburg W 134 Nr. 016717a / CC BY 4.0",
@@ -1319,6 +1327,14 @@
   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F016197-0005%2C_Wasserkraftwerk_am_Dnjepr.jpg",
   "shows": "The Dnieper dam at Zaporizhzhia, Ukraine (west of the Donbas), probably summer 1942."
+ },
+ "card-region-g2.jpg": {
+  "card": "Region: Western Germany (Ruhr)",
+  "line": "Fg Off R R Broom, Royal Air Force / Imperial War Museums, CL 2383",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Essen%2C_Royal_Air_Force_Bomber_Command%2C_1942-1945_CL2383.jpg",
+  "shows": "An unfinished siege gun in the wrecked Krupp armaments works at Essen, 1945."
  },
  "card-reorganisation-of-high-command-axis.jpg": {
   "card": "Reorganisation of High Command",

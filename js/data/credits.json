@@ -28,6 +28,13 @@
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:IWM-E-17616-Crusader-19421002.jpg"
  },
+ "card-a-34-comet-allies.jpg": {
+  "card": "A-34 Comet",
+  "line": "Sgt Laing, No 5 Army Film & Photographic Unit / Imperial War Museums BU 3202 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:A_Comet_tank_of_11th_Armoured_Division_in_the_Weser_bridgehead,_Germany,_7_April_1945._BU3202.jpg"
+ },
  "card-achse-axis.jpg": {
   "card": "Achse",
   "line": "Unknown photographer (public domain)",
@@ -132,6 +139,13 @@
   "licence": "Public domain",
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:8inchHowitzerCamouflagedLaquielle20October1939.jpg"
+ },
+ "card-bagration-allies.jpg": {
+  "card": "Bagration",
+  "line": "Mil.ru / CC BY 4.0",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:158th_Rifle_Division_Vitebsk_June_1944.jpg"
  },
  "card-balkan-crisis-allies.jpg": {
   "card": "Balkan crisis",
@@ -279,6 +293,13 @@
   "licence": "Public domain",
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:Atlantic_convoy_underway_c1942.jpg"
+ },
+ "card-crossbow-allies.jpg": {
+  "card": "Crossbow",
+  "line": "No. 550 Squadron RAF / Imperial War Museums C 4505 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Lancaster_over_Wizernes_WWII_IWM_C_4505.jpg"
  },
  "card-danzig-ultimatum-axis.jpg": {
   "card": "Danzig ultimatum",
@@ -532,6 +553,13 @@
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:Peenem%C3%BCnde_aerial_reconnaissance_photo_June_23,_1943_(IWM_C_4782).jpg"
  },
+ "card-is-2-allies.jpg": {
+  "card": "IS-2",
+  "line": "RIA Novosti archive, image #611869 / Alexander Kapustyanskiy / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:RIAN_archive_611869_Armored_breakthrough_at_the_Visla_beachhead.jpg"
+ },
  "card-il-2-sturmovik-allies.jpg": {
   "card": "Il-2 Sturmovik",
   "line": "RIA Novosti archive, image #225 / Fyodor Levshin / CC-BY-SA 3.0",
@@ -700,6 +728,13 @@
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg"
  },
+ "card-p-51-mustang-allies.jpg": {
+  "card": "P-51 Mustang",
+  "line": "U.S. Air Force (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:375th_Fighter_Squadron_North_American_P-51D-5-NA_Mustang_44-13926.jpg"
+ },
  "card-panther-axis.jpg": {
   "card": "Panther",
   "line": "U.S. Army Signal Corps, SC 329852 (public domain)",
@@ -861,6 +896,13 @@
   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
   "page": "https://commons.wikimedia.org/wiki/File:RIAN_archive_4406_An_attack_near_Moscow..jpg"
  },
+ "card-soviet-occupation-of-eastern-poland-allies.jpg": {
+  "card": "Soviet occupation of eastern Poland",
+  "line": "Soviet newsreel, September 1939 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Lviv_1939_Sov_Cavalry.jpg"
+ },
  "card-soviet-pre-emptive-strike-allies.jpg": {
   "card": "Soviet pre-emptive strike",
   "line": "Unknown Soviet photographer (public domain)",
@@ -930,6 +972,13 @@
   "licence": "CC BY-SA 3.0",
   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
   "page": "https://commons.wikimedia.org/wiki/File:RIAN_archive_1274_Tanks_going_to_the_front.jpg"
+ },
+ "card-t-34-85-allies.jpg": {
+  "card": "T-34/85",
+  "line": "Unknown photographer, March 1945 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:5_GTA_Heiligenbeil_1945.jpg"
  },
  "card-taifun-axis.jpg": {
   "card": "Taifun",

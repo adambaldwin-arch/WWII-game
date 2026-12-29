@@ -1732,8 +1732,8 @@
    "effect": "The USSR takes the eastern Poland region (buffer zone) without entering the war.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-soviet-occupation-of-eastern-poland-allies.jpg",
+   "image_note": "Soviet cavalry on parade in Lwów after the city's surrender to the Red Army, 28 September 1939: a still from a Soviet newsreel. Found and uploaded by Adam on 29 Dec 2026 from Wikimedia Commons (File:Lviv 1939 Sov Cavalry.jpg; 477 x 359 as uploaded, so enlarged for the card). Tagged public domain in Ukraine; the tag itself says the United States position depends on details that are not known."
   },
   {
    "id": "baltic-pressure-allies",
@@ -5948,8 +5948,8 @@
    "effect": "Up to 4 battles on the Eastern Front, first battle +1. Sits face up in the Allied operations row from the start of Era 3.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-bagration-allies.jpg",
+   "image_note": "Soldiers of the 158th Rifle Division fighting at the railway station in Vitebsk, June 1944. From Wikimedia Commons (File:158th Rifle Division Vitebsk June 1944.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "vistulaoder-allies",
@@ -6084,8 +6084,8 @@
    "effect": "Place 1 heavy unit in Britain or Northern France. Replaces A-15.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-a-34-comet-allies.jpg",
+   "image_note": "A Comet tank of 11th Armoured Division in the Weser bridgehead, Germany, 7 April 1945. From Wikimedia Commons (File:A Comet tank of 11th Armoured Division in the Weser bridgehead, Germany, 7 April 1945. BU3202.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "t-34-85-allies",
@@ -6118,8 +6118,8 @@
    "effect": "Armour quality 3. Upgrade 2 light units to heavy. Replaces T-34.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-t-34-85-allies.jpg",
+   "image_note": "Soviet T-34/85 tanks entering Heiligenbeil, East Prussia, March 1945. From Wikimedia Commons (File:5 GTA Heiligenbeil 1945.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "is-2-allies",
@@ -6152,8 +6152,8 @@
    "effect": "Place 2 heavy units in Moscow, Belarus, Ukraine or Leningrad.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-is-2-allies.jpg",
+   "image_note": "Soviet IS-2 heavy tanks with infantry aboard breaking out of the Vistula bridgehead, early 1945. From Wikimedia Commons (File:RIAN archive 611869 Armored breakthrough at the Visla beachhead.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "p-51-mustang-allies",
@@ -6186,8 +6186,8 @@
    "effect": "Long-range escorts: Western air 2 steps towards the Allies.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-p-51-mustang-allies.jpg",
+   "image_note": "A P-51D Mustang of the 375th Fighter Squadron in flight. From Wikimedia Commons (File:375th Fighter Squadron North American P-51D-5-NA Mustang 44-13926.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "transportation-plan-allies",
@@ -6288,8 +6288,8 @@
    "effect": "V-weapon sites bombed: Wonder Weapons track 1 step back.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-crossbow-allies.jpg",
+   "image_note": "A Lancaster over the V-2 site at Wizernes during an evening attack, 1944. From Wikimedia Commons (File:Lancaster over Wizernes WWII IWM C 4505.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "alsos-allies",

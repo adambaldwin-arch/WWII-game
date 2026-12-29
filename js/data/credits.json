@@ -63,6 +63,13 @@
   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-783-0109-11,_Nordafrika,_Panzer_III_in_Fahrt.jpg"
  },
+ "card-alsos-allies.jpg": {
+  "card": "Alsos",
+  "line": "Mickey Thurgood, U.S. Army (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:German_Experimental_Pile_-_Haigerloch_-_April_1945-2.jpg"
+ },
  "card-america-first-axis.jpg": {
   "card": "America First",
   "line": "Courtesy of CharlesLindbergh.com",
@@ -406,6 +413,13 @@
   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-51909-0003,_Polen,_Schlagbaum,_deutsche_Soldaten.jpg"
  },
+ "card-finland-surrenders-allies.jpg": {
+  "card": "Finland surrenders",
+  "line": "Unknown photographer, October 1944 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:FinnishTroops_LaplandWar_1944_near_Rovaniemi.jpg"
+ },
  "card-finnish-ski-troops-axis.jpg": {
   "card": "Finnish ski troops",
   "line": "WSOY kuva-arkisto (public domain)",
@@ -532,6 +546,13 @@
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:A_Matilda_tank_under_camouflage_netting_in_Tobruk_18_November_1941_IWM_photo_E6589.jpg"
  },
+ "card-hungarian-second-army-axis.jpg": {
+  "card": "Hungarian Second Army",
+  "line": "FOTO:FORTEPAN / Csorba Dániel / CC BY-SA 3.0",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/w/index.php?search=Fortepan+25176&ns6=1"
+ },
  "card-hungarian-bauxite-axis.jpg": {
   "card": "Hungarian bauxite",
   "line": "Fortepan / Urbán Tamás / CC BY-SA 3.0",
@@ -588,6 +609,13 @@
   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
   "page": "https://commons.wikimedia.org/wiki/File:Italian_armored_vehicles_heading_to_Sidi_Barrani.jpg"
  },
+ "card-july-plot-allies.jpg": {
+  "card": "July plot",
+  "line": "Bundesarchiv, Bild 146-1972-025-12 / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0 DE",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1972-025-12,_Zerst%C3%B6rte_Lagerbaracke_nach_dem_20._Juli_1944.jpg"
+ },
  "card-kaiser-wilhelm-institute-axis.jpg": {
   "card": "Kaiser Wilhelm Institute",
   "line": "Bodo Kubrak (CC0)",
@@ -601,6 +629,13 @@
   "licence": "No known copyright restrictions",
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:Radar_Station,_Walcheren_(11120254213).jpg"
+ },
+ "card-kutuzov-allies.jpg": {
+  "card": "Kutuzov",
+  "line": "Vitaly V. Kuzmin / CC BY-SA 4.0",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:790th_Fighter_Order_of_Kutuzov_3rd_class_Aviation_Regiment,_Khotilovo_airbase_(355-18).jpg"
  },
  "card-lend-lease-allies.jpg": {
   "card": "Lend-Lease",
@@ -1182,6 +1217,13 @@
   "licence": "Public domain",
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:45th_Division_roadblock,_Battle_of_the_Bulge.JPG"
+ },
+ "card-warsaw-uprising-allies.jpg": {
+  "card": "Warsaw Uprising",
+  "line": "Sylwester Braun (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Warsaw_Uprising_-_Prudential_Hit_-_frame_2.jpg"
  },
  "card-weserubung-axis.jpg": {
   "card": "Weserübung",

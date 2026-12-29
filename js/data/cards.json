@@ -2514,8 +2514,8 @@
    "effect": "Place 2 light units in a supplied Axis region on the Eastern front.",
    "unlocks_own": "",
    "unlocks_opponent": "",
-   "image": null,
-   "image_note": null
+   "image": "images/card-hungarian-second-army-axis.jpg",
+   "image_note": "A Hungarian motorised column of Krupp Protze trucks and gun tractors on a muddy forest road."
   },
   {
    "id": "hungarian-bauxite-axis",
@@ -4724,8 +4724,8 @@
    "effect": "Kursk counter-offensive: up to 3 battles on the Eastern Front, first battle +1.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-kutuzov-allies.jpg",
+   "image_note": "The Order of Kutuzov painted on an aircraft of a Russian fighter regiment, photographed in 2011. A stand-in: the offensive was named after the same general. Shown in black and white."
   },
   {
    "id": "second-el-alamein-allies",
@@ -6322,8 +6322,8 @@
    "effect": "Allied nuclear track +1; Axis nuclear track 1 step back if it is above 0.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-alsos-allies.jpg",
+   "image_note": "Men of the Alsos Mission dismantling the German experimental nuclear pile at Haigerloch, April 1945."
   },
   {
    "id": "manhattan-project-allies",
@@ -6424,8 +6424,8 @@
    "effect": "If Allied units are next to Finland, Finland leaves the war (becomes neutral).",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-finland-surrenders-allies.jpg",
+   "image_note": "Finnish troops advancing near Rovaniemi in the Lapland War, October 1944, after Finland changed sides."
   },
   {
    "id": "hungary-defects-allies",
@@ -6526,8 +6526,8 @@
    "effect": "The bomb plot: the Axis adds 1 Friction card to its deck.",
    "unlocks_own": "—",
    "unlocks_opponent": "Plot exposed",
-   "image": null,
-   "image_note": null
+   "image": "images/card-july-plot-allies.jpg",
+   "image_note": "The wrecked conference hut at the Wolf's Lair after the bomb of 20 July 1944."
   },
   {
    "id": "french-resistance-jedburghs-allies",
@@ -6594,8 +6594,8 @@
    "effect": "If Allied units are next to Poland, place 1 Allied light unit in Poland.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-warsaw-uprising-allies.jpg",
+   "image_note": "The Prudential building in Warsaw hit by a heavy mortar shell, 28 August 1944."
   },
   {
    "id": "local-offensive-allies-e3",

@@ -2888,8 +2888,8 @@
    "effect": "Place 1 light unit in Yugoslavia.",
    "unlocks_own": "",
    "unlocks_opponent": "",
-   "image": null,
-   "image_note": null
+   "image": "images/card-royal-yugoslav-army-allies.jpg",
+   "image_note": "Officers of the Royal Yugoslav Army, 1939. From Wikimedia Commons (File:Официри копнене војске 1939.jpg), a colourised version uploaded as the uploader's own work; shown here in black and white at Adam's request (29 Dec 2026). The source of the underlying 1939 photograph is not given: thin provenance."
   },
   {
    "id": "resistance-in-the-mountains-allies",

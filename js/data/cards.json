@@ -6730,8 +6730,8 @@
    "effect": "Spain 1 step towards the Allies (stops at Leaning). *1944: a US oil embargo forced Spain to cut wolfram exports to Germany (May 1944 agreement).*",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-wolfram-embargo-allies.jpg",
+   "image_note": "A German tank factory, May 1940. Wolfram (tungsten) from Spain and Portugal went into Germany's arms industry."
   },
   {
    "id": "turkey-declares-war-allies",

@@ -2446,8 +2446,8 @@
    "effect": "Place 2 light units in a supplied Axis region on the Eastern front.",
    "unlocks_own": "",
    "unlocks_opponent": "",
-   "image": null,
-   "image_note": null
+   "image": "images/card-romanian-armies-axis.jpg",
+   "image_note": "Romanian infantry giving covering fire on the Eastern Front, 15 August 1942."
   },
   {
    "id": "ploiesti-oil-axis",

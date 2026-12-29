@@ -5234,8 +5234,8 @@
    "effect": "+1 oil and +2 materials this season.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-lend-lease-to-the-ussr-allies.jpg",
+   "image_note": "Look-outs aboard HMS Ashanti escorting a convoy to Russia, March 1942. From Wikimedia Commons (File:Look outs aboard HMS ASHANTI whilst escorting a Russian convoy, March 1942. A8202.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "unconditional-surrender-allies",
@@ -5336,8 +5336,8 @@
    "effect": "Atlantic naval 1 step towards the Allies, and look at the Axis hand. Replaces Bombe.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-ultra-allies.jpg",
+   "image_note": "The card index at Bletchley Park, from a set of photographs taken in 1945. From Wikimedia Commons (File:Bletchley Park 1945 photo of card index.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "heavy-water-sabotage-allies",
@@ -5370,8 +5370,8 @@
    "effect": "Gunnerside: Axis nuclear track 1 step back.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-heavy-water-sabotage-allies.jpg",
+   "image_note": "The railway ferry D/F Hydro at Mæl on Lake Tinn, 1925: the ferry sunk by the Norwegian resistance in 1944 with the heavy water aboard. From Wikimedia Commons (File:DF Hydro at Mæl.jpeg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "mincemeat-allies",
@@ -5404,8 +5404,8 @@
    "effect": "Deception: the Axis can't use defensive bonuses from cards against your next operation this season.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-mincemeat-allies.jpg",
+   "image_note": "Charles Cholmondeley and Ewen Montagu, the two officers who ran Operation Mincemeat, beside the van that carried the body north, April 1943. From Wikimedia Commons (File:Charles Cholmondeley and Ewen Montagu.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "double-cross-allies",
@@ -5540,8 +5540,8 @@
    "effect": "Order 227: every Soviet region defends +1 this season.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-no-step-back-allies.jpg",
+   "image_note": "Soviet soldiers attacking through the ruins of Stalingrad (the left part of a wide photograph). From Wikimedia Commons (File:RIAN archive 44732 Soviet soldiers attack house.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "recalled-to-active-duty-allies",
@@ -5642,8 +5642,8 @@
    "effect": "Sweden 1 step towards the Allies (stops at Leaning). *August 1943: Sweden ended German troop transit after Stalingrad and Tunisia.*",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-swedish-transit-ends-allies.jpg",
+   "image_note": "A Swedish machine-gun position in the snow at Storlien, on the Norwegian border, 1943. Commons has it as the uploader's own work: thin provenance. From Wikimedia Commons (File:Storlien 1943, kulspruteställning.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "shingle-anzio-allies",
@@ -5676,8 +5676,8 @@
    "effect": "Landing behind the Gustav Line: place 1 light + 1 heavy unit in Southern Italy, no battle; the region becomes disputed (the beachhead).",
    "unlocks_own": "Buffalo / Diadem",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-shingle-anzio-allies.jpg",
+   "image_note": "A Sherman tank coming ashore from a landing craft at Anzio, 22 January 1944. From Wikimedia Commons (File:The British Army in Italy 1944 NA11034.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "buffalo-diadem-allies",

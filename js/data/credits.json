@@ -434,6 +434,13 @@
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:Vemork_Hydroelectric_Plant_1935.jpg"
  },
+ "card-heavy-water-sabotage-allies.jpg": {
+  "card": "Heavy water sabotage",
+  "line": "Anders Beer Wilse / Nasjonalbiblioteket (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:DF_Hydro_at_M%C3%A6l.jpeg"
+ },
  "card-hedgehog-defence-axis.jpg": {
   "card": "Hedgehog defence",
   "line": "Bundesarchiv, Bild 101I-394-1459-11 / Wanderer, W. / CC-BY-SA 3.0",
@@ -525,6 +532,13 @@
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:The_Arrival_of_the_First_Flotilla_of_Destroyers_From_America_To_the_Royal_Navy,_Devonport,_September_1940_A724.jpg"
  },
+ "card-lend-lease-to-the-ussr-allies.jpg": {
+  "card": "Lend-Lease to the USSR",
+  "line": "Lt C J Ware, Royal Navy official photographer / Imperial War Museums A 8202 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Look_outs_aboard_HMS_ASHANTI_whilst_escorting_a_Russian_convoy,_March_1942._A8202.jpg"
+ },
  "card-liberty-ships-allies.jpg": {
   "card": "Liberty ships",
   "line": "Via FLETC, Brunswick, Georgia (public domain)",
@@ -594,6 +608,20 @@
   "licence": "CC BY-SA 3.0 DE",
   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_141-0864,_Kreta,_Landung_von_Fallschirmj%C3%A4gern.jpg"
+ },
+ "card-mincemeat-allies.jpg": {
+  "card": "Mincemeat",
+  "line": "St. John Horsfall, 1943 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Charles_Cholmondeley_and_Ewen_Montagu.jpg"
+ },
+ "card-no-step-back-allies.jpg": {
+  "card": "No Step Back",
+  "line": "RIA Novosti archive, image #44732 / Zelma / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:RIAN_archive_44732_Soviet_soldiers_attack_house.jpg"
  },
  "card-nordlicht-axis.jpg": {
   "card": "Nordlicht",
@@ -749,6 +777,13 @@
   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101II-MN-1369-10A,_Wilhelmshaven,_Prahme_f%C3%BCr_%22Unternehmen_Seel%C3%B6we%22.jpg"
  },
+ "card-shingle-anzio-allies.jpg": {
+  "card": "Shingle (Anzio)",
+  "line": "Sgt Dawson, No 2 Army Film & Photographic Unit / Imperial War Museums NA 11034 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:The_British_Army_in_Italy_1944_NA11034.jpg"
+ },
  "card-siberian-reserves-allies.jpg": {
   "card": "Siberian reserves",
   "line": "RIA Novosti archive, image #429 / Oleg Ignatovich / CC-BY-SA 3.0",
@@ -819,6 +854,13 @@
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:The_German_Navy_in_the_Second_World_War_HU104918.jpg"
  },
+ "card-swedish-transit-ends-allies.jpg": {
+  "card": "Swedish transit ends",
+  "line": "U40317222 on Wikimedia Commons / CC BY-SA 3.0",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Storlien_1943,_kulsprutest%C3%A4llning.jpg"
+ },
  "card-t-34-allies.jpg": {
   "card": "T-34",
   "line": "RIA Novosti archive, image #1274 / V. Kaushanov / CC-BY-SA 3.0",
@@ -888,6 +930,13 @@
   "licence": "Public domain",
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:U-3008_in_Portsmouth_Naval_Shipyard.jpg"
+ },
+ "card-ultra-allies.jpg": {
+  "card": "Ultra",
+  "line": "From the General Report on Tunny (GC&CS, 1945) (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Bletchley_Park_1945_photo_of_card_index.jpg"
  },
  "card-underground-factories-axis.jpg": {
   "card": "Underground factories",

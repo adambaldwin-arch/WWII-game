@@ -2718,8 +2718,8 @@
    "effect": "Place 1 light unit in Britain, Northern France or Egypt.",
    "unlocks_own": "",
    "unlocks_opponent": "",
-   "image": null,
-   "image_note": null
+   "image": "images/card-polish-forces-in-exile-allies.jpg",
+   "image_note": "A dispatch rider of the 1st Polish Armoured Division greeted by the people of Breda, freed by the Poles on 30 October 1944."
   },
   {
    "id": "norwegian-merchant-fleet-allies",

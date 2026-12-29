@@ -1120,8 +1120,8 @@
    "effect": "Axis nuclear track +1 (Norsk Hydro heavy water). If Norway is lost, the Allies may play Heavy water sabotage at -1 cost.",
    "unlocks_own": "Uranium ore (Era 2)",
    "unlocks_opponent": "Heavy water sabotage (Era 2)",
-   "image": null,
-   "image_note": null
+   "image": "images/card-heavy-water-plant-axis.jpg",
+   "image_note": "The Vemork hydro-electric plant at Rjukan, Norway, 1935. From Wikimedia Commons (File:Vemork Hydroelectric Plant 1935.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "transit-agreement-axis",
@@ -1154,8 +1154,8 @@
    "effect": "Sweden 1 step towards the Axis (stops at Leaning). Axis +1 materials this season (ore through Narvik and Luleå). *July 1940: Sweden let German troops and supplies cross to Norway.*",
    "unlocks_own": "—",
    "unlocks_opponent": "Swedish transit ends (Era 2)",
-   "image": null,
-   "image_note": null
+   "image": "images/card-transit-agreement-axis.jpg",
+   "image_note": "German transit traffic at Storlien, Sweden, 1940: an 8.8 cm gun on a railway wagon. Commons has it as the uploader's own work: thin provenance. From Wikimedia Commons (File:Storlien 1940 Tysk transittrafik, 8,8 cm.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "blue-division-axis",
@@ -1188,8 +1188,8 @@
    "effect": "Place 2 light units in a supplied Axis region on the Eastern front. Spain 1 step towards the Axis (stops at Leaning). *Spanish volunteers (250th Division), summer 1941; Franco recalled them in October 1943.*",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-blue-division-axis.jpg",
+   "image_note": "The send-off of Blue Division volunteers at Madrid's Estación del Norte, 1941. From a Flickr account of old photographs: thin provenance. From Wikimedia Commons (File:Despidiendo a la División Azul (Madrid, 1941).jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "local-offensive-allies-e1",
@@ -1222,8 +1222,8 @@
    "effect": "One attack from a region you control into an adjacent enemy region (opens a new front).",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-local-offensive-allies.jpg",
+   "image_note": "Crusader tanks moving up in the Western Desert, 1942. From Wikimedia Commons (File:The British Army in North Africa 1942 E18479.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "hold-the-line-allies",
@@ -1256,8 +1256,8 @@
    "effect": "Choose a region you control: it defends +1 until your next turn.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-hold-the-line-allies.jpg",
+   "image_note": "A Matilda tank under camouflage netting at Tobruk, 18 November 1941. From Wikimedia Commons (File:A Matilda tank under camouflage netting in Tobruk 18 November 1941 IWM photo E6589.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "army-expansion-allies-e1",
@@ -1290,8 +1290,8 @@
    "effect": "Place 2 light units in a controlled region with an industry icon (no Build action needed).",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-army-expansion-allies.jpg",
+   "image_note": "A British soldier on guard on a beach in southern England, 7 October 1940. From Wikimedia Commons (File:A symbolic photograph of British soldier standing guard on a beach in southern England, 7 October 1940. H4610.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "a-13-cruiser-tank-allies",
@@ -1324,8 +1324,8 @@
    "effect": "Armour quality 1. Upgrade 1 light unit to heavy in a supplied region.",
    "unlocks_own": "A-15 Crusader (upgrade, Era 2)",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-a-13-cruiser-tank-allies.jpg",
+   "image_note": "An A13 Cruiser Mk IVA tank being checked over after arrival in Egypt, 1 November 1940. From Wikimedia Commons (File:A13 Cruiser Mk IVA tank being checked over shortly after arrival in Egypt, 1 November 1940. E1004.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "hurricane-allies",
@@ -1358,8 +1358,8 @@
    "effect": "Western air 1 step towards the Allies.",
    "unlocks_own": "Spitfire (upgrade)",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-hurricane-allies.jpg",
+   "image_note": "Hawker Hurricanes of No. 85 Squadron RAF, October 1940. From Wikimedia Commons (File:Hawker Hurricanes of No. 85 Squadron RAF, October 1940. CH1500.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "convoy-escorts-allies",
@@ -1392,8 +1392,8 @@
    "effect": "Atlantic naval 1 step towards the Allies. Remove 1 Convoy Losses Friction from your hand from the game.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-convoy-escorts-allies.jpg",
+   "image_note": "An Atlantic convoy under way, about 1942. From Wikimedia Commons (File:Atlantic convoy underway c1942.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "polish-air-defence-allies",
@@ -1426,8 +1426,8 @@
    "effect": "+1 to Polish defence in one battle this season.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-polish-air-defence-allies.jpg",
+   "image_note": "A Polish PZL P.11 fighter camouflaged on a field airstrip, 1939. From Wikimedia Commons (File:Polish P-11 camouflaged in airfield 1939.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "worek-plan-allies",
@@ -1494,8 +1494,8 @@
    "effect": "Polish destroyers join the Royal Navy: Atlantic naval 1 step towards the Allies.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-peking-plan-allies.jpg",
+   "image_note": "The Polish destroyer ORP Błyskawica at sea in the Atlantic. From Wikimedia Commons (File:ORP Błyskawica na Atlantyku.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "dynamo-allies",
@@ -1596,8 +1596,8 @@
    "effect": "Strategic bombing damage +1.",
    "unlocks_own": "—",
    "unlocks_opponent": "The Blitz",
-   "image": null,
-   "image_note": null
+   "image": "images/card-berlin-raid-allies.jpg",
+   "image_note": "A Vickers Wellington bomber seen from below. From Wikimedia Commons (File:Vickers Wellington - Air Ministry Second World War CH1756.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "compass-allies",
@@ -1630,8 +1630,8 @@
    "effect": "Up to 2 battles from Egypt into Libya, +1 against Italian units. Italian units lose 1 extra on defeat (mass surrender).",
    "unlocks_own": "—",
    "unlocks_opponent": "Afrika Korps",
-   "image": null,
-   "image_note": null
+   "image": "images/card-compass-allies.jpg",
+   "image_note": "A British howitzer crew in action at Bardia, 31 December 1940. From Wikimedia Commons (File:British 7.2 inch howitzer crew at Bardia Dec 1940 IWM E 1513.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "greek-counter-offensive-allies",
@@ -1664,8 +1664,8 @@
    "effect": "Greek units attack into Albania: 1 battle (mountains), +1.",
    "unlocks_own": "—",
    "unlocks_opponent": "Marita",
-   "image": null,
-   "image_note": null
+   "image": "images/card-greek-counter-offensive-allies.jpg",
+   "image_note": "Greek troops marching through Korçë (Koritsa), November 1940. From Wikimedia Commons (File:Greek Forces in Korce.JPG), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "winter-war-allies",
@@ -1698,8 +1698,8 @@
    "effect": "Soviet attack on Finland: up to 2 battles; Finnish defence +1 in winter. Afterwards (Treaty of Moscow) the USSR gains Karelia; 1 Purge Aftermath Friction into the Allied deck; Barbarossa's first season gets +1 more (Hitler underrates the Red Army).",
    "unlocks_own": "—",
    "unlocks_opponent": "Finland pack (to Axis market when Barbarossa is played)",
-   "image": null,
-   "image_note": null
+   "image": "images/card-winter-war-allies.jpg",
+   "image_note": "A Finnish Maxim machine-gun nest in the snow during the Winter War. From Wikimedia Commons (File:A Finnish Maxim M-32 machine gun nest during the Winter War.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "soviet-occupation-of-eastern-poland-allies",
@@ -1766,8 +1766,8 @@
    "effect": "The USSR annexes the Baltic states region.",
    "unlocks_own": "Winter War",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-baltic-pressure-allies.jpg",
+   "image_note": "A Soviet tank and lorry among crowds in Riga, 1940. From Wikimedia Commons (File:Riga 1940 Soviet Army.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "soviet-factory-evacuation-allies",
@@ -1834,8 +1834,8 @@
    "effect": "This winter: Axis attacks on the Eastern tracks −1, and each Axis battle there adds 1 Supply Shortage Friction to the Axis deck.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-general-winter-allies.jpg",
+   "image_note": "German vehicles abandoned in the snow near Moscow, December 1941. From Wikimedia Commons (File:RIAN archive 697 Nazi vehicles abandoned near Moscow.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "soviet-counter-offensive-allies",
@@ -1868,8 +1868,8 @@
    "effect": "Up to 3 battles on the Centre Eastern track, +1 in winter.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-soviet-counter-offensive-allies.jpg",
+   "image_note": "Soviet infantry attacking through a snowstorm near Moscow, winter 1941-42. From Wikimedia Commons (File:RIAN archive 4406 An attack near Moscow..jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "t-34-allies",
@@ -1902,8 +1902,8 @@
    "effect": "Soviet armour quality 2. Upgrade 2 Soviet light units to heavy.",
    "unlocks_own": "T-34/85 (upgrade, Era 3)",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-t-34-allies.jpg",
+   "image_note": "T-34 tanks and their crews setting off for the front (archive date 1 February 1942). From Wikimedia Commons (File:RIAN archive 1274 Tanks going to the front.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "siberian-reserves-allies",
@@ -1936,8 +1936,8 @@
    "effect": "Place 3 light units in the Moscow region. Costs 1 less if the Khalkhin Gol headline is in play.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-siberian-reserves-allies.jpg",
+   "image_note": "Fresh Soviet troops marching through Moscow to the front, December 1941. From Wikimedia Commons (File:RIAN archive 429 Fresh forces going to the front.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "soviet-pre-emptive-strike-allies",
@@ -1970,8 +1970,8 @@
    "effect": "The USSR is at war and takes the initiative: no Unprepared Friction; the first battles are in Axis-held border regions. Soviet attacks −1 this season; neutrals drift 1 towards the Axis; Finland, Romania and Hungary join the Axis.",
    "unlocks_own": "Soviet border battle",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-soviet-pre-emptive-strike-allies.jpg",
+   "image_note": "Red Army officers and tanks before the offensive at Khalkhin Gol, 1939: a different front, used as a mood picture. From Wikimedia Commons (File:Khalkhin Gol Befor offensive 1939.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "balkan-crisis-allies",
@@ -2004,8 +2004,8 @@
    "effect": "The USSR is at war, starting in the south over Bulgaria / the Straits: the southern Eastern track opens first; Turkey 1 step towards the Axis; Bulgaria joins the Axis.",
    "unlocks_own": "Black Sea / Straits",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-balkan-crisis-allies.jpg",
+   "image_note": "Demonstrators in Belgrade, 27 March 1941. From Wikimedia Commons (File:Demonstrations in Belgrade 1941.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "operation-countenance-allies",
@@ -2038,8 +2038,8 @@
    "effect": "Anglo-Soviet invasion of Iran (Aug 1941). Iran's garrison collapses: one battle in which the garrison rolls only 1 Light die and, win or lose, does not join the Axis. On capture, Iran (Abadan) comes to the Allies intact and the Persian Corridor opens: Lend-Lease to the USSR +1 token per season. Neutrality violation (no effect on US opinion: an Allied invasion).",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-operation-countenance-allies.jpg",
+   "image_note": "Indian troops guarding an oil refinery in Iran, September 1941. From Wikimedia Commons (File:Pictures From Iran E5329.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "bef-arrives-in-france-allies",
@@ -2072,8 +2072,8 @@
    "effect": "Place 2 British units (1 heavy, 1 light) in Northern France.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-bef-arrives-in-france-allies.jpg",
+   "image_note": "A camouflaged 8-inch howitzer of the British Expeditionary Force in France, 20 October 1939. From Wikimedia Commons (File:8inchHowitzerCamouflagedLaquielle20October1939.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "bribing-spanish-generals-allies",
@@ -2106,8 +2106,8 @@
    "effect": "Spain moves 1 step towards the Allies (can't make Spain join). Spain (Hendaye) costs the Axis +1 cash this era.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-bribing-spanish-generals-allies.jpg",
+   "image_note": "A Wellington bomber of No. 40 Squadron RAF beneath the Rock of Gibraltar, about 1941: a mood picture for the card. From Wikimedia Commons (File:40 Squadron RAF Wellington at Gibraltar IWM GM 263.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "lend-lease-allies",
@@ -2140,8 +2140,8 @@
    "effect": "US opinion +1. From now on, each season the US sends tokens to the Allied mat according to the opinion track.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-lend-lease-allies.jpg",
+   "image_note": "The first American destroyers handed over to the Royal Navy arrive at Devonport, September 1940. From Wikimedia Commons (File:The Arrival of the First Flotilla of Destroyers From America To the Royal Navy, Devonport, September 1940 A724.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "atlantic-charter-allies",
@@ -2174,8 +2174,8 @@
    "effect": "US opinion +1. Remove 1 Coalition Friction from your hand or discard pile from the game.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-atlantic-charter-allies.jpg",
+   "image_note": "HMS Prince of Wales in Placentia Bay, Newfoundland, August 1941. From Wikimedia Commons (File:HMS Prince of Wales (53) in Placentia Bay, Newfoundland, in August 1941 (NH 67194-A).jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "bombe-allies",
@@ -2208,8 +2208,8 @@
    "effect": "Look at 2 cards in the Axis hand, or reveal 2 Axis face-down cards.",
    "unlocks_own": "Ultra (upgrade, Era 2)",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-bombe-allies.jpg",
+   "image_note": "A Bombe at Bletchley Park, from a set of wartime photographs. From Wikimedia Commons (File:Wartime picture of a Bletchley Park Bombe.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "captured-plans-mechelen-incident-allies",
@@ -2276,8 +2276,8 @@
    "effect": "Axis hand size −1 next season.",
    "unlocks_own": "—",
    "unlocks_opponent": "Venlo incident",
-   "image": null,
-   "image_note": null
+   "image": "images/card-elser-bomb-allies.jpg",
+   "image_note": "The wrecked Bürgerbräukeller in Munich after Georg Elser's bomb, 9 November 1939. From Wikimedia Commons (File:Bundesarchiv Bild 183-E12329, München, Bürgerbräukeller, Sprengstoffanschlag.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "uranium-committee-allies",
@@ -2310,8 +2310,8 @@
    "effect": "Allied nuclear track +1 (step 1 of 5). Manhattan Project costs 1 less.",
    "unlocks_own": "MAUD Report",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-uranium-committee-allies.jpg",
+   "image_note": "The first page of the Einstein-Szilárd letter to President Roosevelt, 2 August 1939. From Wikimedia Commons (File:Einstein Szilard p1.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "maud-report-allies",
@@ -2378,8 +2378,8 @@
    "effect": "US opinion +1. Choose: Western air +1 or Atlantic naval +1 (radar shared with the US). If Uranium Committee has been played: Allied nuclear track +1.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-tizard-mission-allies.jpg",
+   "image_note": "The original cavity magnetron of 1940 (a museum photograph). From Wikimedia Commons (File:Original cavity magnetron, 1940 (9663811280).jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "spitfire-allies",
@@ -2412,8 +2412,8 @@
    "effect": "Western air 1 step towards the Allies. While Spitfire is in your deck, Battle of Britain moves the track 1 extra step.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-spitfire-allies.jpg",
+   "image_note": "Spitfire Mk Is of No. 610 Squadron from Biggin Hill in formation, 24 July 1940. From Wikimedia Commons (File:Supermarine Spitfire Mark Is of No. 610 Squadron based at Biggin Hill, flying in 'vic' formation, 24 July 1940. CH740.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "romanian-armies-axis",
@@ -2480,8 +2480,8 @@
    "effect": "Axis +2 oil this season.",
    "unlocks_own": "",
    "unlocks_opponent": "",
-   "image": null,
-   "image_note": null
+   "image": "images/card-ploiesti-oil-axis.jpg",
+   "image_note": "A refinery fire at Moinești, Romania, 1935: not Ploiești, a stand-in. From Wikimedia Commons (File:Incendiu rafinaria Moinesti 1935.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "hungarian-second-army-axis",
@@ -2548,8 +2548,8 @@
    "effect": "Axis +2 materials this season (aluminium for the Luftwaffe).",
    "unlocks_own": "",
    "unlocks_opponent": "",
-   "image": null,
-   "image_note": null
+   "image": "images/card-hungarian-bauxite-axis.jpg",
+   "image_note": "Miners at the Halimba bauxite mine, Hungary, 1972: a post-war photograph, a stand-in. From Wikimedia Commons (File:Halimba bauxitbánya 1972, III. akna - Fortepan 87725.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "bulgarian-occupation-zone-axis",
@@ -2582,8 +2582,8 @@
    "effect": "Place 2 light units in Bulgaria, or in Yugoslavia or Greece if Axis-held (frees German divisions).",
    "unlocks_own": "",
    "unlocks_opponent": "",
-   "image": null,
-   "image_note": null
+   "image": "images/card-bulgarian-occupation-zone-axis.jpg",
+   "image_note": "A German armoured car passing Bulgarian soldiers in the Balkans, April 1941. From Wikimedia Commons (File:Bundesarchiv Bild 101I-161-0256-10, Balkan, Spähpanzer, bulgarische Soldaten.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "black-sea-ports-axis",
@@ -2650,8 +2650,8 @@
    "effect": "1 battle from Finland into Karelia, Leningrad or the Arctic, +1.",
    "unlocks_own": "",
    "unlocks_opponent": "",
-   "image": null,
-   "image_note": null
+   "image": "images/card-continuation-war-axis.jpg",
+   "image_note": "Finnish heavy artillery on the move at Lappeenranta, August 1941. From Wikimedia Commons (File:Heavy artillery at Lappeenranta in August 1941.png), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "finnish-ski-troops-axis",
@@ -2684,8 +2684,8 @@
    "effect": "Place 2 light units in Finland or Karelia.",
    "unlocks_own": "",
    "unlocks_opponent": "",
-   "image": null,
-   "image_note": null
+   "image": "images/card-finnish-ski-troops-axis.jpg",
+   "image_note": "Finnish ski troops with a light machine gun, 1940. From Wikimedia Commons (File:Finnish-lightmachinegun-skis-winterwar.png), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "polish-forces-in-exile-allies",
@@ -2752,8 +2752,8 @@
    "effect": "Atlantic naval 1 step towards the Allies (Nortraship).",
    "unlocks_own": "",
    "unlocks_opponent": "",
-   "image": null,
-   "image_note": null
+   "image": "images/card-norwegian-merchant-fleet-allies.jpg",
+   "image_note": "Nortraship's tanker department at work in its London office, 1944: the office, not the ships. From Wikimedia Commons (File:Nortraships office in London, Tanker Departement 1944.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "belgian-congo-uranium-allies",
@@ -2786,8 +2786,8 @@
    "effect": "Allied nuclear track +1 if the chain has started (Shinkolobwe ore); otherwise Allies +1 materials and +1 cash.",
    "unlocks_own": "",
    "unlocks_opponent": "",
-   "image": null,
-   "image_note": null
+   "image": "images/card-belgian-congo-uranium-allies.jpg",
+   "image_note": "The Shinkolobwe uranium mine in the Belgian Congo, 1925. From Wikimedia Commons (File:Shinkolobwe.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "army-of-epirus-allies",
@@ -2820,8 +2820,8 @@
    "effect": "Place 1 light unit in Greece; Greece defends +1 until your next turn.",
    "unlocks_own": "",
    "unlocks_opponent": "",
-   "image": null,
-   "image_note": null
+   "image": "images/card-army-of-epirus-allies.jpg",
+   "image_note": "A Greek artillery crew on the Morava heights, November 1940. From Wikimedia Commons (File:Greek artilery Morava Nov 1940.JPG), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "greek-fleet-to-alexandria-allies",
@@ -2854,8 +2854,8 @@
    "effect": "Mediterranean naval 1 step towards the Allies.",
    "unlocks_own": "",
    "unlocks_opponent": "",
-   "image": null,
-   "image_note": null
+   "image": "images/card-greek-fleet-to-alexandria-allies.jpg",
+   "image_note": "A Greek warship's company paraded beneath the guns. From Wikimedia Commons (File:The Greek Navy during the Second World War A15183.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "royal-yugoslav-army-allies",
@@ -2922,8 +2922,8 @@
    "effect": "Add 1 Friction card to the Axis deck.",
    "unlocks_own": "",
    "unlocks_opponent": "",
-   "image": null,
-   "image_note": null
+   "image": "images/card-resistance-in-the-mountains-allies.jpg",
+   "image_note": "The Asopos railway viaduct in Greece, blown up by saboteurs in 1943. From Wikimedia Commons (File:Asopos- October-1944.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "nordlicht-axis",
@@ -3908,8 +3908,8 @@
    "effect": "Spain or Turkey 1 step towards the Axis (stops at Leaning). Axis +1 materials this season. *Carl Clodius's trade missions: the October 1941 agreement promised Germany Turkish chromite in return for arms and credit.*",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-clodius-credits-axis.jpg",
+   "image_note": "Money being collected in bags at the Reichsbank, Berlin, July 1923: an earlier time, a stand-in. From Wikimedia Commons (File:Bundesarchiv Bild 102-00131, Berlin, Reichsbank, Geldtransport mit Taschen.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "wacht-am-rhein-axis",
@@ -4622,8 +4622,8 @@
    "effect": "Encircle Stalingrad: up to 3 battles on the Eastern Front, first battle +1. A captured region's neighbours that are cut off lose 1 extra unit.",
    "unlocks_own": "Little Saturn",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-uranus-allies.jpg",
+   "image_note": "Soviet infantry and tanks advancing on Kalach, November 1942. From Wikimedia Commons (File:Kalac Novembre 1942.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "little-saturn-allies",
@@ -4656,8 +4656,8 @@
    "effect": "Up to 2 battles on the Eastern Front, first battle +1.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-little-saturn-allies.jpg",
+   "image_note": "A wrecked German aircraft and a Soviet tank on the airfield at Tatsinskaya, December 1942. From Wikimedia Commons (File:Tacinskaja 1942.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "defence-in-depth-allies",
@@ -5608,8 +5608,8 @@
    "effect": "One attack from a region you control into an adjacent enemy region (opens a new front).",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-local-offensive-allies.jpg",
+   "image_note": "Crusader tanks moving up in the Western Desert, 1942. From Wikimedia Commons (File:The British Army in North Africa 1942 E18479.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "swedish-transit-ends-allies",
@@ -6628,8 +6628,8 @@
    "effect": "One attack from a region you control into an adjacent enemy region (opens a new front).",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-local-offensive-allies.jpg",
+   "image_note": "Crusader tanks moving up in the Western Desert, 1942. From Wikimedia Commons (File:The British Army in North Africa 1942 E18479.jpg), suggested by Claude and chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "atomic-diplomacy-allies",

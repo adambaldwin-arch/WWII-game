@@ -6787,7 +6787,8 @@
    "soviet_flag": false,
    "start_controller": "Allies (UK)",
    "effect": "No event. Play for its resources. Goes to whoever controls the region.",
-   "image": null
+   "image": "images/card-region-w1.jpg",
+   "image_note": "Shipbuilders at work in a yard on the River Clyde, Glasgow, 1944."
   },
   {
    "id": "region-w2",
@@ -6831,7 +6832,8 @@
    "soviet_flag": false,
    "start_controller": "Neutral",
    "effect": "No event. Play for its resources. Goes to whoever controls the region.",
-   "image": null
+   "image": "images/card-region-w3.jpg",
+   "image_note": "A grain elevator and cargo ship in Rotterdam harbour in the 1930s."
   },
   {
    "id": "region-w5",
@@ -6853,7 +6855,8 @@
    "soviet_flag": false,
    "start_controller": "Neutral",
    "effect": "No event. Play for its resources. Goes to whoever controls the region.",
-   "image": null
+   "image": "images/card-region-w5.jpg",
+   "image_note": "Ships in Narvik harbour after the fighting of April 1940; the ore quay is on the left."
   },
   {
    "id": "region-w6",
@@ -6875,7 +6878,8 @@
    "soviet_flag": false,
    "start_controller": "Neutral (strip)",
    "effect": "No event. Play for its resources. Goes to whoever controls the region.",
-   "image": null
+   "image": "images/card-region-w6.jpg",
+   "image_note": "An iron ore train at Riksgränsen on the line to Narvik, photographed in 1903."
   },
   {
    "id": "region-w7",
@@ -6897,7 +6901,8 @@
    "soviet_flag": false,
    "start_controller": "Neutral (strip)",
    "effect": "No event. Play for its resources. Goes to whoever controls the region.",
-   "image": null
+   "image": "images/card-region-w7.jpg",
+   "image_note": "Ships in the harbour at Lisbon, May 1941."
   },
   {
    "id": "region-g1",
@@ -6919,7 +6924,8 @@
    "soviet_flag": false,
    "start_controller": "Axis",
    "effect": "No event. Play for its resources. Goes to whoever controls the region.",
-   "image": null
+   "image": "images/card-region-g1.jpg",
+   "image_note": "Shipyards in the harbour at Hamburg."
   },
   {
    "id": "region-g2",
@@ -6963,7 +6969,8 @@
    "soviet_flag": false,
    "start_controller": "Axis",
    "effect": "No event. Play for its resources. Goes to whoever controls the region.",
-   "image": null
+   "image": "images/card-region-g3.jpg",
+   "image_note": "The Messerschmitt aircraft works at Augsburg from the air, April 1944."
   },
   {
    "id": "region-g5",
@@ -6985,7 +6992,8 @@
    "soviet_flag": false,
    "start_controller": "Axis",
    "effect": "No event. Play for its resources. Goes to whoever controls the region.",
-   "image": null
+   "image": "images/card-region-g5.jpg",
+   "image_note": "The Škoda arms works at Pilsen from the air, July 1945."
   },
   {
    "id": "region-e1",
@@ -7007,7 +7015,8 @@
    "soviet_flag": false,
    "start_controller": "Neutral (guaranteed)",
    "effect": "No event. Play for its resources. Goes to whoever controls the region.",
-   "image": null
+   "image": "images/card-region-e1.jpg",
+   "image_note": "A steelworks at Chorzów in Silesia, on a postcard of 1939."
   },
   {
    "id": "region-e6",
@@ -7029,7 +7038,8 @@
    "soviet_flag": true,
    "start_controller": "USSR",
    "effect": "No event. Play for its resources. Goes to whoever controls the region.",
-   "image": null
+   "image": "images/card-region-e6.jpg",
+   "image_note": "Soldiers carry gas for barrage balloons along Nevsky Prospekt, Leningrad."
   },
   {
    "id": "region-e9",
@@ -7051,7 +7061,8 @@
    "soviet_flag": true,
    "start_controller": "USSR",
    "effect": "No event. Play for its resources. Goes to whoever controls the region.",
-   "image": null
+   "image": "images/card-region-e9.jpg",
+   "image_note": "Barricades and anti-tank obstacles on a street in Moscow."
   },
   {
    "id": "region-e11",
@@ -7073,7 +7084,8 @@
    "soviet_flag": true,
    "start_controller": "USSR",
    "effect": "No event. Play for its resources. Goes to whoever controls the region.",
-   "image": null
+   "image": "images/card-region-e11.jpg",
+   "image_note": "The Dnieper dam at Zaporizhzhia, Ukraine (west of the Donbas), probably summer 1942."
   },
   {
    "id": "region-e14",
@@ -7095,7 +7107,8 @@
    "soviet_flag": true,
    "start_controller": "USSR",
    "effect": "No event. Play for its resources. Goes to whoever controls the region.",
-   "image": null
+   "image": "images/card-region-e14.jpg",
+   "image_note": "The Kaganovich oilfield outside Baku, 1940."
   },
   {
    "id": "region-e16",
@@ -7117,7 +7130,8 @@
    "soviet_flag": false,
    "start_controller": "Neutral (guaranteed)",
    "effect": "No event. Play for its resources. Goes to whoever controls the region.",
-   "image": null
+   "image": "images/card-region-e16.jpg",
+   "image_note": "Oil derricks at Moreni, near Ploiești, 1938."
   },
   {
    "id": "region-m1",
@@ -7139,7 +7153,8 @@
    "soviet_flag": false,
    "start_controller": "Axis (Italy, not at war)",
    "effect": "No event. Play for its resources. Goes to whoever controls the region.",
-   "image": null
+   "image": "images/card-region-m1.jpg",
+   "image_note": "Milan Central Station in the 1930s."
   },
   {
    "id": "region-m9",
@@ -7161,7 +7176,8 @@
    "soviet_flag": false,
    "start_controller": "Neutral (strip)",
    "effect": "No event. Play for its resources. Goes to whoever controls the region.",
-   "image": null
+   "image": "images/card-region-m9.jpg",
+   "image_note": "Ulus Square, Ankara, in the 1930s, with Turkey's first parliament building."
   },
   {
    "id": "region-m11",
@@ -7183,7 +7199,8 @@
    "soviet_flag": false,
    "start_controller": "Allies (UK)",
    "effect": "No event. Play for its resources. Goes to whoever controls the region.",
-   "image": null
+   "image": "images/card-region-m11.jpg",
+   "image_note": "A liner passes through the Suez Canal in the 1930s."
   },
   {
    "id": "region-m14",
@@ -7205,7 +7222,8 @@
    "soviet_flag": false,
    "start_controller": "Allies (UK influence)",
    "effect": "No event. Play for its resources. Goes to whoever controls the region.",
-   "image": null
+   "image": "images/card-region-m14.jpg",
+   "image_note": "An oil well of the Iraq Petroleum Company, five miles south of Kirkuk."
   },
   {
    "id": "region-m15",
@@ -7227,7 +7245,8 @@
    "soviet_flag": false,
    "start_controller": "Neutral",
    "effect": "No event. Play for its resources. Goes to whoever controls the region.",
-   "image": null
+   "image": "images/card-region-m15.jpg",
+   "image_note": "An Indian soldier guards an Anglo-Iranian Oil Company refinery in Iran, 4 September 1941."
   }
  ]
 }

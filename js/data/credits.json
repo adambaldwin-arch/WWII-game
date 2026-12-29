@@ -88,6 +88,22 @@
   "page": "https://commons.wikimedia.org/wiki/File:Charles_Lindbergh_speaking_at_America_First_rally.jpg",
   "shows": "Charles Lindbergh speaking at an America First rally."
  },
+ "card-anglo-soviet-agreement-allies.jpg": {
+  "card": "Anglo-Soviet Agreement",
+  "line": "Royal Air Force official photographer / Imperial War Museums CR 141 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/?curid=30858722",
+  "shows": "An RAF Hurricane passing Soviet sentries at Vaenga, near Murmansk, October 1941."
+ },
+ "card-anti-comintern-pact-renewed-axis.jpg": {
+  "card": "Anti-Comintern Pact renewed",
+  "line": "Bundesarchiv, Bild 183-R89708 / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0 DE",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/?curid=5368684",
+  "shows": "The New Reich Chancellery in Berlin: a stand-in for the renewal ceremony."
+ },
  "card-anti-communist-volunteers-axis.jpg": {
   "card": "Anti-communist volunteers",
   "line": "Arbeiderbevegelsens arkiv og bibliotek / CC BY-SA 3.0",
@@ -208,6 +224,14 @@
   "page": "https://commons.wikimedia.org/wiki/File:British_and_German_aircraft_a_dog_fight.jpg",
   "shows": "The pattern of condensation trails left by British and German aircraft after a dogfight, 18 September 1940."
  },
+ "card-battle-of-the-beams-allies.jpg": {
+  "card": "Battle of the Beams",
+  "line": "German Air Force photographer / Australian War Memorial (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/?curid=15593029",
+  "shows": "A German Heinkel He 111 bomber over Wapping, London, 7 September 1940."
+ },
  "card-belgian-congo-uranium-allies.jpg": {
   "card": "Belgian Congo uranium",
   "line": "Chalux, 1925 (public domain)",
@@ -231,6 +255,14 @@
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:Vickers_Wellington_-_Air_Ministry_Second_World_War_CH1756.jpg",
   "shows": "A Vickers Wellington bomber seen from below."
+ },
+ "card-bf-109e-axis.jpg": {
+  "card": "Bf 109E",
+  "line": "U.S. Army Air Forces, 342-FH-3A06232 / National Archives (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/?curid=160944756",
+  "shows": "Bf 109E fighters of the German fighter wing JG 3 during the Battle of Britain, 1940."
  },
  "card-black-sea-ports-axis.jpg": {
   "card": "Black Sea ports",
@@ -432,6 +464,14 @@
   "page": "https://commons.wikimedia.org/wiki/File:SBD,_F6F_and_TBF_aircraft_are_respotted_for_take_off_on_a_escort_carrier_c1943.jpg",
   "shows": "Aircraft being respotted for take-off on the flight deck of a U.S. Navy escort carrier, mid-1943."
  },
+ "card-exploiting-the-east-axis.jpg": {
+  "card": "Exploiting the East",
+  "line": "Bundesarchiv, B 145 Bild-F016200-19A / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0 DE",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/?curid=5451954",
+  "shows": "Women harvesting in Bessarabia, 1941."
+ },
  "card-fall-blau-i-axis.jpg": {
   "card": "Fall Blau I",
   "line": "Bundesarchiv, Bild 101I-218-0503-19 / Klintzsch / CC-BY-SA 3.0",
@@ -488,6 +528,14 @@
   "page": "https://commons.wikimedia.org/wiki/File:Finnish-lightmachinegun-skis-winterwar.png",
   "shows": "Finnish ski troops with a light machine gun, 1940."
  },
+ "card-fliegerkorps-x-axis.jpg": {
+  "card": "Fliegerkorps X",
+  "line": "Bundesarchiv, Bild 101I-646-5188-17 / Opitz / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0 DE",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/?curid=5477308",
+  "shows": "Stuka dive-bombers in flight: a stand-in, taken over Russia."
+ },
  "card-fortitude-allies.jpg": {
   "card": "Fortitude",
   "line": "Royal Air Force official photographer / The National Archives (UK), AIR 20/4349 (public domain)",
@@ -512,6 +560,14 @@
   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1984-1206-523,_Berlin,_Verabschiedung_Molotows.jpg",
   "shows": "The Soviet foreign minister Molotov being seen off in Berlin."
  },
+ "card-free-french-allies.jpg": {
+  "card": "Free French",
+  "line": "Len Chetwyn, No 1 Army Film & Photographic Unit / Imperial War Museums E 13313 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/?curid=17023980",
+  "shows": "Free French Foreign Legionnaires charging at Bir Hacheim, Libya, 12 June 1942."
+ },
  "card-french-resistance-jedburghs-allies.jpg": {
   "card": "French Resistance & Jedburghs",
   "line": "Unknown photographer / State Library of New South Wales, PXE 1397 (public domain)",
@@ -520,6 +576,14 @@
   "page": "https://commons.wikimedia.org/?curid=163268137",
   "shows": "Fighters of the Maquis, the French Resistance, lined up with their rifles, about 1944."
  },
+ "card-friction.jpg": {
+  "card": "Friction",
+  "line": "Max Merbald on Wikimedia Commons / CC BY-SA 3.0",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/?curid=1713685",
+  "shows": "A car stuck on a muddy road in the Soviet Union, autumn 1941."
+ },
  "card-fruhlingserwachen-axis.jpg": {
   "card": "Frühlingserwachen",
   "line": "Unknown photographer (public domain)",
@@ -527,6 +591,14 @@
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:German_troops_at_the_beginning_of_Operation_Spring_Awakening.jpg",
   "shows": "German troops and a half-track at the beginning of Operation Spring Awakening, Hungary, March 1945."
+ },
+ "card-gazala-axis.jpg": {
+  "card": "Gazala",
+  "line": "Unknown photographer / U.S. National Archives (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/?curid=1810456",
+  "shows": "A camouflaged Panzer III command tank west of Gazala, Libya, about April 1942."
  },
  "card-general-winter-allies.jpg": {
   "card": "General Winter",
@@ -631,6 +703,14 @@
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:A_Matilda_tank_under_camouflage_netting_in_Tobruk_18_November_1941_IWM_photo_E6589.jpg",
   "shows": "A Matilda tank under camouflage netting at Tobruk, 18 November 1941."
+ },
+ "card-home-guard-allies.jpg": {
+  "card": "Home Guard",
+  "line": "Lt Puttnam, War Office official photographer / Imperial War Museums H 8128 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/?curid=30910996",
+  "shows": "Home Guards training with petrol bombs near Dover, March 1941."
  },
  "card-hungarian-second-army-axis.jpg": {
   "card": "Hungarian Second Army",
@@ -816,6 +896,14 @@
   "page": "https://commons.wikimedia.org/wiki/File:MAUD_Report.jpg",
   "shows": "The first page of the MAUD Committee's report on the use of uranium, 1941, stamped Secret."
  },
+ "card-magnetic-mines-axis.jpg": {
+  "card": "Magnetic mines",
+  "line": "Lt L Pelman, Royal Navy official photographer / Imperial War Museums A 6426 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/?curid=20076346",
+  "shows": "A mine disposal squad with a naval mine washed up at Tayport, Scotland, November 1941."
+ },
  "card-manhattan-project-allies.jpg": {
   "card": "Manhattan Project",
   "line": "Ed Westcott, U.S. Army / Manhattan Engineer District (public domain)",
@@ -920,6 +1008,14 @@
   "page": "https://commons.wikimedia.org/wiki/File:Pictures_From_Iran_E5329.jpg",
   "shows": "Indian troops guarding an oil refinery in Iran, September 1941."
  },
+ "card-operation-crusader-allies.jpg": {
+  "card": "Operation Crusader",
+  "line": "Lt Clements, No 1 Army Film & Photographic Unit / Imperial War Museums E 6724 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/?curid=723314",
+  "shows": "Crusader tanks moving up in the Western Desert, 26 November 1941."
+ },
  "card-operation-most-iii-allies.jpg": {
   "card": "Operation Most III",
   "line": "Unknown photographer, from M. Wojewódzki, Akcja V-1, V-2 (public domain)",
@@ -984,6 +1080,22 @@
   "page": "https://commons.wikimedia.org/wiki/File:ORP_B%C5%82yskawica_na_Atlantyku.jpg",
   "shows": "The Polish destroyer ORP Błyskawica at sea in the Atlantic."
  },
+ "card-plan-west-allies.jpg": {
+  "card": "Plan West",
+  "line": "Unknown photographer / Museum of Warsaw (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/?curid=61795571",
+  "shows": "Polish infantry on the march, 1939."
+ },
+ "card-ploesti-under-occupation-axis.jpg": {
+  "card": "Ploesti under occupation",
+  "line": "U.S. Air Force, A55225AC / National Archives (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/?curid=145386344",
+  "shows": "The Creditul Minier oil refinery at Ploesti from the air, 1944. The lines and numbers were added by American photo analysts."
+ },
  "card-ploiesti-oil-axis.jpg": {
   "card": "Ploiești oil",
   "line": "Unknown photographer (public domain)",
@@ -1047,6 +1159,166 @@
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:1942._Officers_at_the_training_ground._Leningrad_Front.png",
   "shows": "Soviet officers round an anti-tank gun at a training ground on the Leningrad Front, July 1942: a stand-in."
+ },
+ "card-regia-marina-axis.jpg": {
+  "card": "Regia Marina",
+  "line": "U.S. Naval History and Heritage Command, NH 86586 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/?curid=143389482",
+  "shows": "The Italian battleship Conte di Cavour opening fire at the Battle of Calabria, 9 July 1940."
+ },
+ "card-region-w1.jpg": {
+  "card": "Region: Britain (British Empire)",
+  "line": "Ministry of Information / Imperial War Museums, D 20823",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Glasgow_Shipyard-_Shipbuilding_in_Wartime%2C_Glasgow%2C_Lanarkshire%2C_Scotland%2C_UK%2C_1944_D20823.jpg",
+  "shows": "Shipbuilders at work in a yard on the River Clyde, Glasgow, 1944."
+ },
+ "card-region-e14.jpg": {
+  "card": "Region: Caucasus (Baku)",
+  "line": "Royal Air Force / The National Archives (UK), AIR 34/717",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Kaganovich_Oilfield_1940.jpg",
+  "shows": "The Kaganovich oilfield outside Baku, 1940."
+ },
+ "card-region-g5.jpg": {
+  "card": "Region: Czechoslovakia (Škoda works)",
+  "line": "US Army Air Forces / US National Archives, NAID 204917965",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Works_1945_%28NARA_204917965%29.jpg",
+  "shows": "The Škoda arms works at Pilsen from the air, July 1945."
+ },
+ "card-region-w5.jpg": {
+  "card": "Region: Denmark & Norway (Narvik ore route)",
+  "line": "Bundesarchiv, Bild 101II-MW-5618-16 / Böttger, Gerd / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0 DE",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101II-MW-5618-16%2C_Narvik%2C_Hafen%2C_gesunkene_Schiffe.jpg",
+  "shows": "Ships in Narvik harbour after the fighting of April 1940; the ore quay is on the left."
+ },
+ "card-region-m11.jpg": {
+  "card": "Region: Egypt (Suez Canal)",
+  "line": "Matson Collection / Library of Congress, matpc.22381",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Egypt._Suez_Canal._Ship_passing_thro%28ough%29_Canal_LOC_matpc.22381.jpg",
+  "shows": "A liner passes through the Suez Canal in the 1930s."
+ },
+ "card-region-m15.jpg": {
+  "card": "Region: Iran (Abadan refinery)",
+  "line": "No. 1 Army Film and Photographic Unit / Imperial War Museums, E 5330",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Commonwealth_Forces_in_the_Middle_East_E5330.jpg",
+  "shows": "An Indian soldier guards an Anglo-Iranian Oil Company refinery in Iran, 4 September 1941."
+ },
+ "card-region-m14.jpg": {
+  "card": "Region: Iraq (Mosul/Kirkuk)",
+  "line": "American Colony / Matson Photo Service, Library of Congress",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:IPC_oil_derrick.jpg",
+  "shows": "An oil well of the Iraq Petroleum Company, five miles south of Kirkuk."
+ },
+ "card-region-e6.jpg": {
+  "card": "Region: Leningrad",
+  "line": "RIA Novosti archive, image #594288 / Anatoliy Garanin / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:RIAN_archive_594288_Aerostats_on_Nevsky_Prospekt%2C_Leningrad.jpg",
+  "shows": "Soldiers carry gas for barrage balloons along Nevsky Prospekt, Leningrad."
+ },
+ "card-region-w3.jpg": {
+  "card": "Region: Low Countries",
+  "line": "Henk Wanink / CC BY 4.0",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Graanelevator_Rotterdamse_haven_1930-1939_Henk_Wanink_01.jpg",
+  "shows": "A grain elevator and cargo ship in Rotterdam harbour in the 1930s."
+ },
+ "card-region-e9.jpg": {
+  "card": "Region: Moscow",
+  "line": "RIA Novosti archive, image #604273 / Arkadiy Shaikhet / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:RIAN_archive_604273_Barricades_on_city_streets.jpg",
+  "shows": "Barricades and anti-tank obstacles on a street in Moscow."
+ },
+ "card-region-g1.jpg": {
+  "card": "Region: Northern Germany",
+  "line": "Willy Pragher / Landesarchiv Baden-Württemberg, Staatsarchiv Freiburg W 134 Nr. 016717a / CC BY 4.0",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Hamburg-_Hafen%2C_Werftanlagen_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._016717a.jpg",
+  "shows": "Shipyards in the harbour at Hamburg."
+ },
+ "card-region-m1.jpg": {
+  "card": "Region: Northern Italy",
+  "line": "Unknown photographer, 1930s",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Milano%2C_Stazione_Centrale%2C_Galleria_delle_Carrozze_01.jpg",
+  "shows": "Milan Central Station in the 1930s."
+ },
+ "card-region-e1.jpg": {
+  "card": "Region: Poland",
+  "line": "Stefan Kokurewicz / National Library of Poland (Polona)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Huta_w_Chorzowie_na_Slasku_1939_%2870975125%29.jpg",
+  "shows": "A steelworks at Chorzów in Silesia, on a postcard of 1939."
+ },
+ "card-region-e16.jpg": {
+  "card": "Region: Romania (Ploesti)",
+  "line": "Willy Pragher / Landesarchiv Baden-Württemberg, Staatsarchiv Freiburg W 134 Nr. 030598 / CC BY 4.0",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Moreni-_Bohrt%C3%BCrme_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._030598.jpeg",
+  "shows": "Oil derricks at Moreni, near Ploiești, 1938."
+ },
+ "card-region-g3.jpg": {
+  "card": "Region: Southern Germany & Austria",
+  "line": "US Army Air Forces / US National Archives, 342-FH-3A20758-50928AC",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Reconnaissance_photo_of_the_Messerschmitt_works_at_Augsburg%2C_Germany%2C_in_April_1944_%28342-FH-3A20758-50928AC%29.jpg",
+  "shows": "The Messerschmitt aircraft works at Augsburg from the air, April 1944."
+ },
+ "card-region-w7.jpg": {
+  "card": "Region: Spain & Portugal (Wolfram)",
+  "line": "Annemarie Schwarzenbach / Swiss National Library",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:CH-NB_-_Portugal%2C_Lissabon_%28Lisboa%29-_Schiffe_Sud_und_Urola_Bilbao_-_Annemarie_Schwarzenbach_-_SLA-Schwarzenbach-A-5-24-070.jpg",
+  "shows": "Ships in the harbour at Lisbon, May 1941."
+ },
+ "card-region-w6.jpg": {
+  "card": "Region: Sweden (Swedish ore)",
+  "line": "Oscar Halldin / Tekniska museet / CC BY 2.0",
+  "licence": "CC BY 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Malmt%C3%A5g_vid_Riksgr%C3%A4nsens_station_%2812100326735%29.jpg",
+  "shows": "An iron ore train at Riksgränsen on the line to Narvik, photographed in 1903."
+ },
+ "card-region-m9.jpg": {
+  "card": "Region: Turkey (Chromite)",
+  "line": "Turkish Directorate General of Press and Information",
+  "licence": "No known copyright restrictions",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Victory_Monument_in_Ulus_Square%2C_1st_Turkish_Grand_National_Assembly%2C_1930%27s_%2817075286852%29.jpg",
+  "shows": "Ulus Square, Ankara, in the 1930s, with Turkey's first parliament building."
+ },
+ "card-region-e11.jpg": {
+  "card": "Region: Ukraine (Donbas)",
+  "line": "Bundesarchiv, B 145 Bild-F016197-0005 / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0 DE",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F016197-0005%2C_Wasserkraftwerk_am_Dnjepr.jpg",
+  "shows": "The Dnieper dam at Zaporizhzhia, Ukraine (west of the Donbas), probably summer 1942."
  },
  "card-reorganisation-of-high-command-axis.jpg": {
   "card": "Reorganisation of High Command",
@@ -1128,6 +1400,14 @@
   "page": "https://commons.wikimedia.org/wiki/File:El_Alamein_1942_-_British_infantry.jpg",
   "shows": "British infantry advancing through dust and smoke at El Alamein, 24 October 1942."
  },
+ "card-second-happy-time-axis.jpg": {
+  "card": "Second Happy Time",
+  "line": "U.S. National Archives / National Park Service (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/?curid=42907255",
+  "shows": "The American tanker Dixie Arrow burning after a U-boat attack, 26 March 1942."
+ },
  "card-seelowe-axis.jpg": {
   "card": "Seelöwe",
   "line": "Bundesarchiv, Bild 101II-MN-1369-10A / CC-BY-SA 3.0",
@@ -1159,6 +1439,14 @@
   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
   "page": "https://commons.wikimedia.org/wiki/File:RIAN_archive_429_Fresh_forces_going_to_the_front.jpg",
   "shows": "Fresh Soviet troops marching through Moscow to the front, December 1941."
+ },
+ "card-sonnenblume-axis.jpg": {
+  "card": "Sonnenblume",
+  "line": "Bundesarchiv, Bild 101I-782-0004-27 / Moosmüller / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0 DE",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/?curid=5477776",
+  "shows": "German motorised troops driving through a town in North Africa, March 1941."
  },
  "card-soviet-counter-offensive-allies.jpg": {
   "card": "Soviet counter-offensive",
@@ -1224,6 +1512,14 @@
   "page": "https://commons.wikimedia.org/wiki/File:Bro%C5%84_oddzia%C5%82u_Puszczyka.jpg",
   "shows": "Captured StG 44 assault rifles and equipment."
  },
+ "card-stavka-reserve-allies.jpg": {
+  "card": "Stavka reserve",
+  "line": "RIA Novosti archive, image #60531 / Ustinov / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/?curid=16790727",
+  "shows": "Soviet infantry on the march, 26 December 1941."
+ },
  "card-strike-west-first-axis.jpg": {
   "card": "Strike West first",
   "line": "Bundesarchiv, Bild 101I-127-0353-06 / Huschke / CC-BY-SA 3.0",
@@ -1279,6 +1575,14 @@
   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
   "page": "https://commons.wikimedia.org/wiki/File:RIAN_archive_3500_Muscovites_building_fortifications.jpg",
   "shows": "Muscovites digging fortifications to defend their city."
+ },
+ "card-taranto-raid-allies.jpg": {
+  "card": "Taranto raid",
+  "line": "Australian War Memorial P00090.091 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/?curid=48857243",
+  "shows": "The Italian battleship Littorio after the attack on Taranto harbour, November 1940."
  },
  "card-tehran-conference-allies.jpg": {
   "card": "Tehran Conference",
@@ -1543,157 +1847,5 @@
   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
   "page": "https://commons.wikimedia.org/wiki/File:Soviet_M3_Lee_tanks_of_the_6th_Guards_Army_Kursk_July_1943.jpg",
   "shows": "Soviet M3 Lee tanks (US-built, Lend-Lease) of the 6th Guards Army, Kursk, July 1943."
- },
- "card-bf-109e-axis.jpg": {
-  "card": "Bf 109E",
-  "line": "U.S. Army Air Forces, 342-FH-3A06232 / National Archives (public domain)",
-  "licence": "Public domain",
-  "licence_url": "",
-  "page": "https://commons.wikimedia.org/?curid=160944756",
-  "shows": "Bf 109E fighters of the German fighter wing JG 3 during the Battle of Britain, 1940."
- },
- "card-magnetic-mines-axis.jpg": {
-  "card": "Magnetic mines",
-  "line": "Lt L Pelman, Royal Navy official photographer / Imperial War Museums A 6426 (public domain)",
-  "licence": "Public domain",
-  "licence_url": "",
-  "page": "https://commons.wikimedia.org/?curid=20076346",
-  "shows": "A mine disposal squad with a naval mine washed up at Tayport, Scotland, November 1941."
- },
- "card-taranto-raid-allies.jpg": {
-  "card": "Taranto raid",
-  "line": "Australian War Memorial P00090.091 (public domain)",
-  "licence": "Public domain",
-  "licence_url": "",
-  "page": "https://commons.wikimedia.org/?curid=48857243",
-  "shows": "The Italian battleship Littorio after the attack on Taranto harbour, November 1940."
- },
- "card-fliegerkorps-x-axis.jpg": {
-  "card": "Fliegerkorps X",
-  "line": "Bundesarchiv, Bild 101I-646-5188-17 / Opitz / CC-BY-SA 3.0",
-  "licence": "CC BY-SA 3.0 DE",
-  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-  "page": "https://commons.wikimedia.org/?curid=5477308",
-  "shows": "Stuka dive-bombers in flight: a stand-in, taken over Russia."
- },
- "card-sonnenblume-axis.jpg": {
-  "card": "Sonnenblume",
-  "line": "Bundesarchiv, Bild 101I-782-0004-27 / Moosmüller / CC-BY-SA 3.0",
-  "licence": "CC BY-SA 3.0 DE",
-  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-  "page": "https://commons.wikimedia.org/?curid=5477776",
-  "shows": "German motorised troops driving through a town in North Africa, March 1941."
- },
- "card-gazala-axis.jpg": {
-  "card": "Gazala",
-  "line": "Unknown photographer / U.S. National Archives (public domain)",
-  "licence": "Public domain",
-  "licence_url": "",
-  "page": "https://commons.wikimedia.org/?curid=1810456",
-  "shows": "A camouflaged Panzer III command tank west of Gazala, Libya, about April 1942."
- },
- "card-operation-crusader-allies.jpg": {
-  "card": "Operation Crusader",
-  "line": "Lt Clements, No 1 Army Film & Photographic Unit / Imperial War Museums E 6724 (public domain)",
-  "licence": "Public domain",
-  "licence_url": "",
-  "page": "https://commons.wikimedia.org/?curid=723314",
-  "shows": "Crusader tanks moving up in the Western Desert, 26 November 1941."
- },
- "card-second-happy-time-axis.jpg": {
-  "card": "Second Happy Time",
-  "line": "U.S. National Archives / National Park Service (public domain)",
-  "licence": "Public domain",
-  "licence_url": "",
-  "page": "https://commons.wikimedia.org/?curid=42907255",
-  "shows": "The American tanker Dixie Arrow burning after a U-boat attack, 26 March 1942."
- },
- "card-home-guard-allies.jpg": {
-  "card": "Home Guard",
-  "line": "Lt Puttnam, War Office official photographer / Imperial War Museums H 8128 (public domain)",
-  "licence": "Public domain",
-  "licence_url": "",
-  "page": "https://commons.wikimedia.org/?curid=30910996",
-  "shows": "Home Guards training with petrol bombs near Dover, March 1941."
- },
- "card-regia-marina-axis.jpg": {
-  "card": "Regia Marina",
-  "line": "U.S. Naval History and Heritage Command, NH 86586 (public domain)",
-  "licence": "Public domain",
-  "licence_url": "",
-  "page": "https://commons.wikimedia.org/?curid=143389482",
-  "shows": "The Italian battleship Conte di Cavour opening fire at the Battle of Calabria, 9 July 1940."
- },
- "card-anti-comintern-pact-renewed-axis.jpg": {
-  "card": "Anti-Comintern Pact renewed",
-  "line": "Bundesarchiv, Bild 183-R89708 / CC-BY-SA 3.0",
-  "licence": "CC BY-SA 3.0 DE",
-  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-  "page": "https://commons.wikimedia.org/?curid=5368684",
-  "shows": "The New Reich Chancellery in Berlin: a stand-in for the renewal ceremony."
- },
- "card-exploiting-the-east-axis.jpg": {
-  "card": "Exploiting the East",
-  "line": "Bundesarchiv, B 145 Bild-F016200-19A / CC-BY-SA 3.0",
-  "licence": "CC BY-SA 3.0 DE",
-  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-  "page": "https://commons.wikimedia.org/?curid=5451954",
-  "shows": "Women harvesting in Bessarabia, 1941."
- },
- "card-plan-west-allies.jpg": {
-  "card": "Plan West",
-  "line": "Unknown photographer / Museum of Warsaw (public domain)",
-  "licence": "Public domain",
-  "licence_url": "",
-  "page": "https://commons.wikimedia.org/?curid=61795571",
-  "shows": "Polish infantry on the march, 1939."
- },
- "card-free-french-allies.jpg": {
-  "card": "Free French",
-  "line": "Len Chetwyn, No 1 Army Film & Photographic Unit / Imperial War Museums E 13313 (public domain)",
-  "licence": "Public domain",
-  "licence_url": "",
-  "page": "https://commons.wikimedia.org/?curid=17023980",
-  "shows": "Free French Foreign Legionnaires charging at Bir Hacheim, Libya, 12 June 1942."
- },
- "card-stavka-reserve-allies.jpg": {
-  "card": "Stavka reserve",
-  "line": "RIA Novosti archive, image #60531 / Ustinov / CC-BY-SA 3.0",
-  "licence": "CC BY-SA 3.0",
-  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-  "page": "https://commons.wikimedia.org/?curid=16790727",
-  "shows": "Soviet infantry on the march, 26 December 1941."
- },
- "card-anglo-soviet-agreement-allies.jpg": {
-  "card": "Anglo-Soviet Agreement",
-  "line": "Royal Air Force official photographer / Imperial War Museums CR 141 (public domain)",
-  "licence": "Public domain",
-  "licence_url": "",
-  "page": "https://commons.wikimedia.org/?curid=30858722",
-  "shows": "An RAF Hurricane passing Soviet sentries at Vaenga, near Murmansk, October 1941."
- },
- "card-battle-of-the-beams-allies.jpg": {
-  "card": "Battle of the Beams",
-  "line": "German Air Force photographer / Australian War Memorial (public domain)",
-  "licence": "Public domain",
-  "licence_url": "",
-  "page": "https://commons.wikimedia.org/?curid=15593029",
-  "shows": "A German Heinkel He 111 bomber over Wapping, London, 7 September 1940."
- },
- "card-friction.jpg": {
-  "card": "Friction",
-  "line": "Max Merbald on Wikimedia Commons / CC BY-SA 3.0",
-  "licence": "CC BY-SA 3.0",
-  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-  "page": "https://commons.wikimedia.org/?curid=1713685",
-  "shows": "A car stuck on a muddy road in the Soviet Union, autumn 1941."
- },
- "card-ploesti-under-occupation-axis.jpg": {
-  "card": "Ploesti under occupation",
-  "line": "U.S. Air Force, A55225AC / National Archives (public domain)",
-  "licence": "Public domain",
-  "licence_url": "",
-  "page": "https://commons.wikimedia.org/?curid=145386344",
-  "shows": "The Creditul Minier oil refinery at Ploesti from the air, 1944. The lines and numbers were added by American photo analysts."
  }
 }

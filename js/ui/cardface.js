@@ -945,7 +945,7 @@ function face(d, c, full, st = {}) {
   // band has one fixed height on region cards (cards.css) for the few that still wrap on the small card.
   const rgn = d.side === "Region" ? String(d.name).match(/^(?:Region:\s*)?(.*?)(?:\s*\(([^)]*)\))?$/) : null;
   const art = photoShown(d)
-    ? `<div class="gc-art" style="background-image:url('${esc(d.image.replace("images/", "assets/cards/"))}')"></div>`
+    ? `<div class="gc-art" style="background-image:url('${esc(d.image.replace("images/", "assets/cards/"))}')"></div>${mapArt ? `<span class="gc-inset">${mapArt}</span>` : ""}`   // a region card: its photo, with the region's map in the corner (Adam, 29 Dec 2026: "2 c")
     : mapArt ? `<div class="gc-art map">${mapArt}</div>`
     : `<div class="gc-art none">${d.side === "Region" ? "region card" : d.side === "Friction" ? "fog of war" : "no photo yet"}</div>`;
   // one-shot or lasting: what the GAME does with the card (c.oneShot), not only what the pack printed, so the label

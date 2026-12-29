@@ -378,6 +378,13 @@
   "licence_url": "",
   "page": "https://commons.wikimedia.org/wiki/File:Vemork_Hydroelectric_Plant_1935.jpg"
  },
+ "card-hedgehog-defence-axis.jpg": {
+  "card": "Hedgehog defence",
+  "line": "Bundesarchiv, Bild 101I-394-1459-11 / Wanderer, W. / CC-BY-SA 3.0",
+  "licence": "CC BY-SA 3.0 DE",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-394-1459-11,_Russland,_Soldaten_mit_MG_in_Stellung_im_Winter.jpg"
+ },
  "card-herkules-axis.jpg": {
   "card": "Herkules",
   "line": "Lieut H E Cook, War Office official photographer / Imperial War Museums GM 935 (public domain)",
@@ -839,6 +846,13 @@
   "licence": "CC BY 4.0",
   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
   "page": "https://commons.wikimedia.org/wiki/File:A_Finnish_Maxim_M-32_machine_gun_nest_during_the_Winter_War.jpg"
+ },
+ "card-worek-plan-allies.jpg": {
+  "card": "Worek Plan",
+  "line": "Witold Pikiel / Narodowe Archiwum Cyfrowe 1-W-2029-1 (public domain)",
+  "licence": "Public domain",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:ORP_Orze%C5%82_w_Gdyni.jpg"
  },
  "card-zitadelle-axis.jpg": {
   "card": "Zitadelle",

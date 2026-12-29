@@ -1460,8 +1460,8 @@
    "effect": "Hel holds: the last Polish region can't be captured this season.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-worek-plan-allies.jpg",
+   "image_note": "The Polish submarine ORP Orzeł arriving at Gdynia, 10 February 1939. From Wikimedia Commons (File:ORP Orzeł w Gdyni.jpg; Polish National Digital Archive 1-W-2029-1), chosen by Adam on 29 Dec 2026 after the first suggestion turned out to be the destroyer Grom."
   },
   {
    "id": "peking-plan-allies",
@@ -4486,8 +4486,8 @@
    "effect": "The most threatened Axis region defends +1 this season.",
    "unlocks_own": "—",
    "unlocks_opponent": "—",
-   "image": null,
-   "image_note": null
+   "image": "images/card-hedgehog-defence-axis.jpg",
+   "image_note": "Two German soldiers in a machine-gun position in winter, Soviet Union, April 1942. From Wikimedia Commons (File:Bundesarchiv Bild 101I-394-1459-11, Russland, Soldaten mit MG in Stellung im Winter.jpg), chosen by Adam on 29 Dec 2026."
   },
   {
    "id": "army-expansion-axis-e3",

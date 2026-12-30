@@ -428,7 +428,11 @@ const headlineRules = () => {
   RULES.bot_better_force = v >= 24 && S.tough ? "A" : null;
   RULES.hand_buy = v >= 7 ? { only: L } : null;
   RULES.discard_buy = v >= 7 ? { n: 1, free: A, only: A, top: true } : null;
-  RULES.row_place = v >= 7 ? { A: 3, L: 3 } : null;
+  // version 42 (Adam, 30 Dec 2026: "A"): NO MORE LAYING OPERATIONS. Versions 7 to 41 asked at the start of every season whether to
+  // put operations from the hand face up on the table. Adam: "it's just adding additional complexity ... the choice feels empty at
+  // start when it's always 1-2 local offensive cards". Operations now stay in the hand until played. War plans, and the operations
+  // that open on the table, still lie there. Balance unchanged: 45.5 / 43.8 / 10.8 over 8,000 games (45.6 / 44.0 / 10.5 before).
+  RULES.row_place = v >= 7 && v < 42 ? { A: 3, L: 3 } : null;
   RULES.unlock_market = v >= 6 ? { extra: ANSWER_LINKS } : v >= 5 ? {} : null;
   RULES.gelb_from = v >= 4 ? 2 : null;
   // version 25 (Adam, 25 Dec 2026: "1", the never-played cards, card 1): STRIKE WEST FIRST becomes a fair alternative opening.
@@ -465,8 +469,8 @@ const headlineRules = () => {
 // say on its face that the occupation has already happened): the USSR occupies eastern Poland by itself the moment Fall
 // Weiss is played, so from then on "Soviet occupation of eastern Poland" can only be played for its resources.
 const overWhy = (g, c) => g.overReason(c) || (c && c.name === "Soviet occupation of eastern Poland" && g.flags.soviet_E2 ? "the USSR has already occupied eastern Poland" : "");
-const RULES_VERSION = 41;
-const BUILD = "29 Dec 21:53";          // changed by hand each time the page is updated                                // the version a new game gets
+const RULES_VERSION = 42;
+const BUILD = "30 Dec 09:34";          // changed by hand each time the page is updated                                // the version a new game gets
 function begin(seed) {
   headlineRules();
   RULES.reserve_clear_from = S.rcFrom; RULES.auto_region_from = S.arFrom; RULES.market_phase_from = S.mpFrom; RULES.over_removed_from = S.orFrom; RULES.over_all_from = S.oaFrom; RULES.successors_from = S.suFrom; RULES.move_phase_from = S.mvFrom; RULES.q2_from = RULES.invest_med_from = S.b3From; RULES.b4_from = RULES.sealion_window_from = S.b4From;
